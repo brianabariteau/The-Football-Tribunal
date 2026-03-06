@@ -1,0 +1,26 @@
+{
+  "team": [
+    {
+      "slug": "arsenal",
+      "name": "Arsenal FC",
+      "crest": "../../../../../assets/premier-league-teams/arsenal.png",
+      "founded": "1886-10-01",
+      "website": "",
+      "address": "",
+      "telephone": "",
+      "nickname": "",
+      "stadium": {
+        "name": "",
+        "capacity": 12,
+        "opened": 12
+      },
+      "season": "",
+      "overview": "",
+      "honours": [],
+      "squad": [],
+      "transfers": [],
+      "staff": [],
+      "kits": []
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+"use strict";
+
+// ! Header
+const logo = $("<h1>").addClass("logo");
+const logoLink = $("<a>")
+  .attr("href", "../main-page/index.html")
+  .append(
+    $("<img>")
+      .attr("src", "../assets/Vintage Soccer Tribune Emblem.png")
+      .attr("alt", "The Football Tribunal")
+      .addClass("logo-img")
+  );
+
+const logoText = $("<span>").text("The Football Tribunal");
+
+$(logo).append(logoLink, logoText);
+
+const navHeader = $("<nav>");
+const navList = $("<ul>").addClass("nav-links");
+
+const navItems = [
+  { text: "Home", href: "../main-page/index.html", active: true },
+  { text: "Leagues", href: "./leagues.html" },
+  { text: "News", href: "../news-page/news.html" },
+  { text: "Info", href: "../info-page/info.html" },
+  { text: "Shop", href: "../shop-page/shop.html" },
+];
+
+navItems.forEach((item) => {
+  const list = $("<li>");
+
+  const link = $("<a>").attr("href", item.href).text(item.text);
+
+  $(list).append(link);
+  $(navList).append(list);
+});
+
+$(navHeader).append(navList);
+$("header").append(logo, navHeader);
+
+// ! Main portion
+const middle = $("<main>")
+  .addClass("page-content")
+  .append($("<h2>").text("All Leagues"));
+
+const leaguesGrid = $("<div>").addClass("league-grid");
+
+const leagueItems = [
+  {
+    text: "Premier League",
+    href: "./leagues/premier-league.html",
+    img: "../assets/league-logos/Premier_League_Logo.png",
+  },
+  { text: "La Liga", href: "#" },
+  { text: "Serie A", href: "#" },
+  { text: "Bundesliga", href: "#" },
+  { text: "Ligue 1", href: "#" },
+];
+
+leagueItems.forEach((item) => {
+  // TODO: might add links to the matches so ppl can go find information about them- later though
+  const link = $("<a>")
+    .attr("href", item.href)
+    .addClass("league-card")
+    .text(item.text).append($("<img>").attr("src", item.img)
+    .attr("alt", "Premier League Logo")
+    .addClass("league-logo"););
+
+  const image = $("<img>")
+    
+
+  $(link).append(image);
+  $(leaguesGrid).append(link);
+});
+
+$(middle).append(leaguesGrid);
+
+$("body").append(middle);
+$("footer").before(middle);
+
+// ! Footer
+const footer = $("<p>").text("© 2025 Football Tribune. All rights reserved.");
+
+$("footer").append(footer);

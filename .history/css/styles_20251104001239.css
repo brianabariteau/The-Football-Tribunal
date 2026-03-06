@@ -1,0 +1,103 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #111;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #0044cc;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8em 1.5em;
+}
+
+.logo {
+  font-size: 1.5em;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2em;
+  margin: 0;
+}
+
+.nav-links li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links li a.active,
+.nav-links li a:hover {
+  text-decoration: underline;
+}
+
+.container {
+  display: flex;
+  padding: 1em;
+  gap: 1em;
+}
+
+.sidebar {
+  background: #f5f5f5;
+  padding: 1em;
+  border-radius: 8px;
+  width: 20%;
+}
+
+main {
+  flex: 1;
+  background: #fafafa;
+  padding: 1em;
+  border-radius: 8px;
+}
+
+footer {
+  background: #0044cc;
+  color: white;
+  text-align: center;
+  padding: 1em 0;
+  margin-top: 2em;
+}
+
+.page-content {
+  padding: 1em 2em;
+}
+
+.league-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1em;
+  margin-top: 1em;
+}
+
+.league-card {
+  background: #f8f8f8;
+  padding: 1em;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  text-decoration: none;
+  color: #111;
+  transition: all 0.2s;
+}
+
+.league-card:hover {
+  background: #0044cc;
+  color: white;
+}
+
+@media (max-width: 800px) {
+  .container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+  }
+}

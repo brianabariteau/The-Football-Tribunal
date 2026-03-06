@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premier League | Football Tribune</title>
+    <link rel="stylesheet" href="/main-page/css-main/css-main.css" />
+
+    <!-- ✅ jQuery CDN (best practice per lecture 19) -->
+    <script src="https://code.jquery.com/jquery-3.6.4.min.js"></script>
+
+    <script src="../js/main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <h1 class="logo">⚽ Football Tribune</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../../main-page/index.html">Home</a></li>
+          <li><a href="../leagues.html" class="active">Leagues</a></li>
+          <li><a href="../../news-page/news.html">News</a></li>
+          <li><a href="../../info-page/info.html">Info</a></li>
+          <li><a href="../../shop-page/shop.html">Shop</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page-content">
+      <section class="league-header">
+        <!-- ✅ Lazy-loaded logo -->
+        <img
+          data-src="https://upload.wikimedia.org/wikipedia/en/f/f2/Premier_League_Logo.svg"
+          alt="Premier League Logo"
+          class="league-logo lazy"
+        />
+        <div>
+          <h2>Premier League</h2>
+          <p>
+            The top tier of English football — home to world-class clubs, fierce
+            rivalries, and unforgettable drama.
+          </p>
+        </div>
+      </section>
+
+      <!-- ✅ Dynamic content areas populated with jQuery -->
+      <section class="league-table">
+        <h3>Current Standings</h3>
+        <table id="standings-table">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Team</th>
+              <th>Played</th>
+              <th>W</th>
+              <th>D</th>
+              <th>L</th>
+              <th>GD</th>
+              <th>Pts</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td colspan="8">Loading table...</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="league-fixtures">
+        <h3>Upcoming Fixtures</h3>
+        <ul id="fixture-list">
+          <li>Loading fixtures...</li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Football Tribune</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,131 @@
+{
+  "standings": [
+    {
+      "position": 2,
+      "team": "Manchester City",
+      "played": 10,
+      "wins": 8,
+      "draws": 1,
+      "losses": 1,
+      "gf": 0,
+      "ga": 0,
+      "gd": 20,
+      "points": 25
+    },
+    {
+      "position": 1,
+      "team": "Arsenal",
+      "played": 10,
+      "wins": 7,
+      "draws": 2,
+      "losses": 1,
+      "gf": 0,
+      "ga": 0,
+      "gd": 14,
+      "points": 23
+    },
+    {
+      "position": 3,
+      "team": "Liverpool",
+      "played": 10,
+      "wins": 7,
+      "draws": 1,
+      "losses": 2,
+      "gf": 0,
+      "ga": 0,
+      "gd": 11,
+      "points": 22
+    },
+    {
+      "position": 4,
+      "team": "Tottenham Hotspur",
+      "played": 10,
+      "wins": 6,
+      "draws": 2,
+      "losses": 2,
+      "gf": 0,
+      "ga": 0,
+      "gd": 9,
+      "points": 20
+    },
+    {
+      "position": 5,
+      "team": "Aston Villa",
+      "played": 10,
+      "wins": 6,
+      "draws": 1,
+      "losses": 3,
+      "gf": 0,
+      "ga": 0,
+      "gd": 8,
+      "points": 19
+    },
+    {
+      "position": 6,
+      "team": "Manchester United",
+      "played": 10,
+      "wins": 6,
+      "draws": 0,
+      "losses": 4,
+      "gf": 0,
+      "ga": 0,
+      "gd": 4,
+      "points": 18
+    },
+    {
+      "position": 7,
+      "team": "Newcastle United",
+      "played": 10,
+      "wins": 5,
+      "draws": 1,
+      "losses": 4,
+      "gf": 0,
+      "ga": 0,
+      "gd": 6,
+      "points": 16
+    },
+    {
+      "position": 8,
+      "team": "Brighton",
+      "played": 10,
+      "wins": 4,
+      "draws": 2,
+      "losses": 4,
+      "gf": 0,
+      "ga": 0,
+      "gd": 2,
+      "points": 14
+    },
+    {
+      "position": 9,
+      "team": "Chelsea",
+      "played": 10,
+      "wins": 3,
+      "draws": 3,
+      "losses": 4,
+      "gf": 0,
+      "ga": 0,
+      "gd": 1,
+      "points": 12
+    },
+    {
+      "position": 10,
+      "team": "West Ham United",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    }
+  ],
+  "fixtures": [
+    { "home": "Liverpool", "away": "Manchester United", "date": "Nov 9, 2025" },
+    { "home": "Chelsea", "away": "Arsenal", "date": "Nov 9, 2025" },
+    { "home": "Tottenham", "away": "Manchester City", "date": "Nov 10, 2025" },
+    { "home": "Brighton", "away": "Newcastle", "date": "Nov 10, 2025" },
+    { "home": "Aston Villa", "away": "West Ham", "date": "Nov 11, 2025" }
+  ]
+}

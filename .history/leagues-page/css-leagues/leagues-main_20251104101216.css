@@ -1,0 +1,54 @@
+.league-header {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-bottom: 1.5em;
+}
+
+.league-logo {
+  width: 70px;
+  height: 70px;
+  opacity: 0.9;
+}
+
+.league-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1em;
+  background-color: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.league-table th,
+.league-table td {
+  border: 1px solid #ddd;
+  padding: 0.6em;
+  text-align: center;
+}
+
+.league-table th {
+  background-color: #f0f7ff;
+  font-weight: bold;
+}
+
+.league-table tr:hover {
+  background-color: #eef6ff;
+}
+
+.league-fixtures ul {
+  list-style: none;
+  padding: 0;
+}
+
+.league-fixtures li {
+  background: #f9f9f9;
+  padding: 0.6em;
+  margin-bottom: 0.4em;
+  border-radius: 6px;
+  transition: all 0.2s;
+}
+
+.league-fixtures li:hover {
+  background: #e6f0ff;
+}

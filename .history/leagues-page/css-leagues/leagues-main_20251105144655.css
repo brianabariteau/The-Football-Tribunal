@@ -1,0 +1,172 @@
+/* ===========================================
+   The Football Tribune — Leagues Page Theme
+   Vintage Palette Unified with Main Page
+=========================================== */
+
+/* Base + Background */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poppins", "Arial", sans-serif;
+  background-color: #0d1c2a; /* dark navy background */
+  color: #e6c48a; /* soft beige text */
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px
+  );
+  background-size: 40px 40px;
+}
+
+p,
+h1,
+h2,
+h3,
+li,
+th,
+td {
+  font-family: "Press Start 2P", monospace;
+}
+
+/* ==============================
+   Header / Navigation
+============================== */
+header {
+  flex-shrink: 0;
+  background: #a3472b; /* brick red */
+  color: #e6c48a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8em 1.5em;
+  border-bottom: 3px solid #c69c6d; /* gold accent line */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e6c48a;
+  margin: 0;
+  padding: 0;
+}
+
+.logo-img {
+  width: 50px;
+  height: auto;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2em;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #e6c48a;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #c69c6d; /* gold hover effect */
+  border-bottom: 2px solid #c69c6d;
+}
+
+/* ==============================
+   Page Layout
+============================== */
+.page-content {
+  flex: 1;
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* ==============================
+   League Grid (All Leagues Page)
+============================== */
+.league-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5em;
+  margin-top: 2em;
+}
+
+.league-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #142b43;
+  color: #e6c48a;
+  border: 2px solid #a3472b;
+  border-radius: 8px;
+  text-decoration: none;
+  text-align: center;
+  padding: 1em;
+  transition: all 0.25s ease;
+  font-weight: 500;
+  box-shadow: 0 0 10px rgba(198, 156, 109, 0.15);
+}
+
+.league-card:hover {
+  background: #a3472b;
+  color: #e6c48a;
+  border-color: #c69c6d;
+  transform: translateY(-2px);
+}
+
+.league-logo {
+  width: 200px;
+  height: auto;
+  object-fit: contain;
+  padding-bottom: 1em;
+  padding-top: 1em;
+  padding-left: 1em;
+  padding-right: 1em;
+  margin-bottom: 1em;
+  background-color: #e6c48a;
+  border-radius: 6px;
+}
+
+/* ==============================
+   Footer
+============================== */
+footer {
+  flex-shrink: 0;
+  background: #a3472b;
+  color: #e6c48a;
+  text-align: center;
+  padding: 1em 0;
+  margin-top: auto;
+  border-top: 3px solid #c69c6d;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+@media (max-width: 600px) {
+  .league-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-content {
+    padding: 1em;
+  }
+}

@@ -1,0 +1,220 @@
+/* ===========================================
+   The Football Tribune — Leagues Page Theme
+   Vintage Palette Unified with Main Page
+=========================================== */
+
+/* Base + Background */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poppins", "Arial", sans-serif;
+  background-color: #0d1c2a; /* dark navy background */
+  color: #e6c48a; /* soft beige text */
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px
+  );
+  background-size: 40px 40px;
+}
+
+/* ==============================
+   Header / Navigation
+============================== */
+header {
+  flex-shrink: 0;
+  background: #a3472b; /* brick red */
+  color: #e6c48a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8em 1.5em;
+  border-bottom: 3px solid #c69c6d; /* gold accent line */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e6c48a;
+  margin: 0;
+  padding: 0;
+}
+
+.logo-img {
+  width: 50px;
+  height: auto;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2em;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #e6c48a;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #c69c6d; /* gold hover effect */
+  border-bottom: 2px solid #c69c6d;
+}
+
+/* ==============================
+   Page Layout
+============================== */
+.page-content {
+  flex: 1;
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* League Header */
+.league-header {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-bottom: 1.5em;
+  /*background: #142b43;  dark navy-blue panel */
+  border: 1px solid #a3472b;
+  border-radius: 8px;
+  padding: 1em 1.2em;
+  box-shadow: 0 0 10px rgba(198, 156, 109, 0.2);
+  background: #e6c48a;
+}
+
+.league-header h2 {
+  /*color: #e6c48a;*/
+  color: #142b43;
+  margin: 0;
+}
+
+.league-logo {
+  width: auto;
+  height: 70px;
+  opacity: 0.95;
+  border-radius: 6px;
+}
+
+/* ==============================
+   League Table
+============================== */
+.league-table table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5em;
+  background: #142b43;
+  color: #e6c48a;
+  border-radius: 8px;
+  border: 1px solid #a3472b;
+  box-shadow: 0 0 10px rgba(198, 156, 109, 0.15);
+  overflow: hidden;
+}
+
+.league-table th,
+.league-table td {
+  border: 1px solid #a3472b;
+  padding: 0.6em;
+  text-align: center;
+}
+
+.league-table th {
+  background: #a3472b; /* brick red header */
+  color: #e6c48a;
+  font-weight: bold;
+}
+
+.league-table tr:nth-child(even) {
+  background: #13273d; /* alternating navy tone */
+}
+
+.league-table tr:hover {
+  background: #1b3755; /* lighter navy highlight */
+}
+
+/* ==============================
+   Fixtures Section
+============================== */
+.league-fixtures h3 {
+  margin-bottom: 0.8em;
+  color: #e6c48a;
+}
+
+.league-fixtures ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.league-fixtures li {
+  background: #142b43;
+  border: 1px solid #a3472b;
+  padding: 0.7em 1em;
+  margin-bottom: 0.5em;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+  color: #e6c48a;
+}
+
+.league-fixtures li:hover {
+  background: #1b3755;
+  color: #c69c6d; /* gold hover text */
+}
+
+/* ==============================
+   Footer
+============================== */
+footer {
+  flex-shrink: 0;
+  background: #a3472b;
+  color: #e6c48a;
+  text-align: center;
+  padding: 1em 0;
+  margin-top: auto;
+  border-top: 3px solid #c69c6d;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+@media (max-width: 900px) {
+  .league-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .league-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .league-logo {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-content {
+    padding: 1em;
+  }
+}

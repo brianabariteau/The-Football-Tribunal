@@ -1,0 +1,321 @@
+/* ===========================================
+   The Football Tribune — Leagues Page Theme
+   Vintage Palette Unified with Main Page
+=========================================== */
+
+/* Base + Background */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poppins", "Arial", sans-serif;
+  background-color: #0d1c2a; /* dark navy background */
+  color: #e6c48a; /* soft beige text */
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px
+  );
+  background-size: 40px 40px;
+}
+
+p,
+h1,
+h2,
+h3,
+li,
+th,
+td {
+  font-family: "Press Start 2P", monospace;
+}
+
+/* ==============================
+   Header / Navigation
+============================== */
+header {
+  flex-shrink: 0;
+  background: #a3472b; /* brick red */
+  color: #e6c48a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8em 1.5em;
+  border-bottom: 3px solid #c69c6d; /* gold accent line */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e6c48a;
+  margin: 0;
+  padding: 0;
+}
+
+.logo-img {
+  width: 50px;
+  height: auto;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2em;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #e6c48a;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #c69c6d; /* gold hover effect */
+  border-bottom: 2px solid #c69c6d;
+}
+
+/* ==============================
+   TEAM PAGE LAYOUT
+============================== */
+
+body {
+  background: #0d1c2a;
+  color: #e6c48a;
+  font-family: "Poppins", sans-serif;
+}
+
+.team-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 2fr 1.2fr;
+  gap: 1em;
+  padding: 1.5em;
+  align-items: start;
+}
+
+/* ==============================
+   GENERAL PANEL STYLE
+============================== */
+.team-panel,
+.fixtures-section {
+  background: #142b43;
+  border: 1px solid #a3472b;
+  border-radius: 8px;
+  padding: 1em;
+  box-shadow: 0 0 10px rgba(198, 156, 109, 0.2);
+}
+
+.team-panel h2,
+.fixtures-section h2 {
+  color: #c69c6d;
+  margin-bottom: 0.6em;
+}
+
+.team-panel h3 {
+  color: #e6c48a;
+  margin: 0.4em 0;
+}
+
+/* ==============================
+   FIXTURES COLUMN
+============================== */
+.fixtures-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.fixtures-section li {
+  padding: 0.5em;
+  border-bottom: 1px solid #a3472b;
+}
+.fixtures-section li:hover {
+  color: #c69c6d;
+  cursor: pointer;
+}
+
+/* ==============================
+   MAIN COLUMN (Logo, Squad, Transfers, Staff)
+============================== */
+.team-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+  background: #13273d;
+  border: 1px solid #a3472b;
+  border-radius: 8px;
+  padding: 1em;
+  margin-bottom: 1em;
+}
+.team-crest {
+  width: 100px;
+  height: auto;
+  background: #e6c48a;
+  border-radius: 8px;
+  padding: 0.5em;
+}
+.team-description h1 {
+  color: #e6c48a;
+  margin: 0;
+}
+.team-description p {
+  color: #c69c6d;
+  margin: 0.5em 0 0;
+}
+
+/* ==============================
+   Squad Grid
+============================== */
+.squad-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2-column layout */
+  gap: 1em;
+  margin-top: 1em;
+}
+
+.squad-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #13273d;
+  border: 1px solid #a3472b;
+  padding: 0.8em;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(198, 156, 109, 0.15);
+  gap: 1em;
+}
+
+/* Text section */
+.player-info {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0.35em;
+  align-items: flex-start !important;
+  width: 100%;
+}
+
+.player-name {
+  margin: 0;
+  color: #e6c48a;
+  font-size: 1.15rem;
+}
+
+.player-pos,
+.player-number {
+  margin: 0.2em 0;
+  color: #c69c6d;
+}
+
+/* Player image */
+.player-img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 2px solid #a3472b;
+  background: #0d1c2a;
+}
+
+/* ==============================
+   RIGHT COLUMN (Info, Stadium, Honours, Kits)
+============================== */
+.team-side .team-panel {
+  margin-bottom: 1em;
+}
+
+.team-panel.kits h2 {
+  text-align: center;
+}
+
+.kit-gallery {
+  /*display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));*/
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5em;
+  width: 100%;
+}
+
+.kit-card {
+  text-align: center;
+  background: #13273d;
+  border: 1px solid #a3472b;
+  border-radius: 8px;
+  padding: 0.5em;
+  width: 70%;
+}
+.kit-card h4 {
+  color: #c69c6d;
+  margin: 0.4em 0;
+}
+.kit-card img {
+  border-radius: 4px;
+  background: #e6c48a;
+  width: 100px;
+  height: 100px;
+  margin: 0.25em;
+}
+
+.more-info a {
+  color: #e6c48a; /* gold text (same as other links) */
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+/* Hover effect */
+.more-info a:hover {
+  color: #c69c6d; /* beige on hover */
+  text-decoration: underline;
+}
+
+.stadium-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 2px solid #a3472b;
+  margin-bottom: 0.8em;
+  background: #0d1c2a;
+  object-fit: cover;
+}
+
+/* ==============================
+   RESPONSIVE
+============================== */
+@media (max-width: 1000px) {
+  .team-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==============================
+   Footer
+============================== */
+footer {
+  flex-shrink: 0;
+  background: #a3472b;
+  color: #e6c48a;
+  text-align: center;
+  padding: 2em 0;
+  margin-top: auto;
+  border-top: 3px solid #c69c6d;
+}
+
+footer p {
+  color: #e6c48a;
+}

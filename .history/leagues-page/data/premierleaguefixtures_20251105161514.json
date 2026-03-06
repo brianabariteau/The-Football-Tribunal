@@ -1,0 +1,39 @@
+{
+  "fixtures": [
+    {
+      "matchday": 10,
+      "home": "Liverpool",
+      "away": "Manchester United",
+      "date": "Nov 9, 2025",
+      "link": "../matches/Liverpool-vs-ManUnited.html"
+    },
+    {
+      "matchday": 10,
+      "home": "Chelsea",
+      "away": "Arsenal",
+      "date": "Nov 9, 2025",
+      "link": "../matches/Chelsea-vs-Arsenal.html"
+    },
+    {
+      "id-matchday": 10,
+      "home": "Tottenham",
+      "away": "Manchester City",
+      "date": "Nov 10, 2025",
+      "link": "../matches/Tottenham-vs-ManCity.html"
+    },
+    {
+      "matchday": 10,
+      "home": "Brighton",
+      "away": "Newcastle",
+      "date": "Nov 10, 2025",
+      "link": "../matches/Brighton-vs-Newcastle.html"
+    },
+    {
+      "matchday": 10,
+      "home": "Aston Villa",
+      "away": "West Ham",
+      "date": "Nov 11, 2025",
+      "link": "../matches/AstonVilla-vs-WestHam.html"
+    }
+  ]
+}

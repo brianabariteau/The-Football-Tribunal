@@ -1,0 +1,335 @@
+{
+  "team": [
+    {
+      "slug": "arsenal",
+      "name": "Arsenal FC",
+      "official name": "Arsenal Football Club",
+      "crest": "../../../../../assets/premier-league-teams/arsenal.png",
+      "founded": "1886-10-01",
+      "website": "https://www.arsenal.com/",
+      "address": "Highbury House, 75 Drayton Park, N5 1BU London, England",
+      "telephone": "+44 020 7619 5000",
+      "nickname": "The Gunners",
+      "stadium": {
+        "stadiumImage": "",
+        "name": "Emirates Stadium",
+        "capacity": 60704,
+        "yearBuilt": "2006"
+      },
+      "season": "2025/26",
+      "overview": "Founded in 1886, Arsenal Football Club is one of England’s most historic and successful teams. Based in North London, the club plays its home matches at the Emirates Stadium, renowned for its modern design and passionate atmosphere. Nicknamed “The Gunners,” Arsenal has built a legacy on technical, attacking football and a strong youth development philosophy. With 13 league titles, 14 FA Cups, and a rich European history, Arsenal remains a powerhouse in English football. Under the guidance of Mikel Arteta, the club has returned to the top of the Premier League and the UEFA Champions League, combining youthful energy with tactical precision. Known for their iconic red and white kits and fierce rivalry with Tottenham Hotspur, Arsenal represents tradition, style, and ambition in modern football.",
+      "honours": [
+        {
+          "name": "English League Champions",
+          "amount": 13,
+          "years": "2003/04, 2001/02, 1997/98, 1990/91, 1988/89, 1970/71, 1952/53, 1947/48, 1937/38, 1934/35, 1933/34, 1932/33, 1930/31"
+        },
+        {
+          "name": "FA Cup Winners",
+          "amount": 14,
+          "years": "2019/20, 2016/17, 2014/15, 2013/14, 2004/05, 2002/03, 2001/02, 1997/98, 1992/93, 1978/79, 1970/71, 1949/50, 1935/36, 1929/30"
+        },
+        {
+          "name": "English League Cup Winners",
+          "amount": 2,
+          "years": "1992/93, 1986/87"
+        },
+        {
+          "name": "European Fairs Cup Winners",
+          "amount": 1,
+          "years": "1969/70"
+        },
+        {
+          "name": "European Cup Winners Cup Winners",
+          "amount": 1,
+          "years": "1993/94"
+        },
+        {
+          "name": "Community Shield Winners",
+          "amount": 17,
+          "years": "2023/24, 2020/21, 2017/18, 2015/16, 2014/15, 2004/05, 2002/02, 1999/00, 1991/92, 1953/54, 1948/49, 1938/39, 1934/35, 1933/34, 1931/32, 1930/31"
+        }
+      ],
+      "squad": [
+        {
+          "number": 1,
+          "name": "David Raya",
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "number": 2,
+          "name": "William Saliba",
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Cristhian Mosquera",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Ben White",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Piero Hincapié",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Gabriel Magalhães",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Bukayo Saka",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Martin Ødegaard",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Gabriel Jesus",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Eberechi Eze",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Gabriel Martinelli",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Jurriën Timber",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Kepa Arrizabalaga",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Viktor Gyökeres",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Christian Nørgaard",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Leandro Trossard",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Noni Madueke",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Ethan Nwaneri",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Mikel Merino",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Kai Havertz",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Riccardo Calafiori",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Martín Zubimendi",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Declan Rice",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Myles Lewis-Skelly",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        },
+        {
+          "name": "Max Dowman",
+          "number": 0,
+          "position": "",
+          "date-of-birth": "",
+          "age": 0,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market-value": ""
+        }
+      ],
+      "transfers": [],
+      "staff": [],
+      "kits": [{ "home": "" }, { "away": "" }, { "third": " " }]
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+/* Global Style – Vintage Palette */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poppins", "Arial", sans-serif;
+  background-color: #0d1c2a; /* dark navy background */
+  color: #e6c48a; /* soft beige text */
+  margin: 0;
+  padding: 0;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+html,
+body {
+  height: 100%; /* full viewport height */
+  margin: 0;
+  padding: 0;
+}
+
+/* Header */
+header {
+  flex-shrink: 0;
+  background: #a3472b; /* deep brick red */
+  color: #e6c48a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8em 1.5em;
+  border-bottom: 3px solid #c69c6d; /* gold accent line */
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "Poppins", sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e6c48a; /* beige text */
+  margin: 0;
+  padding: 0;
+}
+
+.logo-img {
+  width: 50px;
+  height: auto;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+/* Nav Links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2em;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #e6c48a;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #c69c6d; /* gold hover effect */
+  border-bottom: 2px solid #c69c6d;
+}
+
+/* Layout */
+.container {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: flex-start;
+  padding: 1em;
+  gap: 1em;
+}
+
+.sidebar {
+  background: #13273d; /* slightly lighter navy */
+  color: #e6c48a;
+  padding: 1em;
+  border-radius: 8px;
+  width: 20%;
+  border: 1px solid #a3472b;
+}
+
+/* Sidebar Quick Links */
+.sidebar.left ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar.left li {
+  margin-bottom: 0.6em;
+}
+
+.sidebar.left a {
+  color: #e6c48a; /* same soft beige as body text */
+  text-decoration: none; /* remove underline */
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.sidebar.left a:hover {
+  color: #c69c6d; /* gold accent hover */
+}
+
+.sidebar.right ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar.right li {
+  margin-bottom: 0.6em;
+}
+
+.sidebar.right a {
+  color: #e6c48a; /* same soft beige as body text */
+  text-decoration: none; /* remove underline */
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.sidebar.right a:hover {
+  color: #c69c6d; /* gold accent hover */
+}
+
+main {
+  flex: 1;
+  background: #142b43;
+  color: #e6c48a;
+  padding: 1em;
+  border-radius: 8px;
+  border: 1px solid #a3472b;
+}
+
+/* Footer */
+footer {
+  flex-shrink: 0;
+  background: #a3472b;
+  color: #e6c48a;
+  text-align: center;
+  padding: 1em 0;
+  margin-top: 0;
+  border-top: 3px solid #c69c6d;
+}
+
+/* Links */
+a {
+  color: #c69c6d;
+}
+
+a:hover {
+  color: #e6c48a;
+}
+
+/* Responsive Logo Text Wrap */
+.logo span {
+  display: inline-block;
+}
+
+/* Optional subtle texture / vibe */
+body {
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px
+  );
+  background-size: 40px 40px;
+}
+
+main,
+.sidebar {
+  box-shadow: 0 0 10px rgba(198, 156, 109, 0.2);
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 10; /* kill the top bump */
+}
+.sidebar h3,
+main h2 {
+  margin: 2 0 0.6em; /* a tidy bottom margin only */
+}

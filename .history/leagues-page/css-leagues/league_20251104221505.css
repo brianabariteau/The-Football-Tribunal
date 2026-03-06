@@ -1,0 +1,346 @@
+/* ===========================================
+   The Football Tribune — Leagues Page Theme
+   Vintage Palette Unified with Main Page
+=========================================== */
+
+/* Base + Background */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poppins", "Arial", sans-serif;
+  background-color: #0d1c2a; /* dark navy background */
+  color: #e6c48a; /* soft beige text */
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px
+  );
+  background-size: 40px 40px;
+}
+
+p,
+h1,
+h2,
+h3,
+li,
+th,
+td {
+  font-family: "Press Start 2P", monospace;
+}
+
+/* ==============================
+   Header / Navigation
+============================== */
+header {
+  flex-shrink: 0;
+  background: #a3472b; /* brick red */
+  color: #e6c48a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8em 1.5em;
+  border-bottom: 3px solid #c69c6d; /* gold accent line */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e6c48a;
+  margin: 0;
+  padding: 0;
+}
+
+.logo-img {
+  width: 50px;
+  height: auto;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2em;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #e6c48a;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #c69c6d; /* gold hover effect */
+  border-bottom: 2px solid #c69c6d;
+}
+
+/* ==============================
+   Page Layout
+============================== */
+.page-content {
+  flex: 1;
+  padding: 2em;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* League Header */
+.league-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+  margin-bottom: 1.5em;
+  border: 2px solid #a3472b;
+  border-radius: 8px;
+  padding: 1em 1.2em;
+  box-shadow: 0 0 10px rgba(198, 156, 109, 0.2);
+  background: #e6c48a;
+  text-align: center;
+}
+
+.league-header h2,
+p {
+  color: #142b43;
+  margin: 1;
+}
+
+.league-header h2 {
+  font-size: 1.6rem;
+  margin-bottom: 0.3em;
+}
+
+.league-header p {
+  max-width: 950px;
+  line-height: 1.4;
+}
+
+.league-logo {
+  width: auto;
+  height: 130px;
+  opacity: 0.95;
+  border-radius: 6px;
+  margin-bottom: 0.5em;
+}
+
+/* ==============================
+   Team Grid Section
+============================== */
+.team-grid {
+  margin: 2em 0;
+  text-align: center;
+}
+
+.team-grid h3 {
+  color: #e6c48a;
+  /*margin-bottom: 1em;*/
+  font-size: 1.4rem;
+}
+
+.team-grid-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); /* ✅ 5 per row */
+  gap: 1.5em;
+  justify-items: center;
+}
+
+.team-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #142b43;
+  border: 2px solid #a3472b;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #e6c48a;
+  padding: 1em;
+  transition: all 0.25s ease;
+  box-shadow: 0 0 10px rgba(198, 156, 109, 0.15);
+  width: 100%;
+  max-width: 200px;
+}
+
+.team-card:hover {
+  background: #a3472b;
+  border-color: #c69c6d;
+  transform: translateY(-3px);
+  color: #e6c48a;
+}
+
+.team-logo {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+  padding-bottom: 1em;
+  padding-top: 1em;
+  padding-left: 1em;
+  padding-right: 1em;
+  margin-bottom: 1em;
+  background-color: #e6c48a;
+  border-radius: 6px;
+}
+
+.team-name {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+/* ==============================
+   League Table
+============================== */
+.league-table table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-bottom: 1.5em;
+  background: #142b43;
+  color: #e6c48a;
+  border-radius: 8px;
+  border: 2px solid #a3472b;
+  box-shadow: 0 0 10px rgba(198, 156, 109, 0.15);
+  overflow: hidden;
+}
+
+.league-table th,
+.league-table td {
+  border: 1px solid #a3472b;
+  padding: 0.6em;
+  text-align: center;
+}
+
+.league-table th {
+  background: #a3472b; /* brick red header */
+  color: #e6c48a;
+  font-weight: bold;
+}
+
+.league-table tr:nth-child(even) {
+  background: #13273d; /* alternating navy tone */
+}
+
+.league-table tr:hover {
+  background: #1b3755; /* lighter navy highlight */
+}
+
+/* ==============================
+   Fixtures Section
+============================== */
+.league-fixtures h3 {
+  margin-bottom: 0.8em;
+  color: #e6c48a;
+}
+
+.league-fixtures ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.league-fixtures li {
+  background: #142b43;
+  border: 2px solid #a3472b;
+  padding: 0.7em 1em;
+  margin-bottom: 0.5em;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+  color: #e6c48a;
+}
+
+.league-fixtures li:hover {
+  background: #1b3755;
+  color: #c69c6d; /* gold hover text */
+  transform: translateY(-2px);
+}
+
+.fixture-link {
+  text-decoration: none;
+  color: #e6c48a; /* beige text */
+  display: block; /* make the whole fixture clickable */
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+/* ==============================
+   "View All Fixtures" Link
+============================== */
+.view-all-link {
+  display: inline-block;
+  margin-top: 0.8em;
+  color: #e6c48a; /* gold tone */
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.view-all-link:hover {
+  color: #c69c6d; /* brighter beige on hover */
+  text-decoration: none;
+}
+
+/* ==============================
+   Footer
+============================== */
+footer {
+  flex-shrink: 0;
+  background: #a3472b;
+  color: #e6c48a;
+  text-align: center;
+  padding: 2em 0;
+  margin-top: auto;
+  border-top: 3px solid #c69c6d;
+}
+
+footer p {
+  color: #e6c48a;
+}
+
+/* ==============================
+   Responsive Design
+============================== */
+@media (max-width: 900px) {
+  .league-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .league-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .league-logo {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media (max-width: 600px) {
+  .page-content {
+    padding: 1em;
+  }
+}
+
+@media (max-width: 1000px) {
+  .team-grid-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .team-grid-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
