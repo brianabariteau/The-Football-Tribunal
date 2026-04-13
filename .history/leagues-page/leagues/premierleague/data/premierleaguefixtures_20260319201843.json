@@ -1,0 +1,5836 @@
+{
+  "matchdays": {
+    "matchday1": {
+      "LIV-BOU-1": {
+        "matchday": 1,
+        "home": "Liverpool F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Fri 15 Aug, 2025",
+        "time": "15:00",
+        "score": "4-2",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Bournemouth.html"
+      },
+      "AVL-NEW-1": {
+        "matchday": 1,
+        "home": "Aston Villa F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sat 16 Aug, 2025",
+        "time": "07:30",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Newcastle.html"
+      },
+      "BHA-FUL-1": {
+        "matchday": 1,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 16 Aug, 2025",
+        "time": "10:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Brighton-vs-Fulham.html"
+      },
+      "SUN-WHU-1": {
+        "matchday": 1,
+        "home": "Sunderland A.F.C",
+        "away": "West Ham United F.C.",
+        "date": "Sat 16 Aug, 2025",
+        "time": "10:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Sunderland-vs-WestHam.html"
+      },
+      "TOT-BUR-1": {
+        "matchday": 1,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 16 Aug, 2025",
+        "time": "10:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Burnley.html"
+      },
+      "WOL-MCI-1": {
+        "matchday": 1,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sat 16 Aug, 2025",
+        "time": "12:30",
+        "score": "0-4",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-ManchesterCity.html"
+      },
+      "CHE-CRY-1": {
+        "matchday": 1,
+        "home": "Chelsea F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sun 17 Aug, 2025",
+        "time": "09:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Chelsea-vs-CrystalPalace.html"
+      },
+      "NFO-BRE-1": {
+        "matchday": 1,
+        "home": "Nottingham Forest F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sun 17 Aug, 2025",
+        "time": "09:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Brentford.html"
+      },
+      "MUN-ARS-1": {
+        "matchday": 1,
+        "home": "Manchester United F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sun 17 Aug, 2025",
+        "time": "11:30",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Arsenal.html"
+      },
+      "LEE-EVE-1": {
+        "matchday": 1,
+        "home": "Leeds United F.C.",
+        "away": "Everton F.C.",
+        "date": "Mon 18 Aug, 2025",
+        "time": "15:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Leeds-vs-Everton.html"
+      }
+    },
+    "matchday2": {
+      "WHU-CHE-2": {
+        "matchday": 2,
+        "home": "West Ham United F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Fri 22 Aug, 2025",
+        "time": "15:00",
+        "score": "1-5",
+        "link": "../matches/Season2025|2026-WestHam-vs-Chelsea.html"
+      },
+      "MCI-TOT-2": {
+        "matchday": 2,
+        "home": "Manchester City F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sat 23 Aug, 2025",
+        "time": "07:30",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Tottenham.html"
+      },
+      "BOU-WOL-2": {
+        "matchday": 2,
+        "home": "AFC Bournemouth",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 23 Aug, 2025",
+        "time": "10:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Wolverhampton.html"
+      },
+      "BRE-AVL-2": {
+        "matchday": 2,
+        "home": "Brentford F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sat 23 Aug, 2025",
+        "time": "10:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Brentford-vs-AstonVilla.html"
+      },
+      "BUR-SUN-2": {
+        "matchday": 2,
+        "home": "Burnley F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 23 Aug, 2025",
+        "time": "10:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Burnley-vs-Sunderland.html"
+      },
+      "ARS-LEE-2": {
+        "matchday": 2,
+        "home": "Arsenal F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sat 23 Aug, 2025",
+        "time": "12:30",
+        "score": "5-0",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Leeds.html"
+      },
+      "CRY-NFO-2": {
+        "matchday": 2,
+        "home": "Crystal Palace F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sun 24 Aug, 2025",
+        "time": "09:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-NottinghamForest.html"
+      },
+      "EVE-BHA-2": {
+        "matchday": 2,
+        "home": "Everton F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sun 24 Aug, 2025",
+        "time": "09:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Everton-vs-Brighton.html"
+      },
+      "FUL-MUN-2": {
+        "matchday": 2,
+        "home": "Fulham F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sun 24 Aug, 2025",
+        "time": "11:30",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Fulham-vs-ManchesterUnited.html"
+      },
+      "NEW-LIV-2": {
+        "matchday": 2,
+        "home": "Newcastle United F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Mon 25 Aug, 2025",
+        "time": "15:00",
+        "score": "2-3",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Liverpool.html"
+      }
+    },
+    "matchday3": {
+      "CHE-FUL-3": {
+        "matchday": 3,
+        "home": "Chelsea F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 30 Aug, 2025",
+        "time": "07:30",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Fulham.html"
+      },
+      "MUN-BUR-3": {
+        "matchday": 3,
+        "home": "Manchester United F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 30 Aug, 2025",
+        "time": "10:00",
+        "score": "3-2",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Burnley.html"
+      },
+      "SUN-BRE-3": {
+        "matchday": 3,
+        "home": "Sunderland A.F.C",
+        "away": "Brentford F.C.",
+        "date": "Sat 30 Aug, 2025",
+        "time": "10:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Brentford.html"
+      },
+      "TOT-BOU-3": {
+        "matchday": 3,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sat 30 Aug, 2025",
+        "time": "10:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Bournemouth.html"
+      },
+      "WOL-EVE-3": {
+        "matchday": 3,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 30 Aug, 2025",
+        "time": "10:00",
+        "score": "2-3",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Everton.html"
+      },
+      "LEE-NEW-3": {
+        "matchday": 3,
+        "home": "Leeds United F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sat 30 Aug, 2025",
+        "time": "12:30",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Leeds-vs-Newcastle.html"
+      },
+      "BHA-MCI-3": {
+        "matchday": 3,
+        "home": "Brentford F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sat 31 Aug, 2025",
+        "time": "09:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Brentford-vs-ManchesterCity.html"
+      },
+      "NFO-WHU-3": {
+        "matchday": 3,
+        "home": "Nottingham Forest F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sun 31 Aug, 2025",
+        "time": "09:00",
+        "score": "0-3",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-WestHam.html"
+      },
+      "LIV-ARS-3": {
+        "matchday": 3,
+        "home": "Liverpool F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sun 31 Aug, 2025",
+        "time": "11:30",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Arsenal.html"
+      },
+      "AVL-CRY-3": {
+        "matchday": 3,
+        "home": "Aston Villa F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sun 31 Aug, 2025",
+        "time": "14:00",
+        "score": "0-3",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-CrystalPalace.html"
+      }
+    },
+    "matchday4": {
+      "ARS-NFO-4": {
+        "matchday": 4,
+        "home": "Arsenal F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sat 13 Sep, 2025",
+        "time": "07:30",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Arsenal-vs-NottinghamForest.html"
+      },
+      "BOU-BHA-4": {
+        "matchday": 4,
+        "home": "AFC Bournemouth",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 13 Sep, 2025",
+        "time": "10:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Brighton.html"
+      },
+      "CRY-SUN-4": {
+        "matchday": 4,
+        "home": "Crystal Palace F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 13 Sep, 2025",
+        "time": "10:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Sunderland.html"
+      },
+      "EVE-AVL-4": {
+        "matchday": 4,
+        "home": "Everton F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sat 13 Sep, 2025",
+        "time": "10:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Everton-vs-AstonVilla.html"
+      },
+      "FUL-LEE-4": {
+        "matchday": 4,
+        "home": "Fulham F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sat 13 Sep, 2025",
+        "time": "10:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Fulham-vs-Leeds.html"
+      },
+      "NEW-WOL-4": {
+        "matchday": 4,
+        "home": "Newcastle United F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 13 Sep, 2025",
+        "time": "10:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Wolverhampton.html"
+      },
+      "WHU-TOT-4": {
+        "matchday": 4,
+        "home": "West Ham United F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sat 13 Sep, 2025",
+        "time": "12:30",
+        "score": "0-3",
+        "link": "../matches/Season2025|2026-WestHam-vs-Tottenham.html"
+      },
+      "BRE-CHE-4": {
+        "matchday": 4,
+        "home": "Brentford F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sat 13 Sep, 2025",
+        "time": "15:00",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Brentford-vs-Chelsea.html"
+      },
+      "BUR-LIV-4": {
+        "matchday": 4,
+        "home": "Burnley F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sun 14 Sep, 2025",
+        "time": "09:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Burnley-vs-Liverpool.html"
+      },
+      "MCI-MUN-4": {
+        "matchday": 4,
+        "home": "Manchester City F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sun 14 Sep, 2025",
+        "time": "11:30",
+        "score": "0-3",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-ManchesterUnited.html"
+      }
+    },
+    "matchday5": {
+      "LIV-EVE-5": {
+        "matchday": 5,
+        "home": "Liverpool F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 20 Sep, 2025",
+        "time": "07:30",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Everton.html"
+      },
+      "BHA-TOT-5": {
+        "matchday": 5,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sat 20 Sep, 2025",
+        "time": "10:00",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Brighton-vs-Tottenham.html"
+      },
+      "BUR-NFO-5": {
+        "matchday": 5,
+        "home": "Burnley F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sat 20 Sep, 2025",
+        "time": "10:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Burnley-vs-NottinghamForest.html"
+      },
+      "WHU-CRY-5": {
+        "matchday": 5,
+        "home": "West Ham United F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sat 20 Sep, 2025",
+        "time": "10:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-WestHam-vs-CrystalPalace.html"
+      },
+      "WOL-LEE-5": {
+        "matchday": 5,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sat 20 Sep, 2025",
+        "time": "10:00",
+        "score": "1-3",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Leeds.html"
+      },
+      "MUN-CHE-5": {
+        "matchday": 5,
+        "home": "Manchester United F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sat 20 Sep, 2025",
+        "time": "12:30",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Chelsea.html"
+      },
+      "FUL-BRE-5": {
+        "matchday": 5,
+        "home": "Fulham F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sat 20 Sep, 2025",
+        "time": "15:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-Fulham-vs-Brentford.html"
+      },
+      "SUN-AVL-5": {
+        "matchday": 5,
+        "home": "Sunderland A.F.C",
+        "away": "Aston Villa F.C.",
+        "date": "Sun 21 Sep, 2025",
+        "time": "09:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Sunderland-vs-AstonVilla.html"
+      },
+      "BOU-NEW-5": {
+        "matchday": 5,
+        "home": "AFC Bournemouth",
+        "away": "Newcastle United F.C.",
+        "date": "Sun 21 Sep, 2025",
+        "time": "09:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Newcastle.html"
+      },
+      "ARS-MCI-5": {
+        "matchday": 5,
+        "home": "Arsenal F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sun 21 Sep, 2025",
+        "time": "11:30",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Arsenal-vs-ManchesterCity.html"
+      }
+    },
+    "matchday6": {
+      "BRE-MUN-6": {
+        "matchday": 6,
+        "home": "Brentford F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sat 27 Sep, 2025",
+        "time": "07:30",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-Brentford-vs-ManchesterUnited.html"
+      },
+      "MCI-BUR-6": {
+        "matchday": 6,
+        "home": "Manchester City F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 27 Sep, 2025",
+        "time": "10:00",
+        "score": "5-1",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Burnley.html"
+      },
+      "LEE-BOU-6": {
+        "matchday": 6,
+        "home": "Leeds United F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sat 27 Sep, 2025",
+        "time": "10:00",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Leeds-vs-Bournemouth.html"
+      },
+      "CHE-BHA-6": {
+        "matchday": 6,
+        "home": "Chelsea F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 27 Sep, 2025",
+        "time": "10:00",
+        "score": "1-3",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Brighton.html"
+      },
+      "CRY-LIV-6": {
+        "matchday": 6,
+        "home": "Crystal Palace F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sat 27 Sep, 2025",
+        "time": "10:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Liverpool.html"
+      },
+      "NFO-SUN-6": {
+        "matchday": 6,
+        "home": "Nottingham Forest F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 27 Sep, 2025",
+        "time": "12:30",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Sunderland.html"
+      },
+      "TOT-WOL-6": {
+        "matchday": 6,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 27 Sep, 2025",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Wolverhampton.html"
+      },
+      "AVL-FUL-6": {
+        "matchday": 6,
+        "home": "Aston Villa F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sun 28 Sep, 2025",
+        "time": "09:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Fulham.html"
+      },
+      "NEW-ARS-6": {
+        "matchday": 6,
+        "home": "Newcastle United F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sun 28 Sep, 2025",
+        "time": "11:30",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Arsenal.html"
+      },
+      "EVE-WHU-6": {
+        "matchday": 6,
+        "home": "Everton F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Mon 29 Sep, 2025",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Everton-vs-WestHam.html"
+      }
+    },
+    "matchday7": {
+      "BOU-FUL-7": {
+        "matchday": 7,
+        "home": "AFC Bournemouth",
+        "away": "Fulham F.C.",
+        "date": "Fri 03 Oct, 2025",
+        "time": "20:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Fulham.html"
+      },
+      "LEE-TOT-7": {
+        "matchday": 7,
+        "home": "Leeds United F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sat 04 Oct, 2025",
+        "time": "12:30",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Leeds-vs-Tottenham.html"
+      },
+      "ARS-WHU-7": {
+        "matchday": 7,
+        "home": "Arsenal F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sat 04 Oct, 2025",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Arsenal-vs-WestHam.html"
+      },
+      "MUN-SUN-7": {
+        "matchday": 7,
+        "home": "Manchester United F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 04 Oct, 2025",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Sunderland.html"
+      },
+      "CHE-LIV-7": {
+        "matchday": 7,
+        "home": "Chelsea F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sat 04 Oct, 2025",
+        "time": "17:30",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Liverpool.html"
+      },
+      "AVL-BUR-7": {
+        "matchday": 7,
+        "home": "Aston Villa F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sun 05 Oct, 2025",
+        "time": "14:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Burnley.html"
+      },
+      "EVE-CRY-7": {
+        "matchday": 7,
+        "home": "Everton F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sun 05 Oct, 2025",
+        "time": "14:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Everton-vs-CrystalPalace.html"
+      },
+      "NEW-NFO-7": {
+        "matchday": 7,
+        "home": "Newcastle United F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sun 05 Oct, 2025",
+        "time": "14:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Newcastle-vs-NottinghamForest.html"
+      },
+      "WOL-BHA-7": {
+        "matchday": 7,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sun 05 Oct, 2025",
+        "time": "14:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Brighton.html"
+      },
+      "BRE-MCI-7": {
+        "matchday": 7,
+        "home": "Brentford F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sun 05 Oct, 2025",
+        "time": "16:30",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Brentford-vs-ManchesterCity.html"
+      }
+    },
+    "matchday8": {
+      "NFO-CHE-8": {
+        "matchday": 8,
+        "home": "Nottingham Forest F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sat 18 Oct, 2025",
+        "time": "12:30",
+        "score": "0-3",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Chelsea.html"
+      },
+      "BHA-NEW-8": {
+        "matchday": 8,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sat 18 Oct, 2025",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Brighton-vs-Newcastle.html"
+      },
+      "BUR-LEE-8": {
+        "matchday": 8,
+        "home": "Burnley F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sat 18 Oct, 2025",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Burnley-vs-Leeds.html"
+      },
+      "CRY-BOU-8": {
+        "matchday": 8,
+        "home": "Crystal Palace F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sat 18 Oct, 2025",
+        "time": "15:00",
+        "score": "3-3",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Bournemouth.html"
+      },
+      "MCI-EVE-8": {
+        "matchday": 8,
+        "home": "Manchester City F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 18 Oct, 2025",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Everton.html"
+      },
+      "SUN-WOL-8": {
+        "matchday": 8,
+        "home": "Sunderland A.F.C",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 18 Oct, 2025",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Wolverhampton.html"
+      },
+      "FUL-ARS-8": {
+        "matchday": 7,
+        "home": "Fulham F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sat 18 Oct, 2025",
+        "time": "17:30",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Fulham-vs-Arsenal.html"
+      },
+      "TOT-AVL-8": {
+        "matchday": 8,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sun 19 Oct, 2025",
+        "time": "14:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Tottenham-vs-AstonVilla.html"
+      },
+      "LIV-MUN-8": {
+        "matchday": 8,
+        "home": "Liverpool F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sun 19 Oct, 2025",
+        "time": "16:30",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Liverpool-vs-ManchesterUnited.html"
+      },
+      "WHU-BRE-8": {
+        "matchday": 8,
+        "home": "West Ham United F.C.",
+        "away": "Brentford F.C.",
+        "date": "Mon 20 Oct, 2025",
+        "time": "20:00",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-WestHam-vs-Brentford.html"
+      }
+    },
+    "matchday9": {
+      "LEE-WHU-9": {
+        "matchday": 9,
+        "home": "Leeds United F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Fri 24 Oct, 2025",
+        "time": "20:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Leeds-vs-WestHam.html"
+      },
+      "CHE-SUN-9": {
+        "matchday": 9,
+        "home": "Chelsea F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 25 Oct, 2025",
+        "time": "15:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Sunderland.html"
+      },
+      "NEW-FUL-9": {
+        "matchday": 9,
+        "home": "Newcastle United F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 25 Oct, 2025",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Fulham.html"
+      },
+      "MUN-BHA-9": {
+        "matchday": 9,
+        "home": "Manchester United F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 25 Oct, 2025",
+        "time": "17:30",
+        "score": "4-2",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Brighton.html"
+      },
+      "BRE-LIV-9": {
+        "matchday": 9,
+        "home": "Brentford F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sat 25 Oct, 2025",
+        "time": "20:00",
+        "score": "3-2",
+        "link": "../matches/Season2025|2026-Brentford-vs-Liverpool.html"
+      },
+      "ARS-CRY-9": {
+        "matchday": 9,
+        "home": "Arsenal F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sun 26 Oct, 2025",
+        "time": "14:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Arsenal-vs-CrystalPalace.html"
+      },
+      "BOU-NFO-9": {
+        "matchday": 9,
+        "home": "AFC Bournemouth",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sun 26 Oct, 2025",
+        "time": "14:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-NottinghamForest.html"
+      },
+      "AVL-MCI-9": {
+        "matchday": 9,
+        "home": "Aston Villa F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sun 26 Oct, 2025",
+        "time": "14:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-ManchesterCity.html"
+      },
+      "WOL-BUR-9": {
+        "matchday": 9,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sun 26 Oct, 2025",
+        "time": "14:00",
+        "score": "2-3",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Burnley.html"
+      },
+      "EVE-TOT-9": {
+        "matchday": 9,
+        "home": "Everton F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sun 26 Oct, 2025",
+        "time": "16:30",
+        "score": "0-3",
+        "link": "../matches/Season2025|2026-Everton-vs-Tottenham.html"
+      }
+    },
+    "matchday10": {
+      "BHA-LEE-10": {
+        "matchday": 10,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sat 01 Nov, 2025",
+        "time": "15:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Brighton-vs-Leeds.html"
+      },
+      "BUR-ARS-10": {
+        "matchday": 10,
+        "home": "Burnley F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sat 01 Nov, 2025",
+        "time": "15:00",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-Burnley-vs-Arsenal.html"
+      },
+      "CRY-BRE-10": {
+        "matchday": 10,
+        "home": "Crystal Palace F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sat 01 Nov, 2025",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Brentford.html"
+      },
+      "FUL-WOL-10": {
+        "matchday": 10,
+        "home": "Fulham F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 01 Nov, 2025",
+        "time": "15:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Fulham-vs-Wolverhampton.html"
+      },
+      "NFO-MUN-10": {
+        "matchday": 10,
+        "home": "Nottingham Forest F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sat 01 Nov, 2025",
+        "time": "15:00",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-ManchesterUnited.html"
+      },
+      "TOT-CHE-10": {
+        "matchday": 10,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sat 01 Nov, 2025",
+        "time": "17:30",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Chelsea.html"
+      },
+      "LIV-AVL-10": {
+        "matchday": 10,
+        "home": "Liverpool F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sat 01 Nov, 2025",
+        "time": "20:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Liverpool-vs-AstonVilla.html"
+      },
+      "WHU-NEW-10": {
+        "matchday": 10,
+        "home": "West Ham United F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sun 02 Nov, 2025",
+        "time": "14:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-WestHam-vs-Newcastle.html"
+      },
+      "MCI-BOU-10": {
+        "matchday": 10,
+        "home": "Manchester City F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sun 02 Nov, 2025",
+        "time": "16:30",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Bournemouth.html"
+      },
+      "SUN-EVE-10": {
+        "matchday": 10,
+        "home": "Sunderland A.F.C",
+        "away": "Everton F.C.",
+        "date": "Mon 03 Nov, 2025",
+        "time": "20:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Everton.html"
+      }
+    },
+    "matchday11": {
+      "TOT-MUN-11": {
+        "matchday": 11,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sat 08 Nov, 2025",
+        "time": "12:30",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Tottenham-vs-ManchesterUnited.html"
+      },
+      "EVE-FUL-11": {
+        "matchday": 11,
+        "home": "Everton F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 08 Nov, 2025",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Everton-vs-Fulham.html"
+      },
+      "WHU-BUR-11": {
+        "matchday": 11,
+        "home": "West Ham United F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 08 Nov, 2025",
+        "time": "15:00",
+        "score": "3-2",
+        "link": "../matches/Season2025|2026-WestHam-vs-Burnley.html"
+      },
+      "SUN-ARS-11": {
+        "matchday": 11,
+        "home": "Sunderland A.F.C",
+        "away": "Arsenal F.C.",
+        "date": "Sat 08 Nov, 2025",
+        "time": "17:30",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Arsenal.html"
+      },
+      "CHE-WOL-11": {
+        "matchday": 11,
+        "home": "Chelsea F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 08 Nov, 2025",
+        "time": "20:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Wolverhampton.html"
+      },
+      "AVL-BOU-11": {
+        "matchday": 11,
+        "home": "Aston Villa F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sun 09 Nov, 2025",
+        "time": "14:00",
+        "score": "4-0",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Bournemouth.html"
+      },
+      "BRE-NEW-11": {
+        "matchday": 11,
+        "home": "Brentford F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sun 09 Nov, 2025",
+        "time": "14:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-Brentford-vs-Newcastle.html"
+      },
+      "CRY-BHA-11": {
+        "matchday": 11,
+        "home": "Crystal Palace F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sun 09 Nov, 2025",
+        "time": "14:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Brighton.html"
+      },
+      "NFO-LEE-11": {
+        "matchday": 11,
+        "home": "Nottingham Forest F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sun 09 Nov, 2025",
+        "time": "14:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Leeds.html"
+      },
+      "MCI-LIV-11": {
+        "matchday": 11,
+        "home": "Manchester City F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sun 09 Nov, 2025",
+        "time": "16:30",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Liverpool.html"
+      }
+    },
+    "matchday12": {
+      "BUR-CHE-12": {
+        "matchday": 12,
+        "home": "Burnley F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sat 22 Nov, 2025",
+        "time": "12:30",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-Burnley-vs-Chelsea.html"
+      },
+      "BHA-BRE-12": {
+        "matchday": 12,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sat 22 Nov, 2025",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Brighton-vs-Brentford.html"
+      },
+      "FUL-SUN-12": {
+        "matchday": 12,
+        "home": "Fulham F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 22 Nov, 2025",
+        "time": "15:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Fulham-vs-Sunderland.html"
+      },
+      "BOU-WHU-12": {
+        "matchday": 12,
+        "home": "AFC Bournemouth",
+        "away": "West Ham United F.C.",
+        "date": "Sat 22 Nov, 2025",
+        "time": "15:00",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-WestHam.html"
+      },
+      "WOL-CRY-12": {
+        "matchday": 12,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sat 22 Nov, 2025",
+        "time": "15:00",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-CrystalPalace.html"
+      },
+      "LIV-NFO-12": {
+        "matchday": 12,
+        "home": "Liverpool F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sat 22 Nov, 2025",
+        "time": "15:00",
+        "score": "0-3",
+        "link": "../matches/Season2025|2026-Liverpool-vs-NottinghamForest.html"
+      },
+      "NEW-MCI-12": {
+        "matchday": 12,
+        "home": "Newcastle United F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sat 22 Nov, 2025",
+        "time": "17:30",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Newcastle-vs-ManchesterCity.html"
+      },
+      "LEE-AVL-12": {
+        "matchday": 12,
+        "home": "Leeds United F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sun 23 Nov, 2025",
+        "time": "14:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Leeds-vs-AstonVilla.html"
+      },
+      "ARS-TOT-12": {
+        "matchday": 12,
+        "home": "Arsenal F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sun 23 Nov, 2025",
+        "time": "16:30",
+        "score": "4-1",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Tottenham.html"
+      },
+      "MUN-EVE-12": {
+        "matchday": 12,
+        "home": "Manchester United F.C.",
+        "away": "Everton F.C.",
+        "date": "Mon 24 Nov, 2025",
+        "time": "20:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Everton.html"
+      }
+    },
+    "matchday13": {
+      "BRE-BUR-13": {
+        "matchday": 13,
+        "home": "Brentford F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 29 Nov, 2025",
+        "time": "10:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-Brentford-vs-Burnley.html"
+      },
+      "MCI-LEE-13": {
+        "matchday": 13,
+        "home": "Manchester City F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sat 29 Nov, 2025",
+        "time": "10:00",
+        "score": "3-2",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Leeds.html"
+      },
+      "SUN-BOU-13": {
+        "matchday": 13,
+        "home": "Sunderland A.F.C",
+        "away": "AFC Bournemouth",
+        "date": "Sat 29 Nov, 2025",
+        "time": "10:00",
+        "score": "3-2",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Bournemouth.html"
+      },
+      "EVE-NEW-13": {
+        "matchday": 13,
+        "home": "Everton F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sat 29 Nov, 2025",
+        "time": "12:30",
+        "score": "1-4",
+        "link": "../matches/Season2025|2026-Everton-vs-Newcastle.html"
+      },
+      "TOT-FUL-13": {
+        "matchday": 13,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 29 Nov, 2025",
+        "time": "15:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Fulham.html"
+      },
+      "CRY-MUN-13": {
+        "matchday": 13,
+        "home": "Crystal Palace F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sun 30 Aug, 2025",
+        "time": "07:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-ManchesterUnited.html"
+      },
+      "AVL-WOL-13": {
+        "matchday": 13,
+        "home": "Aston Villa F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sun 30 Aug, 2025",
+        "time": "09:05",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Wolverhampton.html"
+      },
+      "NFO-BHA-13": {
+        "matchday": 13,
+        "home": "Nottingham Forest F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sun 30 Aug, 2025",
+        "time": "09:05",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Brighton.html"
+      },
+      "WHU-LIV-13": {
+        "matchday": 13,
+        "home": "West Ham United F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sun 30 Aug, 2025",
+        "time": "09:05",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-WestHam-vs-Liverpool.html"
+      },
+      "CHE-ARS-13": {
+        "matchday": 13,
+        "home": "Chelsea F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Mon 18 Aug, 2025",
+        "time": "11:30",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Arsenal.html"
+      }
+    },
+    "matchday14": {
+      "BOU-EVE-14": {
+        "matchday": 14,
+        "home": "AFC Bournemouth",
+        "away": "Everton F.C.",
+        "date": "Tue 02 Dec, 2025",
+        "time": "19:30",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Everton.html"
+      },
+      "FUL-MCI-14": {
+        "matchday": 14,
+        "home": "Fulham F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Tue 02 Dec, 2025",
+        "time": "19:30",
+        "score": "4-5",
+        "link": "../matches/Season2025|2026-Fulham-vs-ManchesterCity.html"
+      },
+      "NEW-TOT-14": {
+        "matchday": 14,
+        "home": "Newcastle United F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Tue 02 Dec, 2025",
+        "time": "20:15",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Tottenham.html"
+      },
+      "ARS-BRE-14": {
+        "matchday": 14,
+        "home": "Arsenal F.C.",
+        "away": "Brentford F.C.",
+        "date": "Wed 03 Dec, 2025",
+        "time": "19:30",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Brentford.html"
+      },
+      "BUR-CRY-14": {
+        "matchday": 14,
+        "home": "Burnley F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Wed 03 Dec, 2025",
+        "time": "19:30",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Burnley-vs-CrystalPalace.html"
+      },
+      "BHA-AVL-14": {
+        "matchday": 14,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Wed 03 Dec, 2025",
+        "time": "20:00",
+        "score": "3-4",
+        "link": "../matches/Season2025|2026-Brighton-vs-AstonVilla.html"
+      },
+      "LEE-CHE-14": {
+        "matchday": 14,
+        "home": "Leeds United F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Wed 03 Dec, 2025",
+        "time": "20:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-Leeds-vs-Chelsea.html"
+      },
+      "LIV-SUN-14": {
+        "matchday": 14,
+        "home": "Liverpool F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Wed 03 Dec, 2025",
+        "time": "20:15",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Sunderland.html"
+      },
+      "WOL-NFO-14": {
+        "matchday": 14,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Wed 03 Dec, 2025",
+        "time": "20:15",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-NottinghamForest.html"
+      },
+      "MUN-WHU-14": {
+        "matchday": 14,
+        "home": "Manchester United F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Thu 04 Dec, 2025",
+        "time": "20:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-WestHam.html"
+      }
+    },
+    "matchday15": {
+      "AVL-ARS-15": {
+        "matchday": 15,
+        "home": "Aston Villa F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sat 06 Dec, 2025",
+        "time": "07:30",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Arsenal.html"
+      },
+      "BOU-CHE-15": {
+        "matchday": 15,
+        "home": "AFC Bournemouth",
+        "away": "Chelsea F.C.",
+        "date": "Sat 06 Dec, 2025",
+        "time": "10:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Chelsea.html"
+      },
+      "EVE-NFO-15": {
+        "matchday": 15,
+        "home": "Everton F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sat 06 Dec, 2025",
+        "time": "10:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Everton-vs-NottinghamForest.html"
+      },
+      "MCI-SUN-15": {
+        "matchday": 15,
+        "home": "Manchester City F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 06 Dec, 2025",
+        "time": "10:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Sunderland.html"
+      },
+      "NEW-BUR-15": {
+        "matchday": 15,
+        "home": "Newcastle United F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 06 Dec, 2025",
+        "time": "10:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Burnley.html"
+      },
+      "TOT-BRE-15": {
+        "matchday": 15,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sat 06 Dec, 2025",
+        "time": "10:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Brentford.html"
+      },
+      "LEE-LIV-15": {
+        "matchday": 15,
+        "home": "Leeds United F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sat 06 Dec, 2025",
+        "time": "12:30",
+        "score": "3-3",
+        "link": "../matches/Season2025|2026-Leeds-vs-Liverpool.html"
+      },
+      "BHA-WHU-15": {
+        "matchday": 15,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sun 07 Dec, 2025",
+        "time": "09:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Brighton-vs-WestHam.html"
+      },
+      "FUL-CRY-15": {
+        "matchday": 15,
+        "home": "Fulham F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sun 07 Dec, 2025",
+        "time": "11:30",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Fulham-vs-CrystalPalace.html"
+      },
+      "WOL-MUN-15": {
+        "matchday": 15,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Mon 08 Dec, 2025",
+        "time": "15:00",
+        "score": "1-4",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-ManchesterUnited.html"
+      }
+    },
+    "matchday16": {
+      "CHE-EVE-16": {
+        "matchday": 16,
+        "home": "Chelsea F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 13 Dec, 2025",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Everton.html"
+      },
+      "LIV-BHA-16": {
+        "matchday": 16,
+        "home": "Liverpool F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 13 Dec, 2025",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Brighton.html"
+      },
+      "BUR-FUL-16": {
+        "matchday": 16,
+        "home": "Burnley F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 13 Dec, 2025",
+        "time": "17:30",
+        "score": "2-3",
+        "link": "../matches/Season2025|2026-Burnley-vs-Fulham.html"
+      },
+      "ARS-WOL-16": {
+        "matchday": 16,
+        "home": "Arsenal F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 13 Dec, 2025",
+        "time": "20:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Wolverhampton.html"
+      },
+      "CRY-MCI-16": {
+        "matchday": 16,
+        "home": "Crystal Palace F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sun 14 Dec, 2025",
+        "time": "14:00",
+        "score": "0-3",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-ManchesterCity.html"
+      },
+      "NFO-TOT-16": {
+        "matchday": 16,
+        "home": "Nottingham Forest F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sun 14 Dec, 2025",
+        "time": "14:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Tottenham.html"
+      },
+      "SUN-NEW-16": {
+        "matchday": 16,
+        "home": "Sunderland A.F.C",
+        "away": "Newcastle United F.C.",
+        "date": "Sun 14 Dec, 2025",
+        "time": "14:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Newcastle.html"
+      },
+      "WHU-AVL-16": {
+        "matchday": 16,
+        "home": "West Ham United F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sun 14 Dec, 2025",
+        "time": "14:00",
+        "score": "2-3",
+        "link": "../matches/Season2025|2026-WestHam-vs-AstonVilla.html"
+      },
+      "BRE-LEE-16": {
+        "matchday": 16,
+        "home": "Brentford F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sun 14 Dec, 2025",
+        "time": "16:30",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Brentford-vs-Leeds.html"
+      },
+      "MUN-BOU-16": {
+        "matchday": 16,
+        "home": "Manchester United F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Mon 15 Dec, 2025",
+        "time": "20:00",
+        "score": "4-4",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Bournemouth.html"
+      }
+    },
+    "matchday17": {
+      "NEW-CHE-17": {
+        "matchday": 17,
+        "home": "Newcastle United F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sat 20 Dec, 2025",
+        "time": "12:30",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Chelsea.html"
+      },
+      "BOU-BUR-17": {
+        "matchday": 17,
+        "home": "AFC Bournemouth",
+        "away": "Burnley F.C.",
+        "date": "Sat 20 Dec, 2025",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Burnley.html"
+      },
+      "BHA-SUN-17": {
+        "matchday": 17,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 20 Dec, 2025",
+        "time": "15:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Brighton-vs-Sunderland.html"
+      },
+      "MCI-WHU-17": {
+        "matchday": 17,
+        "home": "Manchester City F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sat 20 Dec, 2025",
+        "time": "15:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-WestHam.html"
+      },
+      "WOL-BRE-17": {
+        "matchday": 17,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sat 20 Dec, 2025",
+        "time": "15:00",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Brentford.html"
+      },
+      "TOT-LIV-17": {
+        "matchday": 17,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sat 20 Dec, 2025",
+        "time": "17:30",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Liverpool.html"
+      },
+      "EVE-ARS-17": {
+        "matchday": 17,
+        "home": "Everton F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sat 20 Dec, 2025",
+        "time": "20:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Everton-vs-Arsenal.html"
+      },
+      "LEE-CRY-17": {
+        "matchday": 17,
+        "home": "Leeds United F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sat 20 Dec, 2025",
+        "time": "20:00",
+        "score": "4-1",
+        "link": "../matches/Season2025|2026-Leeds-vs-CrystalPalace.html"
+      },
+      "AVL-MUN-17": {
+        "matchday": 17,
+        "home": "Aston Villa F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sun 21 Dec, 2025",
+        "time": "16:30",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-ManchesterUnited.html"
+      },
+      "FUL-NFO-17": {
+        "matchday": 17,
+        "home": "Fulham F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Mon 22 Dec, 2025",
+        "time": "20:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Fulham-vs-NottinghamForest.html"
+      }
+    },
+    "matchday18": {
+      "MUN-NEW-18": {
+        "matchday": 18,
+        "home": "Manchester United F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Fri 26 Dec, 2025",
+        "time": "20:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Newcastle.html"
+      },
+      "NFO-MCI-18": {
+        "matchday": 18,
+        "home": "Nottingham Forest F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sat 27 Dec, 2025",
+        "time": "12:30",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-ManchesterCity.html"
+      },
+      "ARS-BHA-18": {
+        "matchday": 18,
+        "home": "Arsenal F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 27 Dec, 2025",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Brighton.html"
+      },
+      "BRE-BOU-18": {
+        "matchday": 18,
+        "home": "Brentford F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sat 27 Dec, 2025",
+        "time": "15:00",
+        "score": "4-1",
+        "link": "../matches/Season2025|2026-Brentford-vs-Bournemouth.html"
+      },
+      "BUR-EVE-18": {
+        "matchday": 18,
+        "home": "Burnley F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 27 Dec, 2025",
+        "time": "15:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Burnley-vs-Everton.html"
+      },
+      "LIV-WOL-18": {
+        "matchday": 18,
+        "home": "Liverpool F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 27 Dec, 2025",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Wolverhampton.html"
+      },
+      "WHU-FUL-18": {
+        "matchday": 18,
+        "home": "West Ham United F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 27 Dec, 2025",
+        "time": "15:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-WestHam-vs-Fulham.html"
+      },
+      "CHE-AVL-18": {
+        "matchday": 18,
+        "home": "Chelsea F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sat 27 Dec, 2025",
+        "time": "17:30",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Chelsea-vs-AstonVilla.html"
+      },
+      "SUN-LEE-18": {
+        "matchday": 18,
+        "home": "Sunderland A.F.C",
+        "away": "Leeds United F.C.",
+        "date": "Sun 28 Dec, 2025",
+        "time": "14:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Leeds.html"
+      },
+      "CRY-TOT-18": {
+        "matchday": 18,
+        "home": "Crystal Palace F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sun 28 Dec, 2025",
+        "time": "16:30",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Tottenham.html"
+      }
+    },
+    "matchday19": {
+      "WHU-BHA-19": {
+        "matchday": 19,
+        "home": "West Ham United F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Tue 30 Dec, 2025",
+        "time": "19:30",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-WestHam-vs-Brighton.html"
+      },
+      "CHE-BOU-19": {
+        "matchday": 19,
+        "home": "Chelsea F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Tue 30 Dec, 2025",
+        "time": "19:30",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Bournemouth.html"
+      },
+      "NFO-EVE-19": {
+        "matchday": 19,
+        "home": "Nottingham Forest F.C.",
+        "away": "Everton F.C.",
+        "date": "Tue 30 Dec, 2025",
+        "time": "19:30",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Everton.html"
+      },
+      "BUR-NEW-19": {
+        "matchday": 19,
+        "home": "Burnley F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Tue 30 Dec, 2025",
+        "time": "19:30",
+        "score": "1-3",
+        "link": "../matches/Season2025|2026-Burnley-vs-Newcastle.html"
+      },
+      "MUN-WOL-19": {
+        "matchday": 19,
+        "home": "Manchester United F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Tue 30 Dec, 2025",
+        "time": "20:15",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Wolverhampton.html"
+      },
+      "ARS-AVL-19": {
+        "matchday": 19,
+        "home": "Arsenal F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Tue 30 Dec, 2025",
+        "time": "20:15",
+        "score": "4-1",
+        "link": "../matches/Season2025|2026-Arsenal-vs-AstonVilla.html"
+      },
+      "CRY-FUL-19": {
+        "matchday": 19,
+        "home": "Crystal Palace F.C.",
+        "away": "Fulham F.C.",
+        "date": "Thu 01 Jan, 2026",
+        "time": "17:30",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Fulham.html"
+      },
+      "LIV-LEE-19": {
+        "matchday": 19,
+        "home": "Liverpool F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Thu 01 Jan, 2026",
+        "time": "17:30",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Leeds.html"
+      },
+      "BRE-TOT-19": {
+        "matchday": 19,
+        "home": "Brentford F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Thu 01 Jan, 2026",
+        "time": "20:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Brentford-vs-Tottenham.html"
+      },
+      "SUN-MCI-19": {
+        "matchday": 19,
+        "home": "Sunderland A.F.C",
+        "away": "Manchester City F.C.",
+        "date": "Thu 01 Jan, 2026",
+        "time": "20:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Sunderland-vs-ManchesterCity.html"
+      }
+    },
+    "matchday20": {
+      "AVL-NFO-20": {
+        "matchday": 20,
+        "home": "Aston Villa F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sat 03 Jan, 2026",
+        "time": "12:30",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-NottinghamForest.html"
+      },
+      "BHA-BUR-20": {
+        "matchday": 20,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 03 Jan, 2026",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Brighton-vs-Burnley.html"
+      },
+      "WOL-WHU-20": {
+        "matchday": 20,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sat 03 Jan, 2026",
+        "time": "15:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-WestHam.html"
+      },
+      "BOU-ARS-20": {
+        "matchday": 20,
+        "home": "AFC Bournemouth",
+        "away": "Arsenal F.C.",
+        "date": "Sat 03 Jan, 2026",
+        "time": "17:30",
+        "score": "2-3",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Arsenal.html"
+      },
+      "LEE-MUN-20": {
+        "matchday": 20,
+        "home": "Leeds United F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sun 04 Jan, 2026",
+        "time": "12:30",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Leeds-vs-ManchesterUnited.html"
+      },
+      "EVE-BRE-20": {
+        "matchday": 20,
+        "home": "Everton F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sun 04 Jan, 2026",
+        "time": "15:00",
+        "score": "2-4",
+        "link": "../matches/Season2025|2026-Everton-vs-Brentford.html"
+      },
+      "FUL-LIV-20": {
+        "matchday": 20,
+        "home": "Fulham F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sun 04 Jan, 2026",
+        "time": "15:00",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Fulham-vs-Liverpool.html"
+      },
+      "NEW-CRY-20": {
+        "matchday": 20,
+        "home": "Newcastle United F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sun 04 Jan, 2026",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Newcastle-vs-CrystalPalace.html"
+      },
+      "TOT-SUN-20": {
+        "matchday": 20,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sun 04 Jan, 2026",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Sunderland.html"
+      },
+      "MCI-CHE-20": {
+        "matchday": 20,
+        "home": "Manchester City F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sun 04 Jan, 2026",
+        "time": "17:30",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Chelsea.html"
+      }
+    },
+    "matchday21": {
+      "WHU-NFO-21": {
+        "matchday": 21,
+        "home": "West Ham United F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Tue 06 Jan, 2026",
+        "time": "20:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-WestHam-vs-NottinghamForest.html"
+      },
+      "CRY-AVL-21": {
+        "matchday": 21,
+        "home": "Crystal Palace F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Wed 07 Jan, 2026",
+        "time": "19:30",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-AstonVilla.html"
+      },
+      "FUL-CHE-21": {
+        "matchday": 21,
+        "home": "Fulham F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Wed 07 Jan, 2026",
+        "time": "19:30",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Fulham-vs-Chelsea.html"
+      },
+      "BRE-SUN-21": {
+        "matchday": 21,
+        "home": "Brentford F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Wed 07 Jan, 2026",
+        "time": "19:30",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Brentford-vs-Sunderland.html"
+      },
+      "BOU-TOT-21": {
+        "matchday": 21,
+        "home": "AFC Bournemouth",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Wed 07 Jan, 2026",
+        "time": "19:30",
+        "score": "3-2",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Tottenham.html"
+      },
+      "MCI-BHA-21": {
+        "matchday": 21,
+        "home": "Manchester City F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Wed 07 Jan, 2026",
+        "time": "19:30",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Brighton.html"
+      },
+      "EVE-WOL-21": {
+        "matchday": 21,
+        "home": "Everton F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Wed 07 Jan, 2026",
+        "time": "19:30",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Everton-vs-Wolverhampton.html"
+      },
+      "BUR-MUN-21": {
+        "matchday": 21,
+        "home": "Burnley F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Wed 07 Jan, 2026",
+        "time": "20:15",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Burnley-vs-ManchesterUnited.html"
+      },
+      "NEW-LEE-21": {
+        "matchday": 21,
+        "home": "Newcastle United F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Wed 07 Jan, 2026",
+        "time": "20:15",
+        "score": "4-3",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Leeds.html"
+      },
+      "ARS-LIV-21": {
+        "matchday": 21,
+        "home": "Arsenal F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Thu 08 Jan, 2026",
+        "time": "20:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Liverpool.html"
+      }
+    },
+    "matchday22": {
+      "TOT-WHU-22": {
+        "matchday": 22,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sat 17 Jan, 2026",
+        "time": "15:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Tottenham-vs-WestHam.html"
+      },
+      "LEE-FUL-22": {
+        "matchday": 22,
+        "home": "Leeds United F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 17 Jan, 2026",
+        "time": "15:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-Leeds-vs-Fulham.html"
+      },
+      "LIV-BUR-22": {
+        "matchday": 22,
+        "home": "Liverpool F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 17 Jan, 2026",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Burnley.html"
+      },
+      "SUN-CRY-22": {
+        "matchday": 22,
+        "home": "Sunderland A.F.C",
+        "away": "Crystal Palace F.C.",
+        "date": "Sat 17 Jan, 2026",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Sunderland-vs-CrystalPalace.html"
+      },
+      "CHE-BRE-22": {
+        "matchday": 22,
+        "home": "Chelsea F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sat 17 Jan, 2026",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Brentford.html"
+      },
+      "NFO-ARS-22": {
+        "matchday": 22,
+        "home": "Nottingham Forest F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sat 17 Jan, 2026",
+        "time": "17:30",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Arsenal.html"
+      },
+      "MUN-MCI-22": {
+        "matchday": 22,
+        "home": "Manchester United F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sat 17 Jan, 2026",
+        "time": "20:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-ManchesterCity.html"
+      },
+      "WOL-NEW-22": {
+        "matchday": 22,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sun 18 Jan, 2026",
+        "time": "14:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Newcastle.html"
+      },
+      "AVL-EVE-22": {
+        "matchday": 22,
+        "home": "Aston Villa F.C.",
+        "away": "Everton F.C.",
+        "date": "Sun 18 Jan, 2026",
+        "time": "16:30",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Everton.html"
+      },
+      "BHA-BOU-22": {
+        "matchday": 22,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Mon 19 Jan, 2026",
+        "time": "20:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Brighton-vs-Bournemouth.html"
+      }
+    },
+    "matchday23": {
+      "WHU-SUN-23": {
+        "matchday": 23,
+        "home": "West Ham United F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 24 Jan, 2026",
+        "time": "15:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-WestHam-vs-Sunderland.html"
+      },
+      "MCI-WOL-23": {
+        "matchday": 23,
+        "home": "Manchester City F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 24 Jan, 2026",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Wolverhampton.html"
+      },
+      "BUR-TOT-23": {
+        "matchday": 23,
+        "home": "Burnley F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sat 24 Jan, 2026",
+        "time": "15:00",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Burnley-vs-Tottenham.html"
+      },
+      "FUL-BHA-23": {
+        "matchday": 23,
+        "home": "Fulham F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 24 Jan, 2026",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Fulham-vs-Brighton.html"
+      },
+      "BOU-LIV-23": {
+        "matchday": 23,
+        "home": "AFC Bournemouth",
+        "away": "Liverpool F.C.",
+        "date": "Sat 24 Jan, 2026",
+        "time": "17:30",
+        "score": "3-2",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Liverpool.html"
+      },
+      "BRE-NFO-23": {
+        "matchday": 23,
+        "home": "Brentford F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sun 25 Jan, 2026",
+        "time": "14:00",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-Brentford-vs-NottinghamForest.html"
+      },
+      "CRY-CHE-23": {
+        "matchday": 23,
+        "home": "Crystal Palace F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sun 25 Jan, 2026",
+        "time": "14:00",
+        "score": "1-3",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Chelsea.html"
+      },
+      "NEW-AVL-23": {
+        "matchday": 23,
+        "home": "Newcastle United F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sun 25 Jan, 2026",
+        "time": "14:00",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-Newcastle-vs-AstonVilla.html"
+      },
+      "ARS-MUN-23": {
+        "matchday": 23,
+        "home": "Arsenal F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sun 25 Jan, 2026",
+        "time": "16:30",
+        "score": "2-3",
+        "link": "../matches/Season2025|2026-Arsenal-vs-ManchesterUnited.html"
+      },
+      "EVE-LEE-23": {
+        "matchday": 23,
+        "home": "Everton F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Mon 26 Jan, 2026",
+        "time": "20:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Everton-vs-Leeds.html"
+      }
+    },
+    "matchday24": {
+      "LIV-NEW-24": {
+        "matchday": 24,
+        "home": "Liverpool F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sat 31 Jan, 2026",
+        "time": "15:00",
+        "score": "4-1",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Newcastle.html"
+      },
+      "WOL-BOU-24": {
+        "matchday": 24,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sat 31 Jan, 2026",
+        "time": "15:00",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Bournemouth.html"
+      },
+      "LEE-ARS-24": {
+        "matchday": 24,
+        "home": "Leeds United F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sat 31 Jan, 2026",
+        "time": "15:00",
+        "score": "0-4",
+        "link": "../matches/Season2025|2026-Leeds-vs-Arsenal.html"
+      },
+      "BHA-EVE-24": {
+        "matchday": 24,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 31 Jan, 2026",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Brighton-vs-Everton.html"
+      },
+      "CHE-WHU-24": {
+        "matchday": 24,
+        "home": "Chelsea F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sat 31 Jan, 2026",
+        "time": "15:00",
+        "score": "3-2",
+        "link": "../matches/Season2025|2026-Chelsea-vs-WestHam.html"
+      },
+      "AVL-BRE-24": {
+        "matchday": 24,
+        "home": "Aston Villa F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sun 01 Feb, 2026",
+        "time": "09:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Brentford.html"
+      },
+      "MUN-FUL-24": {
+        "matchday": 24,
+        "home": "Manchester United F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sun 01 Feb, 2026",
+        "time": "09:00",
+        "score": "3-2",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Fulham.html"
+      },
+      "NFO-CRY-24": {
+        "matchday": 24,
+        "home": "Nottingham Forest F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sun 01 Feb, 2026",
+        "time": "09:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-CrystalPalace.html"
+      },
+      "TOT-MCI-24": {
+        "matchday": 24,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sun 01 Feb, 2026",
+        "time": "11:30",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Tottenham-vs-ManchesterCity.html"
+      },
+      "SUN-BUR-24": {
+        "matchday": 24,
+        "home": "Sunderland A.F.C",
+        "away": "Burnley F.C.",
+        "date": "Mon 02 Feb, 2026",
+        "time": "15:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Burnley.html"
+      }
+    },
+    "matchday25": {
+      "LEE-NFO-25": {
+        "matchday": 25,
+        "home": "Leeds United F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Fri 06 Feb, 2026",
+        "time": "15:00",
+        "score": "3-1",
+        "link": "../matches/Season2025|2026-Leeds-vs-NottinghamForest.html"
+      },
+      "MUN-TOT-25": {
+        "matchday": 25,
+        "home": "Manchester United F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sat 07 Feb, 2026",
+        "time": "10:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Tottenham.html"
+      },
+      "ARS-SUN-25": {
+        "matchday": 25,
+        "home": "Arsenal F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 07 Feb, 2026",
+        "time": "10:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Sunderland.html"
+      },
+      "FUL-EVE-25": {
+        "matchday": 25,
+        "home": "Fulham F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 07 Feb, 2026",
+        "time": "10:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Fulham-vs-Everton.html"
+      },
+      "BUR-WHU-25": {
+        "matchday": 25,
+        "home": "Burnley F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sat 07 Feb, 2026",
+        "time": "10:00",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-Burnley-vs-WestHam.html"
+      },
+      "WOL-CHE-25": {
+        "matchday": 25,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sat 07 Feb, 2026",
+        "time": "10:00",
+        "score": "1-3",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Chelsea.html"
+      },
+      "BOU-AVL-25": {
+        "matchday": 25,
+        "home": "AFC Bournemouth",
+        "away": "Aston Villa F.C.",
+        "date": "Sat 07 Feb, 2026",
+        "time": "10:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-AstonVilla.html"
+      },
+      "NEW-BRE-25": {
+        "matchday": 25,
+        "home": "Newcastle United F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sat 07 Feb, 2026",
+        "time": "12:30",
+        "score": "2-3",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Brentford.html"
+      },
+      "BHA-CRY-25": {
+        "matchday": 25,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sun 08 Feb, 2026",
+        "time": "09:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Brighton-vs-CrystalPalace.html"
+      },
+      "LIV-MCI-25": {
+        "matchday": 25,
+        "home": "Liverpool F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sun 08 Feb, 2026",
+        "time": "11:30",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Liverpool-vs-ManchesterCity.html"
+      }
+    },
+    "matchday26": {
+      "CHE-LEE-26": {
+        "matchday": 26,
+        "home": "Chelsea F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Tue 10 Feb, 2026",
+        "time": "15:00",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Leeds.html"
+      },
+      "EVE-BOU-26": {
+        "matchday": 26,
+        "home": "Everton F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Tue 10 Feb, 2026",
+        "time": "15:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Everton-vs-Bournemouth.html"
+      },
+      "TOT-NEW-26": {
+        "matchday": 26,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Tue 10 Feb, 2026",
+        "time": "15:00",
+        "score": "1-2",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Newcastle.html"
+      },
+      "WHU-MUN-26": {
+        "matchday": 26,
+        "home": "West Ham United F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Tue 10 Feb, 2026",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-WestHam-vs-ManchesterUnited.html"
+      },
+      "NFO-WOL-26": {
+        "matchday": 26,
+        "home": "Nottingham Forest F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Wed 11 Feb, 2026",
+        "time": "15:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Wolverhampton.html"
+      },
+      "AVL-BHA-26": {
+        "matchday": 26,
+        "home": "Aston Villa F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Wed 11 Feb, 2026",
+        "time": "15:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Brighton.html"
+      },
+      "MCI-FUL-26": {
+        "matchday": 26,
+        "home": "Manchester City F.C.",
+        "away": "Fulham F.C.",
+        "date": "Wed 11 Feb, 2026",
+        "time": "15:00",
+        "score": "3-0",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Fulham.html"
+      },
+      "CRY-BUR-26": {
+        "matchday": 26,
+        "home": "Crystal Palace F.C.",
+        "away": "Burnley F.C.",
+        "date": "Wed 11 Feb, 2026",
+        "time": "15:00",
+        "score": "2-3",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Burnley.html"
+      },
+      "SUN-LIV-26": {
+        "matchday": 26,
+        "home": "Sunderland A.F.C",
+        "away": "Liverpool F.C.",
+        "date": "Wed 11 Feb, 2026",
+        "time": "15:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Liverpool.html"
+      },
+      "BRE-ARS-26": {
+        "matchday": 26,
+        "home": "Brentford F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Thu 12 Feb, 2026",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Brentford-vs-Arsenal.html"
+      }
+    },
+    "matchday27": {
+      "MCI-NEW-27": {
+        "matchday": 27,
+        "home": "Manchester City F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sat 21 Feb, 2026",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Newcastle.html"
+      },
+      "CHE-BUR-27": {
+        "matchday": 27,
+        "home": "Chelsea F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 21 Feb, 2026",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Burnley.html"
+      },
+      "AVL-LEE-27": {
+        "matchday": 27,
+        "home": "Aston Villa F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sat 21 Feb, 2026",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Leeds.html"
+      },
+      "BRE-BHA-27": {
+        "matchday": 27,
+        "home": "Brentford F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 21 Feb, 2026",
+        "time": "15:00",
+        "score": "0-2",
+        "link": "../matches/Season2025|2026-Brentford-vs-Brighton.html"
+      },
+      "WHU-BOU-27": {
+        "matchday": 27,
+        "home": "West Ham United F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sat 21 Feb, 2026",
+        "time": "15:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-WestHam-vs-Bournemouth.html"
+      },
+      "NFO-LIV-27": {
+        "matchday": 27,
+        "home": "Nottingham Forest F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sun 22 Feb, 2026",
+        "time": "14:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Liverpool.html"
+      },
+      "CRY-WOL-27": {
+        "matchday": 27,
+        "home": "Crystal Palace F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sun 22 Feb, 2026",
+        "time": "14:00",
+        "score": "1-0",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Wolves.html"
+      },
+      "SUN-FUL-27": {
+        "matchday": 27,
+        "home": "Sunderland A.F.C",
+        "away": "Fulham F.C.",
+        "date": "Sun 22 Feb, 2026",
+        "time": "14:00",
+        "score": "1-3",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Fulham.html"
+      },
+      "TOT-ARS-27": {
+        "matchday": 27,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sun 22 Feb, 2026",
+        "time": "16:30",
+        "score": "1-4",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Arsenal.html"
+      },
+      "EVE-MUN-27": {
+        "matchday": 27,
+        "home": "Everton F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Mon 23 Feb, 2026",
+        "time": "20:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Everton-vs-ManchesterUnited.html"
+      }
+    },
+    "matchday28": {
+      "BUR-BRE-28": {
+        "matchday": 28,
+        "home": "Burnley F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sat 28 Feb, 2026",
+        "time": "15:00",
+        "score": "3-4",
+        "link": "../matches/Season2025|2026-Burnley-vs-Brentford.html"
+      },
+      "LIV-WHU-28": {
+        "matchday": 28,
+        "home": "Liverpool F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sat 28 Feb, 2026",
+        "time": "15:00",
+        "score": "5-2",
+        "link": "../matches/Season2025|2026-Liverpool-vs-WestHam.html"
+      },
+      "NEW-EVE-28": {
+        "matchday": 28,
+        "home": "Newcastle United F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 28 Feb, 2026",
+        "time": "15:00",
+        "score": "2-3",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Everton.html"
+      },
+      "BOU-SUN-28": {
+        "matchday": 28,
+        "home": "AFC Bournemouth",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 28 Feb, 2026",
+        "time": "15:00",
+        "score": "1-1",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Sunderland.html"
+      },
+      "LEE-MCI-28": {
+        "matchday": 28,
+        "home": "Leeds United F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sat 28 Feb, 2026",
+        "time": "17:30",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Leeds-vs-ManchesterCity.html"
+      },
+      "WOL-AVL-28": {
+        "matchday": 28,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Fri 27 Feb, 2026",
+        "time": "20:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-AstonVilla.html"
+      },
+      "BHA-NFO-28": {
+        "matchday": 28,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sun 01 Mar, 2026",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Brighton-vs-NottinghamForest.html"
+      },
+      "FUL-TOT-28": {
+        "matchday": 28,
+        "home": "Fulham F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sun 01 Mar, 2026",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Fulham-vs-Tottenham.html"
+      },
+      "MUN-CRY-28": {
+        "matchday": 28,
+        "home": "Manchester United F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sun 01 Mar, 2026",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-CrystalPalace.html"
+      },
+      "ARS-CHE-28": {
+        "matchday": 28,
+        "home": "Arsenal F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sun 01 Mar, 2026",
+        "time": "17:30",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Chelsea.html"
+      }
+    },
+    "matchday29": {
+      "BOU-BRE-29": {
+        "matchday": 29,
+        "home": "AFC Bournemouth",
+        "away": "Brentford F.C.",
+        "date": "Tue 03 Mar, 2026",
+        "time": "15:00",
+        "score": "0-0",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Brentford.html"
+      },
+      "EVE-BUR-29": {
+        "matchday": 29,
+        "home": "Everton F.C.",
+        "away": "Burnley F.C.",
+        "date": "Tue 03 Mar, 2026",
+        "time": "15:00",
+        "score": "2-0",
+        "link": "../matches/Season2025|2026-Everton-vs-Burnley.html"
+      },
+      "LEE-SUN-29": {
+        "matchday": 29,
+        "home": "Leeds United F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Tue 03 Mar, 2026",
+        "time": "15:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Leeds-vs-Sunderland.html"
+      },
+      "WOL-LIV-29": {
+        "matchday": 29,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Tue 03 Mar, 2026",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Liverpool.html"
+      },
+      "FUL-WHU-29": {
+        "matchday": 29,
+        "home": "Fulham F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Wed 04 Mar, 2026",
+        "time": "15:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Fulham-vs-WestHam.html"
+      },
+      "BHA-ARS-29": {
+        "matchday": 29,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Wed 04 Mar, 2026",
+        "time": "15:00",
+        "score": "0-1",
+        "link": "../matches/Season2025|2026-Brighton-vs-Arsenal.html"
+      },
+      "MCI-NFO-29": {
+        "matchday": 29,
+        "home": "Manchester City F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Wed 04 Mar, 2026",
+        "time": "15:00",
+        "score": "2-2",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-NottinghamForest.html"
+      },
+      "AVL-CHE-29": {
+        "matchday": 29,
+        "home": "Aston Villa F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Wed 04 Mar, 2026",
+        "time": "15:00",
+        "score": "1-4",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Chelsea.html"
+      },
+      "NEW-MUN-29": {
+        "matchday": 29,
+        "home": "Newcastle United F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Wed 04 Mar, 2026",
+        "time": "15:00",
+        "score": "2-1",
+        "link": "../matches/Season2025|2026-Newcastle-vs-ManchesterUnited.html"
+      },
+      "TOT-CRY-29": {
+        "matchday": 29,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Thu 05 Mar, 2026",
+        "time": "15:00",
+        "score": "1-3",
+        "link": "../matches/Season2025|2026-Tottenham-vs-CrystalPalace.html"
+      }
+    },
+    "matchday30": {
+      "BUR-BOU-30": {
+        "matchday": 30,
+        "home": "Burnley F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sat 14 Mar, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Burnley-vs-Bournemouth.html"
+      },
+      "SUN-BHA-30": {
+        "matchday": 30,
+        "home": "Sunderland A.F.C",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 14 Mar, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Brighton.html"
+      },
+      "CHE-NEW-30": {
+        "matchday": 30,
+        "home": "Chelsea F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sat 14 Mar, 2026",
+        "time": "13:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Newcastle.html"
+      },
+      "ARS-EVE-30": {
+        "matchday": 30,
+        "home": "Arsenal F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 14 Mar, 2026",
+        "time": "13:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Everton.html"
+      },
+      "WHU-MCI-30": {
+        "matchday": 30,
+        "home": "West Ham United F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sat 14 Mar, 2026",
+        "time": "16:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-WestHam-vs-ManchesterCity.html"
+      },
+      "MUN-AVL-30": {
+        "matchday": 30,
+        "home": "Manchester United F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sun 15 Mar, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-AstonVilla.html"
+      },
+      "CRY-LEE-30": {
+        "matchday": 30,
+        "home": "Crystal Palace F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sun 15 Mar, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Leeds.html"
+      },
+      "NFO-FUL-30": {
+        "matchday": 30,
+        "home": "Nottingham Forest F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sun 15 Mar, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Fulham.html"
+      },
+      "LIV-TOT-30": {
+        "matchday": 30,
+        "home": "Liverpool F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sun 15 Mar, 2026",
+        "time": "12:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Tottenham.html"
+      },
+      "BRE-WOL-30": {
+        "matchday": 30,
+        "home": "Brentford F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Mon 16 Mar, 2026",
+        "time": "16:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Brentford-vs-Wolverhampton.html"
+      }
+    },
+    "matchday31": {
+      "BOU-MUN-31": {
+        "matchday": 31,
+        "home": "AFC Bournemouth",
+        "away": "Manchester United F.C.",
+        "date": "Fri 20 Mar, 2026",
+        "time": "16:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-ManchesterUnited.html"
+      },
+      "BHA-LIV-31": {
+        "matchday": 31,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sat 21 Mar, 2026",
+        "time": "08:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Brighton-vs-Liverpool.html"
+      },
+      "FUL-BUR-31": {
+        "matchday": 31,
+        "home": "Fulham F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 21 Mar, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Fulham-vs-Burnley.html"
+      },
+      "MCI-CRY-31": {
+        "matchday": 31,
+        "home": "Manchester City F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sat 21 Mar, 2026",
+        "time": "11:00",
+        "score": "Postponed",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-CrystalPalace.html"
+      },
+      "EVE-CHE-31": {
+        "matchday": 31,
+        "home": "Everton F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sat 21 Mar, 2026",
+        "time": "13:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Everton-vs-Chelsea.html"
+      },
+      "LEE-BRE-31": {
+        "matchday": 31,
+        "home": "Leeds United F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sat 21 Mar, 2026",
+        "time": "16:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Leeds-vs-Brentford.html"
+      },
+      "NEW-SUN-31": {
+        "matchday": 31,
+        "home": "Newcastle United F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sun 22 Mar, 2026",
+        "time": "13:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Sunderland.html"
+      },
+      "AVL-WHU-31": {
+        "matchday": 31,
+        "home": "Aston Villa F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sun 22 Mar, 2026",
+        "time": "15:15",
+        "score": "",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-WestHam.html"
+      },
+      "TOT-NFO-31": {
+        "matchday": 31,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sun 22 Mar, 2026",
+        "time": "15:15",
+        "score": "",
+        "link": "../matches/Season2025|2026-Tottenham-vs-NottinghamForest.html"
+      },
+      "WOL-ARS-31": {
+        "matchday": 31,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Wed 18 Feb, 2026",
+        "time": "17:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Arsenal.html"
+      }
+    },
+    "matchday32": {
+      "WHU-WOL-32": {
+        "matchday": 32,
+        "home": "West Ham United F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Fri 10 Apr, 2026",
+        "time": "20:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-WestHam-vs-Wolverhampton.html"
+      },
+      "ARS-BOU-32": {
+        "matchday": 32,
+        "home": "Arsenal F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sat 11 Apr, 2026",
+        "time": "12:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Bournemouth.html"
+      },
+      "BRE-EVE-32": {
+        "matchday": 32,
+        "home": "Brentford F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 11 Apr, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Brentford-vs-Everton.html"
+      },
+      "BUR-BHA-32": {
+        "matchday": 32,
+        "home": "Burnley F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 11 Apr, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Burnley-vs-Brighton.html"
+      },
+      "CRY-NEW-32": {
+        "matchday": 32,
+        "home": "Crystal Palace F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sat 11 Apr, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Newcastle.html"
+      },
+      "NFO-AVL-32": {
+        "matchday": 32,
+        "home": "Nottingham Forest F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sat 11 Apr, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-AstonVilla.html"
+      },
+      "LIV-FUL-32": {
+        "matchday": 32,
+        "home": "Liverpool F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 11 Apr, 2026",
+        "time": "17:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Fulham.html"
+      },
+      "SUN-TOT-32": {
+        "matchday": 32,
+        "home": "Sunderland A.F.C",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sun 12 Apr, 2026",
+        "time": "14:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Tottenham.html"
+      },
+      "CHE-MCI-32": {
+        "matchday": 32,
+        "home": "Chelsea F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sun 12 Apr, 2026",
+        "time": "16:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Chelsea-vs-ManchesterCity.html"
+      },
+      "MUN-LEE-32": {
+        "matchday": 32,
+        "home": "Manchester United F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Mon 13 Apr, 2026",
+        "time": "20:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Leeds.html"
+      }
+    },
+    "matchday33": {
+      "BRE-FUL-33": {
+        "matchday": 33,
+        "home": "Brentford F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 18 Apr, 2026",
+        "time": "12:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Brentford-vs-Fulham.html"
+      },
+      "AVL-SUN-33": {
+        "matchday": 33,
+        "home": "Aston Villa F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 18 Apr, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Sunderland.html"
+      },
+      "LEE-WOL-33": {
+        "matchday": 33,
+        "home": "Leeds United F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 18 Apr, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Leeds-vs-Wolves.html"
+      },
+      "NEW-BOU-33": {
+        "matchday": 33,
+        "home": "Newcastle United F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sat 18 Apr, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Bournemouth.html"
+      },
+      "NFO-BUR-33": {
+        "matchday": 33,
+        "home": "Nottingham Forest F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 18 Apr, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Burnley.html"
+      },
+      "TOT-BHA-33": {
+        "matchday": 33,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 18 Apr, 2026",
+        "time": "17:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Brighton.html"
+      },
+      "CHE-MUN-33": {
+        "matchday": 33,
+        "home": "Chelsea F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sat 18 Apr, 2026",
+        "time": "20:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Chelsea-vs-ManchesterUnited.html"
+      },
+      "EVE-LIV-33": {
+        "matchday": 33,
+        "home": "Everton F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sun 19 Apr, 2026",
+        "time": "14:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Everton-vs-Liverpool.html"
+      },
+      "MCI-ARS-33": {
+        "matchday": 33,
+        "home": "Manchester City F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sun 19 Apr, 2026",
+        "time": "16:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Arsenal.html"
+      },
+      "CRY-WHU-33": {
+        "matchday": 33,
+        "home": "Crystal Palace F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Mon 20 Apr, 2026",
+        "time": "20:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-WestHam.html"
+      }
+    },
+    "matchday34": {
+      "SUN-NFO-34": {
+        "matchday": 34,
+        "home": "Sunderland A.F.C",
+        "away": "Nottingham Forest F.C.",
+        "date": "Fri 24 Apr, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Sunderland-vs-NottinghamForest.html"
+      },
+      "FUL-AVL-34": {
+        "matchday": 34,
+        "home": "Fulham F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sat 25 Apr, 2026",
+        "time": "07:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Fulham-vs-AstonVilla.html"
+      },
+      "BOU-LEE-34": {
+        "matchday": 34,
+        "home": "AFC Bournemouth",
+        "away": "Leeds United F.C.",
+        "date": "Sat 25 Apr, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-Leeds.html"
+      },
+      "LIV-CRY-34": {
+        "matchday": 34,
+        "home": "Liverpool F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sat 25 Apr, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Liverpool-vs-CrystalPalace.html"
+      },
+      "WHU-EVE-34": {
+        "matchday": 34,
+        "home": "West Ham United F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 25 Apr, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-WestHam-vs-Everton.html"
+      },
+      "WOL-TOT-34": {
+        "matchday": 34,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sat 25 Apr, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Wolves-vs-Tottenham.html"
+      },
+      "ARS-NEW-34": {
+        "matchday": 34,
+        "home": "Arsenal F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sat 25 Apr, 2026",
+        "time": "12:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Newcastle.html"
+      },
+      "BUR-MCI-34": {
+        "matchday": 34,
+        "home": "Burnley F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sun 26 Apr, 2026",
+        "time": "09:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Burnley-vs-ManchesterCity.html"
+      },
+      "BHA-CHE-34": {
+        "matchday": 34,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sun 26 Apr, 2026",
+        "time": "11:30",
+        "score": "",
+        "link": "../matches/Season2025|2026-Brighton-vs-Chelsea.html"
+      },
+      "MUN-BRE-34": {
+        "matchday": 34,
+        "home": "Manchester United F.C.",
+        "away": "Brentford F.C.",
+        "date": "Mon 27 Apr, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Brentford.html"
+      }
+    },
+    "matchday35": {
+      "BOU-CRY-35": {
+        "matchday": 35,
+        "home": "AFC Bournemouth",
+        "away": "Crystal Palace F.C.",
+        "date": "Sat 02 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-CrystalPalace.html"
+      },
+      "ARS-FUL-35": {
+        "matchday": 35,
+        "home": "Arsenal F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sat 02 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Fulham.html"
+      },
+      "AVL-TOT-35": {
+        "matchday": 35,
+        "home": "Aston Villa F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sat 02 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Tottenham.html"
+      },
+      "BRE-WHU-35": {
+        "matchday": 35,
+        "home": "Brentford F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sat 02 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Brentford-vs-WestHam.html"
+      },
+      "CHE-NFO-35": {
+        "matchday": 35,
+        "home": "Chelsea F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sat 02 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Chelsea-vs-NottinghamForest.html"
+      },
+      "EVE-MCI-35": {
+        "matchday": 35,
+        "home": "Everton F.C.",
+        "away": "Manchester City F.C.",
+        "date": "Sat 02 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Everton-vs-ManchesterCity.html"
+      },
+      "LEE-BUR-35": {
+        "matchday": 35,
+        "home": "Leeds United F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sat 02 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Leeds-vs-Burnley.html"
+      },
+      "MUN-LIV-35": {
+        "matchday": 35,
+        "home": "Manchester United F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sat 02 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-Liverpool.html"
+      },
+      "NEW-BHA-35": {
+        "matchday": 35,
+        "home": "Newcastle United F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sat 02 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Newcastle-vs-Brighton.html"
+      },
+      "WOL-SUN-35": {
+        "matchday": 35,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sat 02 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Wolves-vs-Sunderland.html"
+      }
+    },
+    "matchday36": {
+      "BHA-WOL-36": {
+        "matchday": 36,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sat 09 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Brighton-vs-Wolverhampton.html"
+      },
+      "BUR-AVL-36": {
+        "matchday": 36,
+        "home": "Burnley F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sat 09 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Burnley-vs-AstonVilla.html"
+      },
+      "CRY-EVE-36": {
+        "matchday": 36,
+        "home": "Crystal Palace F.C.",
+        "away": "Everton F.C.",
+        "date": "Sat 09 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Everton.html"
+      },
+      "FUL-BOU-36": {
+        "matchday": 36,
+        "home": "Fulham F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sat 09 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Fulham-vs-Bournemouth.html"
+      },
+      "LIV-CHE-36": {
+        "matchday": 36,
+        "home": "Liverpool F.C.",
+        "away": "Chelsea F.C.",
+        "date": "Sat 09 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Chelsea.html"
+      },
+      "MCI-BRE-36": {
+        "matchday": 36,
+        "home": "Manchester City F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sat 09 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-Brentford.html"
+      },
+      "NFO-NEW-36": {
+        "matchday": 36,
+        "home": "Nottingham Forest F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sat 09 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Newcastle.html"
+      },
+      "TOT-LEE-36": {
+        "matchday": 36,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sat 09 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Leeds.html"
+      },
+      "SUN-MUN-36": {
+        "matchday": 36,
+        "home": "Sunderland A.F.C",
+        "away": "Manchester United F.C.",
+        "date": "Sat 09 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Sunderland-vs-ManchesterUnited.html"
+      },
+      "WHU-ARS-36": {
+        "matchday": 36,
+        "home": "West Ham United F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sat 09 May, 2026",
+        "time": "15:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-WestHam-vs-Arsenal.html"
+      }
+    },
+    "matchday37": {
+      "ARS-BUR-37": {
+        "matchday": 37,
+        "home": "Arsenal F.C.",
+        "away": "Burnley F.C.",
+        "date": "Sun 17 May, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Arsenal-vs-Burnley.html"
+      },
+      "BOU-MCI-37": {
+        "matchday": 37,
+        "home": "AFC Bournemouth",
+        "away": "Manchester City F.C.",
+        "date": "Sun 17 May, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Bournemouth-vs-ManchesterCity.html"
+      },
+      "AVL-LIV-37": {
+        "matchday": 37,
+        "home": "Aston Villa F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sun 17 May, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-AstonVilla-vs-Liverpool.html"
+      },
+      "MUN-NFO-37": {
+        "matchday": 37,
+        "home": "Manchester United F.C.",
+        "away": "Nottingham Forest F.C.",
+        "date": "Sun 17 May, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-ManchesterUnited-vs-NottinghamForest.html"
+      },
+      "CHE-TOT-37": {
+        "matchday": 37,
+        "home": "Chelsea F.C.",
+        "away": "Tottenham Hotspur F.C.",
+        "date": "Sun 17 May, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Chelsea-vs-Tottenham.html"
+      },
+      "EVE-SUN-37": {
+        "matchday": 37,
+        "home": "Everton F.C.",
+        "away": "Sunderland A.F.C.",
+        "date": "Sun 17 May, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Everton-vs-Sunderland.html"
+      },
+      "NEW-WHU-37": {
+        "matchday": 37,
+        "home": "Newcastle United F.C.",
+        "away": "West Ham United F.C.",
+        "date": "Sun 17 May, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Newcastle-vs-WestHam.html"
+      },
+      "LEE-BHA-37": {
+        "matchday": 37,
+        "home": "Leeds United F.C.",
+        "away": "Brighton & Hove Albion F.C.",
+        "date": "Sun 17 May, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Leeds-vs-Brighton.html"
+      },
+      "WOL-FUL-37": {
+        "matchday": 37,
+        "home": "Wolverhampton Wanderers F.C.",
+        "away": "Fulham F.C.",
+        "date": "Sun 17 May, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Wolverhampton-vs-Fulham.html"
+      },
+      "BRE-CRY-37": {
+        "matchday": 37,
+        "home": "Brentford F.C.",
+        "away": "Crystal Palace F.C.",
+        "date": "Sun 17 May, 2026",
+        "time": "10:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Brentford-vs-CrystalPalace.html"
+      }
+    },
+    "matchday38": {
+      "BHA-MUN-38": {
+        "matchday": 38,
+        "home": "Brighton & Hove Albion F.C.",
+        "away": "Manchester United F.C.",
+        "date": "Sun 24 May, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Brighton-vs-ManchesterUnited.html"
+      },
+      "BUR-WOL-38": {
+        "matchday": 38,
+        "home": "Burnley F.C.",
+        "away": "Wolverhampton Wanderers F.C.",
+        "date": "Sun 24 May, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Burnley-vs-Wolverhampton.html"
+      },
+      "CRY-ARS-38": {
+        "matchday": 38,
+        "home": "Crystal Palace F.C.",
+        "away": "Arsenal F.C.",
+        "date": "Sun 24 May, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-CrystalPalace-vs-Arsenal.html"
+      },
+      "FUL-NEW-38": {
+        "matchday": 38,
+        "home": "Fulham F.C.",
+        "away": "Newcastle United F.C.",
+        "date": "Sun 24 May, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Fulham-vs-Newcastle.html"
+      },
+      "LIV-BRE-38": {
+        "matchday": 38,
+        "home": "Liverpool F.C.",
+        "away": "Brentford F.C.",
+        "date": "Sun 24 May, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Liverpool-vs-Brentford.html"
+      },
+      "MCI-AVL-38": {
+        "matchday": 38,
+        "home": "Manchester City F.C.",
+        "away": "Aston Villa F.C.",
+        "date": "Sun 24 May, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-ManchesterCity-vs-AstonVilla.html"
+      },
+      "NFO-BOU-38": {
+        "matchday": 38,
+        "home": "Nottingham Forest F.C.",
+        "away": "AFC Bournemouth",
+        "date": "Sun 24 May, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-NottinghamForest-vs-Bournemouth.html"
+      },
+      "SUN-CHE-38": {
+        "matchday": 38,
+        "home": "Sunderland A.F.C",
+        "away": "Chelsea F.C.",
+        "date": "Sun 24 May, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Sunderland-vs-Chelsea.html"
+      },
+      "TOT-EVE-38": {
+        "matchday": 38,
+        "home": "Tottenham Hotspur F.C.",
+        "away": "Everton F.C.",
+        "date": "Sun 24 May, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-Tottenham-vs-Everton.html"
+      },
+      "WHU-LEE-38": {
+        "matchday": 38,
+        "home": "West Ham United F.C.",
+        "away": "Leeds United F.C.",
+        "date": "Sun 24 May, 2026",
+        "time": "11:00",
+        "score": "",
+        "link": "../matches/Season2025|2026-WestHam-vs-Leeds.html"
+      }
+    }
+  },
+  "fa cup": [
+    {
+      "first round": {
+        "LUT-FGR": {
+          "fixtureType": "First Round",
+          "home": "Luton Town F.C.",
+          "away": "Forest Green Rovers F.C.",
+          "date": "Fri 31 Oct, 2025",
+          "time": "20:30",
+          "score": "4-3",
+          "link": "../matches/FACup2025|26-Luton-vs-ForestGreen.html"
+        },
+        "CHE-BRA": {
+          "fixtureType": "First Round",
+          "home": "Chelmsford City F.C.",
+          "away": "Braintree Town F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "13:00",
+          "score": "4-1",
+          "link": "../matches/FACup2025|26-Chelmsford-vs-Braintree.html"
+        },
+        "MAN-HAR": {
+          "fixtureType": "First Round",
+          "home": "Mansfield Town F.C.",
+          "away": "Harrogate Town A.F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "3-2",
+          "link": "../matches/FACup2025|26-MansfieldTown-vs-HarrogateTown.html"
+        },
+        "GRI-EBB": {
+          "fixtureType": "First Round",
+          "home": "Grimsby Town F.C.",
+          "away": "Ebbsfleet United F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "3-1",
+          "link": "../matches/FACup2025|26-GrimsbyTown-vs-Ebbsfleet.html"
+        },
+        "NEW-GIL": {
+          "fixtureType": "First Round",
+          "home": "Newport County A.F.C.",
+          "away": "Gillingham F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "6-5",
+          "link": "../matches/FACup2025|26-NewportCounty-vs-Gillingham.html"
+        },
+        "OLD-NOR": {
+          "fixtureType": "First Round",
+          "home": "Oldham Athletic A.F.C.",
+          "away": "Northampton Town F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "3-1",
+          "link": "../matches/FACup2025|26-OldhamAthletic-vs-Northampton.html"
+        },
+        "PET-CAR": {
+          "fixtureType": "First Round",
+          "home": "Peterborough United F.C.",
+          "away": "Cardiff City F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "1-0",
+          "link": "../matches/FACup2025|26-Peterborough-vs-Cardiff.html"
+        },
+        "ROT-SWI": {
+          "fixtureType": "First Round",
+          "home": "Rotherham United F.C.",
+          "away": "Swindon Town F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-Rotherham-vs-SwindonTown.html"
+        },
+        "SAL-LIN": {
+          "fixtureType": "First Round",
+          "home": "Salford City F.C.",
+          "away": "Lincoln City F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "5-3",
+          "link": "../matches/FACup2025|26-Salford-vs-LincolnCity.html"
+        },
+        "SLO-ALT": {
+          "fixtureType": "First Round",
+          "home": "Slough Town F.C.",
+          "away": "Altrincham F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "2-1",
+          "link": "../matches/FACup2025|26-Slough-vs-Altrincham.html"
+        },
+        "SPE-BAR": {
+          "fixtureType": "First Round",
+          "home": "Spennymoor Town F.C.",
+          "away": "Barrow A.F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "0-2",
+          "link": "../matches/FACup2025|26-SpennymoorTown-vs-Barrow.html"
+        },
+        "STE-CHE": {
+          "fixtureType": "First Round",
+          "home": "Stevenage F.C.",
+          "away": "Chesterfield F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "0-1",
+          "link": "../matches/FACup2025|26-Stevenage-vs-Chesterfield.html"
+        },
+        "SUT-TEL": {
+          "fixtureType": "First Round",
+          "home": "Sutton United F.C.",
+          "away": "AFC Telford United",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "2-1",
+          "link": "../matches/FACup2025|26-SuttonUnited-vs-TelfordUnited.html"
+        },
+        "TRA-STO": {
+          "fixtureType": "First Round",
+          "home": "Tranmere Rovers F.C.",
+          "away": "Stockport County F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "1-3",
+          "link": "../matches/FACup2025|26-Tranmere-vs-Stockport.html"
+        },
+        "WEA-SOU": {
+          "fixtureType": "First Round",
+          "home": "Wealdstone F.C.",
+          "away": "Southend United F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "1-0",
+          "link": "../matches/FACup2025|26-Wealdstone-vs-SouthendUnited.html"
+        },
+        "WSM-ALD": {
+          "fixtureType": "First Round",
+          "home": "Weston-super-Mare A.F.C.",
+          "away": "Aldershot Town F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "2-1",
+          "link": "../matches/FACup2025|26-Weston-super-Mare-vs-Aldershot.html"
+        },
+        "WIG-HEM": {
+          "fixtureType": "First Round",
+          "home": "Wigan Athletic F.C.",
+          "away": "Hemel Hempstead Town F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "6-4",
+          "link": "../matches/FACup2025|26-Wigan-vs-Hemel.html"
+        },
+        "WYC-PLY": {
+          "fixtureType": "First Round",
+          "home": "Wycombe Wanderers F.C.",
+          "away": "Plymouth Argyle F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "2-0",
+          "link": "../matches/FACup2025|26-Wycombe-vs-Plymouth.html"
+        },
+        "MAC-TOT": {
+          "fixtureType": "First Round",
+          "home": "Macclesfield F.C.",
+          "away": "A.F.C. Totton",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "6-3",
+          "link": "../matches/FACup2025|26-Macclesfield-vs-Totton.html"
+        },
+        "WIM-GAT": {
+          "fixtureType": "First Round",
+          "home": "AFC Wimbledon",
+          "away": "Gateshead F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "0-2",
+          "link": "../matches/FACup2025|26-Wimbledon-vs-Gateshead.html"
+        },
+        "BLP-SCU": {
+          "fixtureType": "First Round",
+          "home": "Blackpool F.C.",
+          "away": "Scunthorpe United F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "1-0",
+          "link": "../matches/FACup2025|26-Blackpool-vs-ScunthorpeUnited.html"
+        },
+        "BOL-HUD": {
+          "fixtureType": "First Round",
+          "home": "Bolton Wanderers F.C.",
+          "away": "Huddersfield Town A.F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "2-1",
+          "link": "../matches/FACup2025|26-Bolton-vs-Huddersfield.html"
+        },
+        "BOR-CRA": {
+          "fixtureType": "First Round",
+          "home": "Boreham Wood F.C.",
+          "away": "Crawley Town F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "3-0",
+          "link": "../matches/FACup2025|26-BorehamWood-vs-CrawleyTown.html"
+        },
+        "BRO-BRR": {
+          "fixtureType": "First Round",
+          "home": "Bromley F.C.",
+          "away": "Bristol Rovers F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-Bromley-vs-BristolRovers.html"
+        },
+        "BUR-STA": {
+          "fixtureType": "First Round",
+          "home": "Burton Albion F.C.",
+          "away": "St Albans City F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "6-0",
+          "link": "../matches/FACup2025|26-BurtonAlbion-vs-StAlbansCity.html"
+        },
+        "BUX-CHA": {
+          "fixtureType": "First Round",
+          "home": "Buxton F.C.",
+          "away": "Chatham Town F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "2-1",
+          "link": "../matches/FACup2025|26-Buxton-vs-Chatham.html"
+        },
+        "CAM-CHS": {
+          "fixtureType": "First Round",
+          "home": "Cambridge United F.C.",
+          "away": "Chester F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "3-0",
+          "link": "../matches/FACup2025|26-CambridgeUnited-vs-Chester.html"
+        },
+        "CHE-BRD": {
+          "fixtureType": "First Round",
+          "home": "Cheltenham Town F.C.",
+          "away": "Bradford City AFC",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "1-0",
+          "link": "../matches/FACup2025|26-Cheltenham-vs-Bradford.html"
+        },
+        "COL-MKD": {
+          "fixtureType": "First Round",
+          "home": "Colchester United F.C.",
+          "away": "Milton Keynes Dons F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "2-3",
+          "link": "../matches/FACup2025|26-ColchesterUnited-vs-MKDons.html"
+        },
+        "CRE-DON": {
+          "fixtureType": "First Round",
+          "home": "Crewe Alexandra F.C.",
+          "away": "Doncaster Rovers F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-CreweAlexandra-vs-Doncaster.html"
+        },
+        "BAR-YOR": {
+          "fixtureType": "First Round",
+          "home": "Barnsley F.C.",
+          "away": "York City F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "3-2",
+          "link": "../matches/FACup2025|26-Barnsley-vs-YorkCity.html"
+        },
+        "REA-CAR": {
+          "fixtureType": "First Round",
+          "home": "Reading F.C.",
+          "away": "Carlisle United F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "2-3",
+          "link": "../matches/FACup2025|26-Reading-vs-CarlisleUnited.html"
+        },
+        "FLE-BAR": {
+          "fixtureType": "First Round",
+          "home": "Fleetwood Town F.C.",
+          "away": "Barnet F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "2-1",
+          "link": "../matches/FACup2025|26-Fleetwood-vs-Barnet.html"
+        },
+        "FCH-EXE": {
+          "fixtureType": "First Round",
+          "home": "F.C. Halifax Town",
+          "away": "Exeter City F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "16:00",
+          "score": "0-2",
+          "link": "../matches/FACup2025|26-HalifaxTown-vs-ExeterCity.html"
+        },
+        "BRA-NOT": {
+          "fixtureType": "First Round",
+          "home": "Brackley Town F.C.",
+          "away": "Notts County F.C.",
+          "date": "Sat 1 Nov, 2025",
+          "time": "18:30",
+          "score": "6-5",
+          "link": "../matches/FACup2025|26-Brackley-vs-NottsCounty.html"
+        },
+        "SSH-SHR": {
+          "fixtureType": "First Round",
+          "home": "South Shields F.C.",
+          "away": "Shrewsbury Town F.C.",
+          "date": "Sun 2 Nov, 2025",
+          "time": "13:00",
+          "score": "1-3",
+          "link": "../matches/FACup2025|26-SouthShields-vs-Shrewsbury.html"
+        },
+        "EAS-WAL": {
+          "fixtureType": "First Round",
+          "home": "Eastleigh F.C.",
+          "away": "Walsall F.C.",
+          "date": "Sun 2 Nov, 2025",
+          "time": "15:15",
+          "score": "0-3",
+          "link": "../matches/FACup2025|26-Eastleigh-vs-Walsall.html"
+        },
+        "POR-MAL": {
+          "fixtureType": "First Round",
+          "home": "Port Vale F.C.",
+          "away": "Maldon & Tiptree F.C.",
+          "date": "Sun 2 Nov, 2025",
+          "time": "16:00",
+          "score": "5-1",
+          "link": "../matches/FACup2025|26-PortVale-vs-Maldon&Tiptree.html"
+        },
+        "GAI-ACC": {
+          "fixtureType": "First Round",
+          "home": "Gainsborough Trinity F.C.",
+          "away": "Accrington Stanley F.C.",
+          "date": "Sun 2 Nov, 2025",
+          "time": "18:15",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-Gainsborough-vs-Accrington.html"
+        },
+        "TAM-LEY": {
+          "fixtureType": "First Round",
+          "home": "Tamworth F.C.",
+          "away": "Leyton Orient F.C.",
+          "date": "Mon 3 Nov, 2025",
+          "time": "20:30",
+          "score": "0-1",
+          "link": "../matches/FACup2025|26-Tamworth-vs-LeytonOrient.html"
+        }
+      },
+      "second round": {
+        "SAL-LEY": {
+          "fixtureType": "Second Round",
+          "home": "Salford City F.C.",
+          "away": "Leyton Orient F.C.",
+          "date": "Fri 05 Dec, 2025",
+          "time": "20:30",
+          "score": "4-0",
+          "link": "../matches/FACup2025|26-Salford-vs-LeytonOrient.html"
+        },
+        "ACC-MAN": {
+          "fixtureType": "Second Round",
+          "home": "Accrington Stanley F.C.",
+          "away": "Mansfield Town F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "3-5",
+          "link": "../matches/FACup2025|26-Accrington-vs-Mansfield.html"
+        },
+        "CHE-BUX": {
+          "fixtureType": "Second Round",
+          "home": "Cheltenham Town F.C.",
+          "away": "Buxton F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "6-2",
+          "link": "../matches/FACup2025|26-Cheltenham-vs-Buxton.html"
+        },
+        "PET-BAR": {
+          "fixtureType": "Second Round",
+          "home": "Peterborough United F.C.",
+          "away": "Barnsley F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "0-1",
+          "link": "../matches/FACup2025|26-Peterborough-vs-Barnsley.html"
+        },
+        "POR-BRR": {
+          "fixtureType": "Second Round",
+          "home": "Port Vale F.C.",
+          "away": "Bristol Rovers F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "1-0",
+          "link": "../matches/FACup2025|26-PortVale-vs-BristolRovers.html"
+        },
+        "SWI-BOL": {
+          "fixtureType": "Second Round",
+          "home": "Swindon Town F.C.",
+          "away": "Bolton Wanderers F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "4-0",
+          "link": "../matches/FACup2025|26-SwindonTown-vs-Bolton.html"
+        },
+        "CHE-WSM": {
+          "fixtureType": "Second Round",
+          "home": "Chelmsford City F.C.",
+          "away": "Weston-super-Mare A.F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "0-2",
+          "link": "../matches/FACup2025|26-Chelmsford-vs-Weston-super-Mare.html"
+        },
+        "FLE-LUT": {
+          "fixtureType": "Second Round",
+          "home": "Fleetwood Town F.C.",
+          "away": "Luton Town F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "6-4",
+          "link": "../matches/FACup2025|26-Fleetwood-vs-Luton.html"
+        },
+        "STO-CAM": {
+          "fixtureType": "Second Round",
+          "home": "Stockport County F.C.",
+          "away": "Cambridge United F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "4-5",
+          "link": "../matches/FACup2025|26-Stockport-vs-CambridgeUnited.html"
+        },
+        "MKD-OLD": {
+          "fixtureType": "Second Round",
+          "home": "Milton Keynes Dons F.C.",
+          "away": "Oldham Athletic A.F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "3-1",
+          "link": "../matches/FACup2025|26-MKDons-vs-OldhamAthletic.html"
+        },
+        "GRI-WEA": {
+          "fixtureType": "Second Round",
+          "home": "Grimsby Town F.C.",
+          "away": "Wealdstone F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "4-0",
+          "link": "../matches/FACup2025|26-Grimsby-vs-Wealdstone.html"
+        },
+        "EXE-WYC": {
+          "fixtureType": "Second Round",
+          "home": "Exeter City F.C.",
+          "away": "Wycombe Wanderers F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "4-0",
+          "link": "../matches/FACup2025|26-ExeterCity-vs-Wycombe.html"
+        },
+        "WIG-BAR": {
+          "fixtureType": "Second Round",
+          "home": "Wigan Athletic F.C.",
+          "away": "Barrow A.F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "16:00",
+          "score": "6-5",
+          "link": "../matches/FACup2025|26-Wigan-vs-Barrow.html"
+        },
+        "SUT-SHR": {
+          "fixtureType": "Second Round",
+          "home": "Sutton United F.C.",
+          "away": "Shrewsbury Town F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "18:15",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-SuttonUnited-vs-Shrewsbury.html"
+        },
+        "CHE-DON": {
+          "fixtureType": "Second Round",
+          "home": "Chesterfield F.C.",
+          "away": "Doncaster Rovers F.C.",
+          "date": "Sat 06 Dec, 2025",
+          "time": "20:30",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-Chesterfield-vs-Doncaster.html"
+        },
+        "SLO-MAC": {
+          "fixtureType": "Second Round",
+          "home": "Slough Town F.C.",
+          "away": "Macclesfield F.C.",
+          "date": "Sun 07 Dec, 2025",
+          "time": "13:30",
+          "score": "1-3",
+          "link": "../matches/FACup2025|26-Slough-vs-Macclesfield.html"
+        },
+        "BOR-NEW": {
+          "fixtureType": "Second Round",
+          "home": "Boreham Wood F.C.",
+          "away": "Newport County A.F.C.",
+          "date": "Sun 07 Dec, 2025",
+          "time": "15:30",
+          "score": "3-0",
+          "link": "../matches/FACup2025|26-BorehamWood-vs-NewportCounty.html"
+        },
+        "GAT-WAL": {
+          "fixtureType": "Second Round",
+          "home": "Gateshead F.C.",
+          "away": "Walsall F.C.",
+          "date": "Sun 07 Dec, 2025",
+          "time": "16:30",
+          "score": "0-2",
+          "link": "../matches/FACup2025|26-Gateshead-vs-Walsall.html"
+        },
+        "BLP-CAR": {
+          "fixtureType": "Second Round",
+          "home": "Blackpool F.C.",
+          "away": "Carlisle United F.C.",
+          "date": "Sun 07 Dec, 2025",
+          "time": "18:30",
+          "score": "4-1",
+          "link": "../matches/FACup2025|26-Blackpool-vs-CarlisleUnited.html"
+        },
+        "BRA-BUR": {
+          "fixtureType": "Second Round",
+          "home": "Brackley Town F.C.",
+          "away": "Burton Albion F.C.",
+          "date": "Sun 07 Dec, 2025",
+          "time": "20:30",
+          "score": "1-3",
+          "link": "../matches/FACup2025|26-Brackley-vs-Burton.html"
+        }
+      },
+      "third round": {
+        "MKD-OXF": {
+          "fixtureType": "Third Round",
+          "home": "Milton Keynes Dons F.C.",
+          "away": "Oxford United",
+          "date": "Fri 09 Jan, 2026",
+          "time": "20:30",
+          "score": "4-5",
+          "link": "../matches/FACup2025|26-MKDons-vs-OxfordUnited.html"
+        },
+        "WRE-NFO": {
+          "fixtureType": "Third Round",
+          "home": "Wrexham A.F.C.",
+          "away": "Nottingham Forest F.C.",
+          "date": "Fri 09 Jan, 2026",
+          "time": "20:30",
+          "score": "7-6",
+          "link": "../matches/FACup2025|26-Wrexham-vs-NottinghamForest.html"
+        },
+        "POR-FLE": {
+          "fixtureType": "Third Round",
+          "home": "Port Vale F.C.",
+          "away": "Fleetwood Town F.C.",
+          "date": "Fri 09 Jan, 2026",
+          "time": "20:30",
+          "score": "1-0",
+          "link": "../matches/FACup2025|26-PortVale-vs-Fleetwood.html"
+        },
+        "PNE-WIG": {
+          "fixtureType": "Third Round",
+          "home": "Preston North End F.C.",
+          "away": "Wigan Athletic F.C.",
+          "date": "Fri 09 Jan, 2026",
+          "time": "20:30",
+          "score": "0-1",
+          "link": "../matches/FACup2025|26-Preston-vs-Wigan.html"
+        },
+        "EVE-SUN": {
+          "fixtureType": "Third Round",
+          "home": "Everton F.C.",
+          "away": "Sunderland A.F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "13:15",
+          "score": "1-4",
+          "link": "../matches/FACup2025|26-Everton-vs-Sunderland.html"
+        },
+        "CHE-LEI": {
+          "fixtureType": "Third Round",
+          "home": "Cheltenham Town F.C.",
+          "away": "Leicester City F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "13:15",
+          "score": "0-2",
+          "link": "../matches/FACup2025|26-Cheltenham-vs-Leicester.html"
+        },
+        "WOL-SHR": {
+          "fixtureType": "Third Round",
+          "home": "Wolverhampton Wanderers F.C.",
+          "away": "Shrewsbury Town F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "13:15",
+          "score": "6-1",
+          "link": "../matches/FACup2025|26-Wolverhampton-vs-Shrewsbury.html"
+        },
+        "MAC-CRY": {
+          "fixtureType": "Third Round",
+          "home": "Macclesfield F.C.",
+          "away": "Crystal Palace F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "13:15",
+          "score": "2-1",
+          "link": "../matches/FACup2025|26-Macclesfield-vs-CrystalPalace.html"
+        },
+        "MCI-EXE": {
+          "fixtureType": "Third Round",
+          "home": "Manchester City F.C.",
+          "away": "Exeter City F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "16:00",
+          "score": "10-1",
+          "link": "../matches/FACup2025|26-ManchesterCity-vs-ExeterCity.html"
+        },
+        "SHW-BRE": {
+          "fixtureType": "Third Round",
+          "home": "Sheffield Wednesday F.C.",
+          "away": "Brentford F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "16:00",
+          "score": "0-2",
+          "link": "../matches/FACup2025|26-SheffieldWednesday-vs-Brentford.html"
+        },
+        "FUL-MID": {
+          "fixtureType": "Third Round",
+          "home": "Fulham F.C.",
+          "away": "Middlesbrough F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "16:00",
+          "score": "3-1",
+          "link": "../matches/FACup2025|26-Fulham-vs-Middlesbrough.html"
+        },
+        "BUR-MIL": {
+          "fixtureType": "Third Round",
+          "home": "Burnley F.C.",
+          "away": "Millwall F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "16:00",
+          "score": "5-1",
+          "link": "../matches/FACup2025|26-Burnley-vs-Millwall.html"
+        },
+        "IPS-BLP": {
+          "fixtureType": "Third Round",
+          "home": "Ipswich Town F.C.",
+          "away": "Blackpool F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "16:00",
+          "score": "2-1",
+          "link": "../matches/FACup2025|26-Ipswich-vs-Blackpool.html"
+        },
+        "STK-COV": {
+          "fixtureType": "Third Round",
+          "home": "Stoke City F.C.",
+          "away": "Coventry City F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "16:00",
+          "score": "1-0",
+          "link": "../matches/FACup2025|26-StokeCity-vs-Coventry.html"
+        },
+        "BOR-BUR": {
+          "fixtureType": "Third Round",
+          "home": "Boreham Wood F.C.",
+          "away": "Burton Albion F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "16:00",
+          "score": "0-5",
+          "link": "../matches/FACup2025|26-BorehamWood-vs-BurtonAlbion.html"
+        },
+        "DON-SOU": {
+          "fixtureType": "Third Round",
+          "home": "Doncaster Rovers F.C.",
+          "away": "Southampton F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "16:00",
+          "score": "2-3",
+          "link": "../matches/FACup2025|26-Doncaster-vs-Southampton.html"
+        },
+        "NEW-BOU": {
+          "fixtureType": "Third Round",
+          "home": "Newcastle United F.C.",
+          "away": "AFC Bournemouth",
+          "date": "Sat 10 Jan, 2026",
+          "time": "16:00",
+          "score": "10-9",
+          "link": "../matches/FACup2025|26-Newcastle-vs-Bournemouth.html"
+        },
+        "TOT-AVL": {
+          "fixtureType": "Third Round",
+          "home": "Tottenham Hotspur F.C.",
+          "away": "Aston Villa F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "18:45",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-Tottenham-vs-AstonVilla.html"
+        },
+        "GRI-WSM": {
+          "fixtureType": "Third Round",
+          "home": "Grimsby Town F.C.",
+          "away": "Weston-super-Mare A.F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "18:45",
+          "score": "3-2",
+          "link": "../matches/FACup2025|26-GrimsbyTown-vs-Weston-super-Mare.html"
+        },
+        "BCY-WAT": {
+          "fixtureType": "Third Round",
+          "home": "Bristol City F.C.",
+          "away": "Watford F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "18:45",
+          "score": "5-1",
+          "link": "../matches/FACup2025|26-BristolCity-vs-Watford.html"
+        },
+        "CAM-BIR": {
+          "fixtureType": "Third Round",
+          "home": "Cambridge United F.C.",
+          "away": "Birmingham City F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "18:45",
+          "score": "2-3",
+          "link": "../matches/FACup2025|26-CambridgeUnited-vs-Birmingham.html"
+        },
+        "CHA-CHE": {
+          "fixtureType": "Third Round",
+          "home": "Charlton Athletic F.C.",
+          "away": "Chelsea F.C.",
+          "date": "Sat 10 Jan, 2026",
+          "time": "21:00",
+          "score": "1-5",
+          "link": "../matches/FACup2025|26-Charlton-vs-Chelsea.html"
+        },
+        "DER-LEE": {
+          "fixtureType": "Third Round",
+          "home": "Derby County F.C.",
+          "away": "Leeds United F.C.",
+          "date": "Sun 11 Jan, 2026",
+          "time": "13:00",
+          "score": "1-3",
+          "link": "../matches/FACup2025|26-Derby-vs-Leeds.html"
+        },
+        "POR-ARS": {
+          "fixtureType": "Third Round",
+          "home": "Portsmouth F.C.",
+          "away": "Arsenal F.C.",
+          "date": "Sun 11 Jan, 2026",
+          "time": "15:00",
+          "score": "1-4",
+          "link": "../matches/FACup2025|26-Portsmouth-vs-Arsenal.html"
+        },
+        "HUL-BLB": {
+          "fixtureType": "Third Round",
+          "home": "Hull City A.F.C.",
+          "away": "Blackburn Rovers F.C.",
+          "date": "Sun 11 Jan, 2026",
+          "time": "15:30",
+          "score": "4-3",
+          "link": "../matches/FACup2025|26-HullCity-vs-Blackburn.html"
+        },
+        "SWA-WBA": {
+          "fixtureType": "Third Round",
+          "home": "Swansea City A.F.C.",
+          "away": "West Bromwich Albion F.C.",
+          "date": "Sun 11 Jan, 2026",
+          "time": "15:30",
+          "score": "7-8",
+          "link": "../matches/FACup2025|26-Swansea-vs-WestBrom.html"
+        },
+        "SHU-MAN": {
+          "fixtureType": "Third Round",
+          "home": "Sheffield United F.C.",
+          "away": "Mansfield Town F.C.",
+          "date": "Sun 11 Jan, 2026",
+          "time": "15:30",
+          "score": "3-4",
+          "link": "../matches/FACup2025|26-SheffieldUnited-vs-MansfieldTown.html"
+        },
+        "NOR-WAL": {
+          "fixtureType": "Third Round",
+          "home": "Norwich City F.C.",
+          "away": "Walsall F.C.",
+          "date": "Sun 11 Jan, 2026",
+          "time": "15:30",
+          "score": "5-1",
+          "link": "../matches/FACup2025|26-Norwich-vs-Walsall.html"
+        },
+        "WHU-QPR": {
+          "fixtureType": "Third Round",
+          "home": "West Ham United F.C.",
+          "away": "Queens Park Rangers F.C.",
+          "date": "Sun 11 Jan, 2026",
+          "time": "15:30",
+          "score": "2-1",
+          "link": "../matches/FACup2025|26-WestHam-vs-QueensParkRangers.html"
+        },
+        "MUN-BHA": {
+          "fixtureType": "Third Round",
+          "home": "Manchester United F.C.",
+          "away": "Brighton & Hove Albion F.C.",
+          "date": "Sun 11 Jan, 2026",
+          "time": "17:30",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-ManchesterUnited-vs-Brighton.html"
+        },
+        "LIV-BAR": {
+          "fixtureType": "Third Round",
+          "home": "Liverpool F.C.",
+          "away": "Barnsley F.C.",
+          "date": "Sun 11 Jan, 2026",
+          "time": "20:45",
+          "score": "4-1",
+          "link": "../matches/FACup2025|26-Liverpool-vs-Barnsley.html"
+        },
+        "SAL-SWI": {
+          "fixtureType": "Third Round",
+          "home": "Salford City F.C.",
+          "away": "Swindon Town F.C.",
+          "date": "Sun 11 Jan, 2026",
+          "time": "20:45",
+          "score": "3-2",
+          "link": "../matches/FACup2025|26-Salford-vs-Swindon.html"
+        }
+      },
+      "fourth round": {
+        "HUL-CHE": {
+          "fixtureType": "Fourth Round",
+          "home": "Hull City A.F.C.",
+          "away": "Chelsea F.C.",
+          "date": "Fri 13 Feb, 2026",
+          "time": "20:45",
+          "score": "0-4",
+          "link": "../matches/FACup2025|26-HullCity-vs-Chelsea.html"
+        },
+        "WRE-IPS": {
+          "fixtureType": "Fourth Round",
+          "home": "Wrexham A.F.C.",
+          "away": "Ipswich Town F.C.",
+          "date": "Fri 13 Feb, 2026",
+          "time": "20:45",
+          "score": "1-0",
+          "link": "../matches/FACup2025|26-Wrexham-vs-Ipswich.html"
+        },
+        "BUR-WHU": {
+          "fixtureType": "Fourth Round",
+          "home": "Burton Albion F.C.",
+          "away": "West Ham United F.C.",
+          "date": "Sat 14 Feb, 2026",
+          "time": "13:15",
+          "score": "0-1",
+          "link": "../matches/FACup2025|26-BurtonAlbion-vs-WestHam.html"
+        },
+        "BUR-MAN": {
+          "fixtureType": "Fourth Round",
+          "home": "Burnley F.C.",
+          "away": "Mansfield Town F.C.",
+          "date": "Sat 14 Feb, 2026",
+          "time": "16:00",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-Burnley-vs-MansfieldTown.html"
+        },
+        "MCI-SAL": {
+          "fixtureType": "Fourth Round",
+          "home": "Manchester City F.C.",
+          "away": "Salford City F.C.",
+          "date": "Sat 14 Feb, 2026",
+          "time": "16:00",
+          "score": "2-0",
+          "link": "../matches/FACup2025|26-ManchesterCity-vs-Salford.html"
+        },
+        "NOR-WBA": {
+          "fixtureType": "Fourth Round",
+          "home": "Norwich City F.C.",
+          "away": "West Bromwich Albion F.C.",
+          "date": "Sat 14 Feb, 2026",
+          "time": "16:00",
+          "score": "3-1",
+          "link": "../matches/FACup2025|26-Norwich-vs-WestBrom.html"
+        },
+        "SOU-LEI": {
+          "fixtureType": "Fourth Round",
+          "home": "Southampton F.C.",
+          "away": "Leicester City F.C.",
+          "date": "Sat 14 Feb, 2026",
+          "time": "16:00",
+          "score": "2-1",
+          "link": "../matches/FACup2025|26-Southampton-vs-Leicester.html"
+        },
+        "AVL-NEW": {
+          "fixtureType": "Fourth Round",
+          "home": "Aston Villa F.C.",
+          "away": "Newcastle United F.C.",
+          "date": "Sat 14 Feb, 2026",
+          "time": "18:45",
+          "score": "1-3",
+          "link": "../matches/FACup2025|26-AstonVilla-vs-Newcastle.html"
+        },
+        "LIV-BHA": {
+          "fixtureType": "Fourth Round",
+          "home": "Liverpool F.C.",
+          "away": "Brighton & Hove Albion F.C.",
+          "date": "Sat 14 Feb, 2026",
+          "time": "21:00",
+          "score": "3-0",
+          "link": "../matches/FACup2025|26-Liverpool-vs-Brighton.html"
+        },
+        "BIR-LEE": {
+          "fixtureType": "Fourth Round",
+          "home": "Birmingham City F.C.",
+          "away": "Leeds United F.C.",
+          "date": "Sun 15 Feb, 2026",
+          "time": "13:00",
+          "score": "3-5",
+          "link": "../matches/FACup2025|26-Birmingham-vs-Leeds.html"
+        },
+        "GRI-WOL": {
+          "fixtureType": "Fourth Round",
+          "home": "Grimsby Town F.C.",
+          "away": "Wolverhampton Wanderers F.C.",
+          "date": "Sun 15 Feb, 2026",
+          "time": "14:30",
+          "score": "0-1",
+          "link": "../matches/FACup2025|26-Grimsby-vs-Wolverhampton.html"
+        },
+        "OXF-SUN": {
+          "fixtureType": "Fourth Round",
+          "home": "Oxford United F.C.",
+          "away": "Sunderland A.F.C.",
+          "date": "Sun 15 Feb, 2026",
+          "time": "15:00",
+          "score": "0-1",
+          "link": "../matches/FACup2025|26-OxfordUnited-vs-Sunderland.html"
+        },
+        "STK-FUL": {
+          "fixtureType": "Fourth Round",
+          "home": "Stoke City F.C.",
+          "away": "Fulham F.C.",
+          "date": "Sun 15 Feb, 2026",
+          "time": "15:00",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-StokeCity-vs-Fulham.html"
+        },
+        "ARS-WIG": {
+          "fixtureType": "Fourth Round",
+          "home": "Arsenal F.C.",
+          "away": "Wigan Athletic F.C.",
+          "date": "Sun 15 Feb, 2026",
+          "time": "17:30",
+          "score": "4-0",
+          "link": "../matches/FACup2025|26-Arsenal-vs-Wigan.html"
+        },
+        "MAC-BRE": {
+          "fixtureType": "Fourth Round",
+          "home": "Macclesfield F.C.",
+          "away": "Brentford F.C.",
+          "date": "Mon 16 Feb, 2026",
+          "time": "20:30",
+          "score": "0-1",
+          "link": "../matches/FACup2025|26-Macclesfield-vs-Brentford.html"
+        },
+        "POR-BCY": {
+          "fixtureType": "Fourth Round",
+          "home": "Port Vale F.C.",
+          "away": "Bristol City F.C.",
+          "date": "Mon 16 Feb, 2026",
+          "time": "20:45",
+          "score": "1-0",
+          "link": "../matches/FACup2025|26-PortVale-vs-BristolCity.html"
+        }
+      },
+      "round of 16": {
+        "WOL-LIV": {
+          "fixtureType": "Round of 16",
+          "home": "Wolverhampton Wanderers F.C.",
+          "away": "Liverpool F.C.",
+          "date": "Fri 06 Mar, 2026",
+          "time": "21:00",
+          "score": "1-3",
+          "link": "../matches/FACup2025|26-Wolverhampton-vs-Liverpool.html"
+        },
+        "MAN-ARS": {
+          "fixtureType": "Round of 16",
+          "home": "Mansfield Town F.C.",
+          "away": "Arsenal F.C.",
+          "date": "Sat 07 Mar, 2026",
+          "time": "13:15",
+          "score": "1-2",
+          "link": "../matches/FACup2025|26-Mansfield-vs-Arsenal.html"
+        },
+        "WRE-CHE": {
+          "fixtureType": "Round of 16",
+          "home": "Wrexham A.F.C.",
+          "away": "Chelsea F.C.",
+          "date": "Sat 07 Mar, 2026",
+          "time": "18:45",
+          "score": "2-4",
+          "link": "../matches/FACup2025|26-Wrexham-vs-Chelsea.html"
+        },
+        "NEW-MCI": {
+          "fixtureType": "Round of 16",
+          "home": "Newcastle United F.C.",
+          "away": "Manchester City F.C.",
+          "date": "Sat 07 Mar, 2026",
+          "time": "21:00",
+          "score": "1-3",
+          "link": "../matches/FACup2025|26-Newcastle-vs-ManchesterCity.html"
+        },
+        "FUL-SOU": {
+          "fixtureType": "Round of 16",
+          "home": "Fulham F.C.",
+          "away": "Southampton F.C.",
+          "date": "Sun 08 Mar, 2026",
+          "time": "13:00",
+          "score": "0-1",
+          "link": "../matches/FACup2025|26-Fulham-vs-Southampton.html"
+        },
+        "POR-SUN": {
+          "fixtureType": "Round of 16",
+          "home": "Port Vale F.C.",
+          "away": "Sunderland A.F.C.",
+          "date": "Sun 08 Mar, 2026",
+          "time": "14:30",
+          "score": "1-0",
+          "link": "../matches/FACup2025|26-PortVale-vs-Sunderland.html"
+        },
+        "LEE-NOR": {
+          "fixtureType": "Round of 16",
+          "home": "Leeds United F.C.",
+          "away": "Norwich City F.C.",
+          "date": "Sun 08 Mar, 2026",
+          "time": "17:30",
+          "score": "3-0",
+          "link": "../matches/FACup2025|26-Leeds-vs-Norwich.html"
+        },
+        "WHU-BRE": {
+          "fixtureType": "Round of 16",
+          "home": "West Ham United F.C.",
+          "away": "Brentford F.C.",
+          "date": "Mon 09 Mar, 2026",
+          "time": "20:30",
+          "score": "7-5",
+          "link": "../matches/FACup2025|26-WestHam-vs-Brentford.html"
+        }
+      },
+      "quarter-finals": {
+        "MCI-LIV": {
+          "fixtureType": "Quarter-final",
+          "home": "Manchester City F.C.",
+          "away": "Liverpool F.C.",
+          "date": "Sat 04 Apr, 2026",
+          "time": "12:45",
+          "score": "",
+          "link": "../matches/FACup2025|26-ManchesterCity-vs-Liverpool.html"
+        },
+        "CHE-POR": {
+          "fixtureType": "Quarter-final",
+          "home": "Chelsea F.C.",
+          "away": "Port Vale F.C.",
+          "date": "Sat 04 Apr, 2026",
+          "time": "17:15",
+          "score": "",
+          "link": "../matches/FACup2025|26-Chelsea-vs-PortVale.html"
+        },
+        "SOU-ARS": {
+          "fixtureType": "Quarter-final",
+          "home": "Southampton F.C.",
+          "away": "Arsenal F.C.",
+          "date": "Sat 04 Apr, 2026",
+          "time": "20:00",
+          "score": "",
+          "link": "../matches/FACup2025|26-Southampton-vs-Arsenal.html"
+        },
+        "WHU-LEE": {
+          "fixtureType": "Quarter-final",
+          "home": "West Ham United F.C.",
+          "away": "Leeds United F.C.",
+          "date": "Sat 04 Apr, 2026",
+          "time": "16:30",
+          "score": "",
+          "link": "../matches/FACup2025|26-WestHam-vs-Leeds.html"
+        }
+      },
+      "semi-finals": {},
+      "final": {}
+    }
+  ],
+  "efl cup": [
+    {
+      "first preliminary round": {},
+      "first round": {},
+      "second round": {},
+      "third round": {},
+      "fourth round": {},
+      "quarter-finals": {},
+      "semi-finals": {},
+      "final": {
+        "ARS-MCI": {
+          "fixtureType": "Final",
+          "home": "Arsenal F.C.",
+          "away": "Manchester City F.C.",
+          "date": "Sun 22 Mar, 2026",
+          "time": "17:30",
+          "score": "",
+          "link": "../matches/EFLCup2025|26-Arsenal-vs-ManchesterCity.html"
+        }
+      }
+    }
+  ],
+  "community shield": [
+    {
+      "CRY-LIV": {
+        "fixtureType": "Final",
+        "home": "Crystal Palace F.C.",
+        "away": "Liverpool F.C.",
+        "date": "Sun 10 Aug, 2025",
+        "time": "16:00",
+        "score": "5-4",
+        "link": "../matches/CommunityShield2025-CrystalPalace-vs-Liverpool.html"
+      }
+    }
+  ],
+  "continental": {
+    "uefa champions league": [
+      {
+        "league-phase-matchday-1": {
+          "ATH-ARS": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Athletic Club",
+            "away": "Arsenal F.C.",
+            "date": "Tue 16 Sep, 2025",
+            "time": "12:45",
+            "score": "0-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-AthleticClub-vs-Arsenal.html"
+          },
+          "TOT-VIL": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Tottenham Hotspur F.C.",
+            "away": "Villarreal CF",
+            "date": "Tue 16 Sep, 2025",
+            "time": "15:00",
+            "score": "1-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-TottenhamHotspur-vs-Villarreal.html"
+          },
+          "FCB-CHE": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "FC Bayern Munich",
+            "away": "Chelsea F.C.",
+            "date": "Wed 17 Sep, 2025",
+            "time": "15:00",
+            "score": "3-1",
+            "link": "../matches/UEFAChampionsLeague2025|26-BayernMunich-vs-Chelsea.html"
+          },
+          "LIV-ATM": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Liverpool F.C.",
+            "away": "Atlético de Madrid",
+            "date": "Wed 17 Sep, 2025",
+            "time": "15:00",
+            "score": "3-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-Liverpool-vs-AtléticoMadrid.html"
+          },
+          "MCI-NAP": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Manchester City F.C.",
+            "away": "SSC Napoli",
+            "date": "Thu 18 Sep, 2025",
+            "time": "15:00",
+            "score": "2-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-ManchesterCity-vs-Napoli.html"
+          },
+          "NEW-FCB": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Newcastle United F.C.",
+            "away": "FC Barcelona",
+            "date": "Thu 18 Sep, 2025",
+            "time": "15:00",
+            "score": "1-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-Newcastle-vs-Barcelona.html"
+          }
+        }
+      },
+      {
+        "league-phase-matchday-2": {
+          "CHE-SLB": {
+            "fixtureType": "League Phase — Matchday 2",
+            "home": "Chelsea F.C.",
+            "away": "S.L. Benfica",
+            "date": "Tue 30 Sep, 2025",
+            "time": "15:00",
+            "score": "1-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-Chelsea-vs-Benfica.html"
+          },
+          "BGL-TOT": {
+            "fixtureType": "League Phase — Matchday 2",
+            "home": "FK Bodø/Glimt",
+            "away": "Tottenham Hotspur F.C.",
+            "date": "Tue 30 Sep, 2025",
+            "time": "15:00",
+            "score": "2-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-Bodø/Glimt-vs-TottenhamHotspur.html"
+          },
+          "GAL-LIV": {
+            "fixtureType": "League Phase — Matchday 2",
+            "home": "Galatasaray S.K.",
+            "away": "Liverpool F.C.",
+            "date": "Tue 30 Sep, 2025",
+            "time": "15:00",
+            "score": "1-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-Galatasaray-vs-Liverpool.html"
+          },
+          "USG-NEW": {
+            "fixtureType": "League Phase — Matchday 2",
+            "home": "Royale Union Saint-Gilloise",
+            "away": "Newcastle United F.C.",
+            "date": "Wed 01 Oct, 2025",
+            "time": "12:45",
+            "score": "0-4",
+            "link": "../matches/UEFAChampionsLeague2025|26-UnionSG-vs-Newcastle.html"
+          },
+          "ARS-OLY": {
+            "fixtureType": "League Phase — Matchday 2",
+            "home": "Arsenal F.C.",
+            "away": "Olympiacos F.C.",
+            "date": "Wed 01 Oct, 2025",
+            "time": "15:00",
+            "score": "2-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-Arsenal-vs-Olympiacos.html"
+          },
+          "ASM-MCI": {
+            "fixtureType": "League Phase — Matchday 2",
+            "home": "AS Monaco",
+            "away": "Manchester City F.C.",
+            "date": "Wed 01 Oct, 2025",
+            "time": "15:00",
+            "score": "2-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-Monaco-vs-ManchesterCity.html"
+          }
+        }
+      },
+      {
+        "league-phase-matchday-3": {
+          "ARS-ATM": {
+            "fixtureType": "League Phase — Matchday 3",
+            "home": "Arsenal F.C.",
+            "away": "Atlético de Madrid",
+            "date": "Tue 21 Oct, 2025",
+            "time": "15:00",
+            "score": "4-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-Arsenal-vs-AtléticoMadrid.html"
+          },
+          "VIL-MCI": {
+            "fixtureType": "League Phase — Matchday 3",
+            "home": "Villarreal CF",
+            "away": "Manchester City F.C.",
+            "date": "Tue 21 Sep, 2025",
+            "time": "15:00",
+            "score": "0-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-Villarreal-vs-ManchesterCity.html"
+          },
+          "NEW-SLB": {
+            "fixtureType": "League Phase — Matchday 3",
+            "home": "Newcastle United F.C.",
+            "away": "S.L. Benfica",
+            "date": "Tue 21 Sep, 2025",
+            "time": "15:00",
+            "score": "3-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-Newcastle-vs-Benfica.html"
+          },
+          "CHE-AJX": {
+            "fixtureType": "League Phase — Matchday 3",
+            "home": "Chelsea F.C.",
+            "away": "AFC Ajax",
+            "date": "Wed 22 Oct, 2025",
+            "time": "15:00",
+            "score": "5-1",
+            "link": "../matches/UEFAChampionsLeague2025|26-Chelsea-vs-Ajax.html"
+          },
+          "ARS-OLY": {
+            "fixtureType": "League Phase — Matchday 3",
+            "home": "Arsenal F.C.",
+            "away": "Olympiacos F.C.",
+            "date": "Wed 01 Oct, 2025",
+            "time": "15:00",
+            "score": "2-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-Arsenal-vs-Olympiacos.html"
+          },
+          "ASM-MCI": {
+            "fixtureType": "League Phase — Matchday 3",
+            "home": "AS Monaco",
+            "away": "Manchester City F.C.",
+            "date": "Wed 01 Oct, 2025",
+            "time": "15:00",
+            "score": "2-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-Monaco-vs-ManchesterCity.html"
+          }
+        }
+      },
+      {
+        "league-phase-matchday-4": {
+          "ATH-ARS": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Athletic Club",
+            "away": "Arsenal F.C.",
+            "date": "Tue 16 Sep, 2025",
+            "time": "12:45",
+            "score": "0-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-AthleticClub-vs-Arsenal.html"
+          }
+        }
+      },
+      {
+        "league-phase-matchday-5": {
+          "ATH-ARS": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Athletic Club",
+            "away": "Arsenal F.C.",
+            "date": "Tue 16 Sep, 2025",
+            "time": "12:45",
+            "score": "0-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-AthleticClub-vs-Arsenal.html"
+          }
+        }
+      },
+      {
+        "league-phase-matchday-6": {
+          "ATH-ARS": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Athletic Club",
+            "away": "Arsenal F.C.",
+            "date": "Tue 16 Sep, 2025",
+            "time": "12:45",
+            "score": "0-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-AthleticClub-vs-Arsenal.html"
+          }
+        }
+      },
+      {
+        "league-phase-matchday-7": {
+          "ATH-ARS": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Athletic Club",
+            "away": "Arsenal F.C.",
+            "date": "Tue 16 Sep, 2025",
+            "time": "12:45",
+            "score": "0-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-AthleticClub-vs-Arsenal.html"
+          }
+        }
+      },
+      {
+        "league-phase-matchday-8": {
+          "ATH-ARS": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Athletic Club",
+            "away": "Arsenal F.C.",
+            "date": "Tue 16 Sep, 2025",
+            "time": "12:45",
+            "score": "0-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-AthleticClub-vs-Arsenal.html"
+          }
+        }
+      },
+      {
+        "knockout play-offs": {
+          "ATH-ARS": {
+            "fixtureType": "League Phase — Matchday 1",
+            "home": "Athletic Club",
+            "away": "Arsenal F.C.",
+            "date": "Tue 16 Sep, 2025",
+            "time": "12:45",
+            "score": "0-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-AthleticClub-vs-Arsenal.html"
+          }
+        }
+      },
+      {
+        "round of 16": {
+          "GAL-LIV": {
+            "fixtureType": "Round of 16 — 1st Leg",
+            "home": "Galatasaray S.K.",
+            "away": "Liverpool F.C.",
+            "date": "Tue 10 Mar, 2026",
+            "time": "13:45",
+            "score": "1-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-Galatasaray-vs-Liverpool.html"
+          },
+          "NEW-BAR": {
+            "fixtureType": "Round of 16 — 1st Leg",
+            "home": "Newcastle United F.C.",
+            "away": "FC Barcelona",
+            "date": "Tue 10 Mar, 2026",
+            "time": "16:00",
+            "score": "1-1",
+            "link": "../matches/UEFAChampionsLeague2025|26-Newcastle-vs-Barcelona.html"
+          },
+          "ATM-TOT": {
+            "fixtureType": "Round of 16 — 1st Leg",
+            "home": "Atlético de Madrid",
+            "away": "Tottenham Hotspur F.C.",
+            "date": "Tue 10 Mar, 2026",
+            "time": "16:00",
+            "score": "5-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-AtléticoMadrid-vs-TottenhamHotspur.html"
+          },
+          "B04-ARS": {
+            "fixtureType": "Round of 16 — 1st Leg",
+            "home": "Bayer 04 Leverkusen",
+            "away": "Arsenal F.C.",
+            "date": "Wed 11 Mar, 2026",
+            "time": "13:45",
+            "score": "1-1",
+            "link": "../matches/UEFAChampionsLeague2025|26-Leverkusen-vs-Arsenal.html"
+          },
+          "PSG-CHE": {
+            "fixtureType": "Round of 16 — 1st Leg",
+            "home": "Paris Saint-Germain F.C.",
+            "away": "Chelsea F.C.",
+            "date": "Wed 11 Mar, 2026",
+            "time": "16:00",
+            "score": "5-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-ParisSaintGermain-vs-Chelsea.html"
+          },
+          "RMA-MCI": {
+            "fixtureType": "Round of 16 — 1st Leg",
+            "home": "Real Madrid CF",
+            "away": "Manchester City F.C.",
+            "date": "Wed 11 Mar, 2026",
+            "time": "16:00",
+            "score": "3-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-RealMadrid-vs-ManchesterCity.html"
+          },
+          "CHE-PSG": {
+            "fixtureType": "Round of 16 — 2nd Leg",
+            "home": "Chelsea F.C.",
+            "away": "Paris Saint-Germain F.C.",
+            "date": "Tue 17 Mar, 2026",
+            "time": "16:00",
+            "score": "0-3",
+            "link": "../matches/UEFAChampionsLeague2025|26-Chelsea-vs-ParisSaintGermain.html"
+          },
+          "MCI-RMA": {
+            "fixtureType": "Round of 16 — 1st Leg",
+            "home": "Manchester City F.C.",
+            "away": "Real Madrid CF",
+            "date": "Tue 17 Mar, 2026",
+            "time": "16:00",
+            "score": "1-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-ManchesterCity-vs-RealMadrid.html"
+          },
+          "ARS-B04": {
+            "fixtureType": "Round of 16 — 2nd Leg",
+            "home": "Arsenal F.C.",
+            "away": "Bayer 04 Leverkusen",
+            "date": "Tue 17 Mar, 2026",
+            "time": "16:00",
+            "score": "2-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-Arsenal-vs-Leverkusen.html"
+          },
+          "BAR-NEW": {
+            "fixtureType": "Round of 16 — 2nd Leg",
+            "home": "FC Barcelona",
+            "away": "Newcastle United F.C.",
+            "date": "Wed 18 Mar, 2026",
+            "time": "13:45",
+            "score": "7-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-Barcelona-vs-Newcastle.html"
+          },
+          "LIV-GAL": {
+            "fixtureType": "Round of 16 — 2nd Leg",
+            "home": "Liverpool F.C.",
+            "away": "Galatasaray S.K.",
+            "date": "Wed 18 Mar, 2026",
+            "time": "16:00",
+            "score": "4-0",
+            "link": "../matches/UEFAChampionsLeague2025|26-Liverpool-vs-Galatasaray.html"
+          },
+          "TOT-ATM": {
+            "fixtureType": "Round of 16 — 2nd Leg",
+            "home": "Tottenham Hotspur F.C.",
+            "away": "Atlético de Madrid",
+            "date": "Wed 18 Mar, 2026",
+            "time": "16:00",
+            "score": "3-2",
+            "link": "../matches/UEFAChampionsLeague2025|26-TottenhamHotspur-vs-AtléticoMadrid.html"
+          }
+        }
+      },
+      {
+        "quarter-finals": {
+          "SCP-ARS": {
+            "fixtureType": "Quarter-finals - 1st Leg",
+            "home": "Sporting CP",
+            "away": "Arsenal F.C.",
+            "date": "Tue 07 Apr, 2026",
+            "time": "15:00",
+            "score": "",
+            "link": "../matches/UEFAChampionsLeague2025|26-Sporting-vs-Arsenal.html"
+          },
+          "PSG-LIV": {
+            "fixtureType": "Quarter-finals - 1st Leg",
+            "home": "Paris Saint-Germain F.C.",
+            "away": "Liverpool F.C.",
+            "date": "Wed 08 Apr, 2026",
+            "time": "15:00",
+            "score": "",
+            "link": "../matches/UEFAChampionsLeague2025|26-ParisSaintGermain-vs-Liverpool.html"
+          },
+          "LIV-PSG": {
+            "fixtureType": "Quarter-finals - 2nd Leg",
+            "home": "Liverpool F.C.",
+            "away": "Paris Saint-Germain F.C.",
+            "date": "Tue 14 Apr, 2026",
+            "time": "15:00",
+            "score": "",
+            "link": "../matches/UEFAChampionsLeague2025|26-Liverpool-vs-ParisSaintGermain.html"
+          },
+          "ARS-SCP": {
+            "fixtureType": "Quarter-finals - 2nd Leg",
+            "home": "Arsenal F.C.",
+            "away": "Sporting CP",
+            "date": "Wed 15 Apr, 2026",
+            "time": "15:00",
+            "score": "",
+            "link": "../matches/UEFAChampionsLeague2025|26-Arsenal-vs-Sporting.html"
+          }
+        }
+      },
+      {
+        "semi-finals": {}
+      },
+      {
+        "final": {}
+      }
+    ],
+    "uefa europa league": [
+      {
+        "league-phase-matchday-1": {}
+      },
+      {
+        "league-phase-matchday-2": {}
+      },
+      {
+        "league-phase-matchday-3": {}
+      },
+      {
+        "league-phase-matchday-4": {}
+      },
+      {
+        "league-phase-matchday-5": {}
+      },
+      {
+        "league-phase-matchday-6": {}
+      },
+      {
+        "league-phase-matchday-7": {}
+      },
+      {
+        "league-phase-matchday-8": {}
+      },
+      {
+        "knockout play-offs": {}
+      },
+      {
+        "round of 16": {
+          "LIL-AVL": {
+            "fixtureType": "Round of 16 — 1st Leg",
+            "home": "LOSC Lille",
+            "away": "Aston Villa F.C.",
+            "date": "Thu 12 Mar, 2026",
+            "time": "13:45",
+            "score": "0-1",
+            "link": "../matches/UEFAEuropaLeague2025|26-Lille-vs-AstonVilla.html"
+          },
+          "NFO-FCM": {
+            "fixtureType": "Round of 16 — 1st Leg",
+            "home": "Nottingham Forest F.C.",
+            "away": "FC Midtjylland",
+            "date": "Thu 12 Mar, 2026",
+            "time": "16:00",
+            "score": "0-1",
+            "link": "../matches/UEFAEuropaLeague2025|26-NottinghamForest-vs-Midtjylland.html"
+          },
+          "FCM-NFO": {
+            "fixtureType": "Round of 16 — 2nd Leg",
+            "home": "FC Midtjylland",
+            "away": "Nottingham Forest F.C.",
+            "date": "Thu 19 Mar, 2026",
+            "time": "13:45",
+            "score": "",
+            "link": "../matches/UEFAEuropaLeague2025|26-Midtjylland-vs-NottinghamForest.html"
+          },
+          "AVL-LIL": {
+            "fixtureType": "Round of 16 — 2nd Leg",
+            "home": "Aston Villa F.C.",
+            "away": "LOSC Lille",
+            "date": "Thu 19 Mar, 2026",
+            "time": "16:00",
+            "score": "",
+            "link": "../matches/UEFAEuropaLeague2025|26-AstonVilla-vs-Lille.html"
+          }
+        }
+      },
+      {
+        "quarter-finals": {
+          "FCP-NFO": {
+            "fixtureType": "Quarter-finals - 1st Leg",
+            "home": "FC Porto",
+            "away": "Nottingham Forest F.C.",
+            "date": "Thu 09 Apr, 2026",
+            "time": "15:00",
+            "score": "",
+            "link": "../matches/UEFAEuropaLeague2025|26-Porto-vs-NottinghamForest.html"
+          },
+          "BOL-AVL": {
+            "fixtureType": "Quarter-finals - 1st Leg",
+            "home": "Bologna FC 1909",
+            "away": "Aston Villa F.C.",
+            "date": "Thu 09 Apr, 2026",
+            "time": "15:00",
+            "score": "",
+            "link": "../matches/UEFAEuropaLeague2025|26-Bologna-vs-AstonVilla.html"
+          },
+          "NFO-FCP": {
+            "fixtureType": "Quarter-finals - 2nd Leg",
+            "home": "Nottingham Forest F.C.",
+            "away": "FC Porto",
+            "date": "Thu 16 Apr, 2026",
+            "time": "15:00",
+            "score": "",
+            "link": "../matches/UEFAEuropaLeague2025|26-NottinghamForest-vs-Porto.html"
+          },
+          "AVL-BOL": {
+            "fixtureType": "Quarter-finals - 2nd Leg",
+            "home": "Aston Villa F.C.",
+            "away": "Bologna FC 1909",
+            "date": "Thu 16 Apr, 2026",
+            "time": "15:00",
+            "score": "",
+            "link": "../matches/UEFAEuropaLeague2025|26-AstonVilla-vs-Bologna.html"
+          }
+        }
+      },
+      {
+        "semi-finals": {}
+      },
+      {
+        "final": {}
+      }
+    ],
+    "uefa conference league": [
+      {
+        "league-phase-matchday-1": {}
+      },
+      {
+        "league-phase-matchday-2": {}
+      },
+      {
+        "league-phase-matchday-3": {}
+      },
+      {
+        "league-phase-matchday-4": {}
+      },
+      {
+        "league-phase-matchday-5": {}
+      },
+      {
+        "league-phase-matchday-6": {}
+      },
+      {
+        "league-phase-matchday-7": {}
+      },
+      {
+        "league-phase-matchday-8": {}
+      },
+      {
+        "knockout play-offs": {}
+      },
+      {
+        "round of 16": {
+          "CRY-LAR": {
+            "fixtureType": "Round of 16 — 1st Leg",
+            "home": "Crystal Palace F.C.",
+            "away": "AEK Larnaca FC",
+            "date": "Thu 12 Mar, 2026",
+            "time": "16:00",
+            "score": "0-0",
+            "link": "../matches/UEFAConferenceLeague2025|26-CrystalPalace-vs-AEKLarnaca.html"
+          },
+          "LAR-CRY": {
+            "fixtureType": "Round of 16 — 2nd Leg",
+            "home": "AEK Larnaca FC",
+            "away": "Crystal Palace F.C.",
+            "date": "Thu 19 Mar, 2026",
+            "time": "13:45",
+            "score": "",
+            "link": "../matches/UEFAConferenceLeague2025|26-AEKLarnaca-vs-CrystalPalace.html"
+          }
+        }
+      },
+      {
+        "quarter-finals": {}
+      },
+      {
+        "semi-finals": {}
+      },
+      {
+        "final": {}
+      }
+    ],
+    "uefa super cup": [
+      {
+        "PSG vs TOT": {
+          "fixtureType": "Final",
+          "home": "Paris Saint-Germain F.C.",
+          "away": "Tottenham Hotspur F.C.",
+          "date": "Wed 13 Aug, 2025",
+          "time": "15:00",
+          "score": "4-3",
+          "link": "../matches/UEFASuperCup2025-ParisSaintGermain-vs-TottenhamHotspur.html"
+        }
+      }
+    ]
+  },
+  "international": {
+    "fifa club world cup": [],
+    "fifa intercontinal cup": []
+  },
+  "honours": {
+    "premier-league": {
+      "liverpool": {
+        "name": "Liverpool F.C.",
+        "amount": 20
+      },
+      "manchester-united": {
+        "name": "Manchester United F.C.",
+        "amount": 20
+      },
+      "arsenal": {
+        "name": "Arsenal F.C.",
+        "amount": 13
+      },
+      "manchester-city": {
+        "name": "Manchester City F.C.",
+        "amount": 10
+      },
+      "everton": {
+        "name": "Everton F.C.",
+        "amount": 9
+      },
+      "aston-villa": {
+        "name": "Aston Villa F.C.",
+        "amount": 7
+      },
+      "chelsea": {
+        "name": "Chelsea F.C.",
+        "amount": 6
+      },
+      "sunderland": {
+        "name": "Sunderland A.F.C.",
+        "amount": 6
+      },
+      "sheffield-wednesday": {
+        "name": "Sheffield Wednesday F.C.",
+        "amount": 4
+      },
+      "newcastle": {
+        "name": "Newcastle United F.C.",
+        "amount": 4
+      },
+      "blackburn": {
+        "name": "Blackburn Rovers F.C.",
+        "amount": 3
+      },
+      "leeds": {
+        "name": "Leeds United F.C.",
+        "amount": 3
+      },
+      "wolves": {
+        "name": "Wolverhampton Wanderers F.C.",
+        "amount": 3
+      },
+      "huddersfield-town": {
+        "name": "Huddersfield Town A.F.C.",
+        "amount": 3
+      },
+      "derby-county": {
+        "name": "Derby County F.C.",
+        "amount": 2
+      },
+      "tottenham": {
+        "name": "Tottenham Hotspur F.C.",
+        "amount": 2
+      },
+      "burnley": {
+        "name": "Burnley F.C.",
+        "amount": 2
+      },
+      "portsmouth": {
+        "name": "Portsmouth F.C.",
+        "amount": 2
+      },
+      "preston-north-end": {
+        "name": "Preston North End F.C.",
+        "amount": 2
+      },
+      "leicester": {
+        "name": "Leicester City F.C.",
+        "amount": 1
+      },
+      "nottingham-forest": {
+        "name": "Nottingham Forest F.C.",
+        "amount": 1
+      },
+      "ipswich": {
+        "name": "Ipswich Town F.C.",
+        "amount": 1
+      },
+      "west-bromwich": {
+        "name": "West Bromwich Albion F.C.",
+        "amount": 1
+      },
+      "sheffield-united": {
+        "name": "Sheffield United F.C.",
+        "amount": 1
+      }
+    },
+    "fa-cup": {
+      "arsenal": {
+        "name": "Arsenal F.C.",
+        "amount": 14
+      },
+      "manchester-united": {
+        "name": "Manchester United F.C.",
+        "amount": 13
+      },
+      "liverpool": {
+        "name": "Liverpool F.C.",
+        "amount": 8
+      },
+      "chelsea": {
+        "name": "Chelsea F.C.",
+        "amount": 8
+      },
+      "tottenham": {
+        "name": "Tottenham Hotspur F.C.",
+        "amount": 8
+      },
+      "manchester-city": {
+        "name": "Manchester City F.C.",
+        "amount": 7
+      },
+      "aston-villa": {
+        "name": "Aston Villa F.C.",
+        "amount": 7
+      },
+      "newcastle": {
+        "name": "Newcastle United F.C.",
+        "amount": 6
+      },
+      "blackburn": {
+        "name": "Blackburn Rovers F.C.",
+        "amount": 6
+      },
+      "everton": {
+        "name": "Everton F.C.",
+        "amount": 5
+      },
+      "west-bromwich": {
+        "name": "West Bromwich Albion F.C.",
+        "amount": 5
+      },
+      "wanderers": {
+        "name": "Wanderers F.C.",
+        "amount": 5
+      },
+      "wolves": {
+        "name": "Wolverhampton Wanderers F.C.",
+        "amount": 4
+      },
+      "bolton": {
+        "name": "Bolton Wanderers F.C.",
+        "amount": 4
+      },
+      "sheffield-united": {
+        "name": "Sheffield United F.C.",
+        "amount": 4
+      },
+      "west-ham": {
+        "name": "West Ham United F.C.",
+        "amount": 3
+      },
+      "sheffield-wednesday": {
+        "name": "Sheffield Wednesday F.C.",
+        "amount": 3
+      },
+      "portsmouth": {
+        "name": "Portsmouth F.C.",
+        "amount": 2
+      },
+      "sunderland": {
+        "name": "Sunderland A.F.C.",
+        "amount": 2
+      },
+      "nottingham-forest": {
+        "name": "Nottingham Forest F.C.",
+        "amount": 2
+      },
+      "preston": {
+        "name": "Preston North End F.C.",
+        "amount": 2
+      },
+      "bury": {
+        "name": "Bury F.C.",
+        "amount": 2
+      },
+      "old-etonians": {
+        "name": "Old Etonians F.C.",
+        "amount": 2
+      },
+      "crystal-palace": {
+        "name": "Crystal Palace F.C.",
+        "amount": 1
+      },
+      "leicester": {
+        "name": "Leicester City F.C.",
+        "amount": 1
+      },
+      "wigan": {
+        "name": "Wigan Athletic F.C.",
+        "amount": 1
+      },
+      "wimbledon": {
+        "name": "Wimbledon F.C.",
+        "amount": 1
+      },
+      "coventry": {
+        "name": "Coventry City F.C.",
+        "amount": 1
+      },
+      "ipswich": {
+        "name": "Ipswich Town F.C.",
+        "amount": 1
+      },
+      "southampton": {
+        "name": "Southampton F.C.",
+        "amount": 1
+      },
+      "leeds": {
+        "name": "Leeds United F.C.",
+        "amount": 1
+      },
+      "blackpool": {
+        "name": "Blackpool F.C.",
+        "amount": 1
+      },
+      "charlton": {
+        "name": "Charlton Athletic F.C.",
+        "amount": 1
+      },
+      "derby-county": {
+        "name": "Derby County F.C.",
+        "amount": 1
+      },
+      "cardiff": {
+        "name": "Cardiff City F.C.",
+        "amount": 1
+      },
+      "huddersfield": {
+        "name": "Huddersfield Town A.F.C.",
+        "amount": 1
+      },
+      "burnley": {
+        "name": "Burnley F.C.",
+        "amount": 1
+      },
+      "barnsley": {
+        "name": "Barnsley F.C.",
+        "amount": 1
+      },
+      "bradford": {
+        "name": "Bradford City AFC",
+        "amount": 1
+      },
+      "notts": {
+        "name": "Notts County F.C.",
+        "amount": 1
+      },
+      "blackburn-olympic": {
+        "name": "Blackburn Olympic F.C.",
+        "amount": 1
+      },
+      "old-carthusians": {
+        "name": "Old Carthusians F.C.",
+        "amount": 1
+      },
+      "clapham": {
+        "name": "Clapham Rovers F.C.",
+        "amount": 1
+      },
+      "royal-engineers": {
+        "name": "Royal Engineers A.F.C.",
+        "amount": 1
+      },
+      "oxford-university": {
+        "name": "Oxford University A.F.C.",
+        "amount": 1
+      }
+    },
+    "efl-cup": {
+      "liverpool": {
+        "name": "Liverpool F.C.",
+        "amount": 10
+      },
+      "manchester-city": {
+        "name": "Manchester City F.C.",
+        "amount": 8
+      },
+      "manchester-united": {
+        "name": "Manchester United F.C.",
+        "amount": 6
+      },
+      "chelsea": {
+        "name": "Chelsea F.C.",
+        "amount": 5
+      },
+      "aston-villa": {
+        "name": "Aston Villa F.C.",
+        "amount": 5
+      },
+      "tottenham": {
+        "name": "Tottenham Hotspur F.C.",
+        "amount": 4
+      },
+      "nottingham-forest": {
+        "name": "Nottingham Forest F.C.",
+        "amount": 4
+      },
+      "leicester": {
+        "name": "Leicester City F.C.",
+        "amount": 3
+      },
+      "birmingham": {
+        "name": "Birmingham City F.C.",
+        "amount": 2
+      },
+      "arsenal": {
+        "name": "Arsenal F.C.",
+        "amount": 2
+      },
+      "norwich": {
+        "name": "Norwich City F.C.",
+        "amount": 2
+      },
+      "wolves": {
+        "name": "Wolverhampton Wanderers F.C.",
+        "amount": 2
+      },
+      "newcastle": {
+        "name": "Newcastle United F.C.",
+        "amount": 1
+      },
+      "swansea": {
+        "name": "Swansea City A.F.C.",
+        "amount": 1
+      },
+      "middlesbrough": {
+        "name": "Middlesbrough F.C.",
+        "amount": 1
+      },
+      "blackburn": {
+        "name": "Blackburn Rovers F.C.",
+        "amount": 1
+      },
+      "sheffield-wednesday": {
+        "name": "Sheffield Wednesday F.C.",
+        "amount": 1
+      },
+      "luton": {
+        "name": "Luton Town F.C.",
+        "amount": 1
+      },
+      "oxford-united": {
+        "name": "Oxford United",
+        "amount": 1
+      },
+      "stoke": {
+        "name": "Stoke City F.C.",
+        "amount": 1
+      },
+      "swindon": {
+        "name": "Swindon Town F.C.",
+        "amount": 1
+      },
+      "leeds": {
+        "name": "Leeds United F.C.",
+        "amount": 1
+      },
+      "queens-park-rangers": {
+        "name": "Queens Park Rangers F.C.",
+        "amount": 1
+      },
+      "west-bromwich": {
+        "name": "West Bromwich Albion F.C.",
+        "amount": 1
+      }
+    },
+    "community-shield": {
+      "manchester-united": {
+        "name": "Manchester United F.C.",
+        "amount": 21
+      },
+      "arsenal": {
+        "name": "Arsenal F.C.",
+        "amount": 17
+      },
+      "liverpool": {
+        "name": "Liverpool F.C.",
+        "amount": 16
+      },
+      "everton": {
+        "name": "Everton F.C.",
+        "amount": 9
+      },
+      "manchester-city": {
+        "name": "Manchester City F.C.",
+        "amount": 7
+      },
+      "tottenham": {
+        "name": "Tottenham Hotspur F.C.",
+        "amount": 7
+      },
+      "chelsea": {
+        "name": "Chelsea F.C.",
+        "amount": 4
+      },
+      "wolves": {
+        "name": "Wolverhampton Wanderers F.C.",
+        "amount": 4
+      },
+      "fa-professionals-xi": {
+        "name": "English Professionals XI",
+        "amount": 4
+      },
+      "leicester": {
+        "name": "Leicester City F.C.",
+        "amount": 2
+      },
+      "leeds": {
+        "name": "Leeds United F.C.",
+        "amount": 2
+      },
+      "burnley": {
+        "name": "Burnley F.C.",
+        "amount": 2
+      },
+      "west-bromwich": {
+        "name": "West Bromwich Albion F.C.",
+        "amount": 2
+      },
+      "fa-amateurs-xi": {
+        "name": "English Amateurs XI",
+        "amount": 2
+      },
+      "newcastle": {
+        "name": "Newcastle United F.C.",
+        "amount": 2
+      },
+      "crystal-palace": {
+        "name": "Crystal Palace F.C.",
+        "amount": 1
+      },
+      "aston-villa": {
+        "name": "Aston Villa F.C.",
+        "amount": 1
+      },
+      "nottingham-forest": {
+        "name": "Nottingham Forest F.C.",
+        "amount": 1
+      },
+      "derby-county": {
+        "name": "Derby County F.C.",
+        "amount": 1
+      },
+      "west-ham": {
+        "name": "West Ham United F.C.",
+        "amount": 1
+      },
+      "bolton": {
+        "name": "Bolton Wanderers F.C.",
+        "amount": 1
+      },
+      "portsmouth": {
+        "name": "Portsmouth F.C.",
+        "amount": 1
+      },
+      "sunderland": {
+        "name": "Sunderland A.F.C.",
+        "amount": 1
+      },
+      "sheffield-wednesday": {
+        "name": "Sheffield Wednesday F.C.",
+        "amount": 1
+      },
+      "cardiff": {
+        "name": "Cardiff City F.C.",
+        "amount": 1
+      },
+      "huddersfield": {
+        "name": "Huddersfield Town A.F.C.",
+        "amount": 1
+      },
+      "blackburn": {
+        "name": "Blackburn Rovers F.C.",
+        "amount": 1
+      },
+      "brighton": {
+        "name": "Brighton & Hove Albion F.C.",
+        "amount": 1
+      }
+    },
+    "uefa-champions-league": {
+      "liverpool": {
+        "name": "Liverpool F.C.",
+        "amount": 6
+      },
+      "manchester-united": {
+        "name": "Manchester United F.C.",
+        "amount": 3
+      },
+      "chelsea": {
+        "name": "Chelsea F.C.",
+        "amount": 2
+      },
+      "nottingham-forest": {
+        "name": "Nottingham Forest F.C.",
+        "amount": 2
+      },
+      "manchester-city": {
+        "name": "Manchester City F.C.",
+        "amount": 1
+      },
+      "aston-villa": {
+        "name": "Aston Villa F.C.",
+        "amount": 1
+      }
+    },
+    "uefa-europa-league": {
+      "tottenham": {
+        "name": "Tottenham Hotspur F.C.",
+        "amount": 3
+      },
+      "liverpool": {
+        "name": "Liverpool F.C.",
+        "amount": 3
+      },
+      "chelsea": {
+        "name": "Chelsea F.C.",
+        "amount": 2
+      },
+      "manchester-united": {
+        "name": "Manchester United F.C.",
+        "amount": 1
+      },
+      "ipswich": {
+        "name": "Ipswich Town F.C.",
+        "amount": 1
+      }
+    },
+    "uefa-conference-league": {
+      "chelsea": {
+        "name": "Chelsea F.C.",
+        "amount": 1
+      },
+      "west-ham": {
+        "name": "West Ham United F.C.",
+        "amount": 1
+      }
+    },
+    "uefa-super-cup": {
+      "liverpool": {
+        "name": "Liverpool F.C.",
+        "amount": 4
+      },
+      "chelsea": {
+        "name": "Chelsea F.C.",
+        "amount": 2
+      },
+      "manchester-city": {
+        "name": "Manchester City F.C.",
+        "amount": 1
+      },
+      "manchester-united": {
+        "name": "Manchester United F.C.",
+        "amount": 1
+      },
+      "aston-villa": {
+        "name": "Aston Villa F.C.",
+        "amount": 1
+      },
+      "nottingham-forest": {
+        "name": "Nottingham Forest F.C.",
+        "amount": 1
+      }
+    },
+    "fifa-club-world-cup": {
+      "chelsea": {
+        "name": "Chelsea F.C.",
+        "amount": 2
+      },
+      "manchester-city": {
+        "name": "Manchester City F.C.",
+        "amount": 1
+      },
+      "liverpool": {
+        "name": "Liverpool F.C.",
+        "amount": 1
+      },
+      "manchester-united": {
+        "name": "Manchester United F.C.",
+        "amount": 1
+      }
+    },
+    "fifa-intercontinental-cup": {}
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "team": [
+    {
+      "slug": "",
+      "name": "",
+      "official name": "",
+      "crest": "",
+      "founded": "",
+      "website": "",
+      "address": "",
+      "telephone": "",
+      "nickname": "",
+      "stadium": {
+        "stadiumImage": "",
+        "name": "",
+        "capacity": 1,
+        "yearBuilt": ""
+      },
+      "season": "",
+      "overview": "",
+      "honours": [
+        {
+          "name": "English League Champions (Premier League and First Division)",
+          "amount": 1,
+          "years": ""
+        },
+        {
+          "name": "FA Cup",
+          "amount": 1,
+          "years": ""
+        },
+        {
+          "name": "English League Cup (EFL Cup)",
+          "amount": 1,
+          "years": ""
+        },
+        {
+          "name": "Inter-Cities Fairs Cup (European Fairs Cup)",
+          "amount": 1,
+          "years": ""
+        },
+        {
+          "name": "European Cup Winners' Cup (UEFA Cup Winners' Cup)",
+          "amount": 1,
+          "years": ""
+        },
+        {
+          "name": "Community Shield (FA Charity Shield)",
+          "amount": 1,
+          "years": ""
+        },
+        {
+          "name": "Football League Centenary Trophy",
+          "amount": 1,
+          "years": ""
+        }
+      ],
+      "squad": [
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        },
+        {
+          "img": "",
+          "number": 1,
+          "name": "",
+          "position": "",
+          "date of birth": "",
+          "age": 1,
+          "nationality": "",
+          "joined": "",
+          "contract": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        }
+      ],
+      "arrivals": [
+        {
+          "img": "",
+          "name": "",
+          "position": "",
+          "age": 1,
+          "nationality": "",
+          "secondary nationality": "",
+          "joined from": "",
+          "market value": "€.m",
+          "fee": "€.m",
+          "link": "./players//.html"
+        }
+      ],
+      "departures": [
+        {
+          "img": "",
+          "name": "",
+          "position": "",
+          "age": 1,
+          "nationality": "",
+          "secondary nationality": "",
+          "joined to": "",
+          "market value": "€.m",
+          "fee": "€.m",
+          "link": "../../../../league/teams/team/players//.html"
+        }
+      ],
+      "on loan to": [
+        {
+          "img": "",
+          "name": "",
+          "position": "",
+          "age": 1,
+          "nationality": "",
+          "secondary nationality": null,
+          "loaned to": "",
+          "contract expires": "",
+          "loan ends": "",
+          "market value": "€.m",
+          "link": "../../../../league/teams/team/players//.html"
+        }
+      ],
+      "loaned from": [
+        {
+          "img": "",
+          "name": "",
+          "position": "",
+          "age": 1,
+          "nationality": "",
+          "secondary nationality": null,
+          "loaned from": "",
+          "contract expires": "",
+          "loan ends": "",
+          "market value": "€.m",
+          "link": "./players//.html"
+        }
+      ],
+      "current staff": [
+        {
+          "img": "",
+          "name": "",
+          "position": "",
+          "age": 1,
+          "nationality": "",
+          "secondary nationality": null,
+          "last club": "",
+          "appointed": "",
+          "contract expires": "",
+          "link": "./staff//.html"
+        }
+      ],
+      "management staff": [
+        {
+          "img": "",
+          "name": "",
+          "position": "",
+          "age": 1,
+          "nationality": "",
+          "secondary nationality": null,
+          "last club": null,
+          "appointed": "",
+          "contract expires": "",
+          "link": "./staff//.html"
+        }
+      ],
+      "board of directors": [
+        {
+          "img": "",
+          "name": "",
+          "position": "",
+          "age": 1,
+          "nationality": "",
+          "secondary nationality": null,
+          "link": "./staff//.html"
+        }
+      ],
+      "kits": [
+        {
+          "home front": "",
+          "home behind": ""
+        },
+        {
+          "away front": "",
+          "away behind": ""
+        },
+        {
+          "third front": "",
+          "third behind": ""
+        }
+      ]
+    }
+  ]
+}

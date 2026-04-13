@@ -1,0 +1,366 @@
+{
+  "standings": [
+    {
+      "position": 3,
+      "team": "Manchester City"
+    },
+    {
+      "position": 2,
+      "team": "Arsenal",
+      "played": 10,
+      "wins": 7,
+      "draws": 2,
+      "losses": 1,
+      "gf": 0,
+      "ga": 0,
+      "gd": 14,
+      "points": 23
+    },
+    {
+      "position": 1,
+      "team": "Liverpool",
+      "played": 10,
+      "wins": 7,
+      "draws": 1,
+      "losses": 2,
+      "gf": 0,
+      "ga": 0,
+      "gd": 11,
+      "points": 22
+    },
+    {
+      "position": 4,
+      "team": "Tottenham Hotspur",
+      "played": 10,
+      "wins": 6,
+      "draws": 2,
+      "losses": 2,
+      "gf": 0,
+      "ga": 0,
+      "gd": 9,
+      "points": 20
+    },
+    {
+      "position": 5,
+      "team": "Aston Villa",
+      "played": 10,
+      "wins": 6,
+      "draws": 1,
+      "losses": 3,
+      "gf": 0,
+      "ga": 0,
+      "gd": 8,
+      "points": 19
+    },
+    {
+      "position": 6,
+      "team": "Manchester United",
+      "played": 10,
+      "wins": 6,
+      "draws": 0,
+      "losses": 4,
+      "gf": 0,
+      "ga": 0,
+      "gd": 4,
+      "points": 18
+    },
+    {
+      "position": 7,
+      "team": "Newcastle United",
+      "played": 10,
+      "wins": 5,
+      "draws": 1,
+      "losses": 4,
+      "gf": 0,
+      "ga": 0,
+      "gd": 6,
+      "points": 16
+    },
+    {
+      "position": 8,
+      "team": "Brighton",
+      "played": 10,
+      "wins": 4,
+      "draws": 2,
+      "losses": 4,
+      "gf": 0,
+      "ga": 0,
+      "gd": 2,
+      "points": 14
+    },
+    {
+      "position": 9,
+      "team": "Chelsea",
+      "played": 10,
+      "wins": 3,
+      "draws": 3,
+      "losses": 4,
+      "gf": 0,
+      "ga": 0,
+      "gd": 1,
+      "points": 12
+    },
+    {
+      "position": 10,
+      "team": "West Ham United",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    },
+    {
+      "position": 11,
+      "team": "Wolverhampton",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    },
+    {
+      "position": 12,
+      "team": "Crystal Palace",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    },
+    {
+      "position": 13,
+      "team": "Bournemouth",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    },
+    {
+      "position": 14,
+      "team": "Brentford",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    },
+    {
+      "position": 15,
+      "team": "Burnley",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    },
+    {
+      "position": 16,
+      "team": "Everton",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    },
+    {
+      "position": 17,
+      "team": "Fulham",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    },
+    {
+      "position": 18,
+      "team": "Leeds United",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    },
+    {
+      "position": 19,
+      "team": "Nottingham Forest",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    },
+    {
+      "position": 20,
+      "team": "Sunderland",
+      "played": 10,
+      "wins": 3,
+      "draws": 2,
+      "losses": 5,
+      "gf": 0,
+      "ga": 0,
+      "gd": -3,
+      "points": 11
+    }
+  ],
+  "teams": [
+    {
+      "name": "Arsenal FC",
+      "nickname": "Arsenal",
+      "logo": "../../../assets/premier-league-teams/arsenal.png",
+      "link": "./teams/arsenal/arsenal.html"
+    },
+    {
+      "name": "Manchester City FC",
+      "nickname": "Manchester City",
+      "logo": "../../../assets/premier-league-teams/manchester-city.png",
+      "link": "./teams/man_city.html",
+      "played": 10,
+      "wins": 8,
+      "draws": 1,
+      "losses": 1,
+      "gf": 0,
+      "ga": 0,
+      "gd": 20,
+      "points": 25
+    },
+    {
+      "name": "Liverpool FC",
+      "nickname": "Liverpool",
+      "logo": "../../../assets/premier-league-teams/liverpool.png",
+      "link": "./teams/liverpool.html"
+    },
+    {
+      "name": "Manchester United FC",
+      "nickname": "Manchester United",
+      "logo": "../../../assets/premier-league-teams/manchester-united.png",
+      "link": "./teams/liverpool.html"
+    },
+    {
+      "name": "West Ham United FC",
+      "nickname": "West Ham",
+      "logo": "../../../assets/premier-league-teams/west-ham.png",
+      "link": "./teams/liverpool.html"
+    },
+    {
+      "name": "Wolverhampton Wanderers FC",
+      "nickname": "Wolves",
+      "logo": "../../../assets/premier-league-teams/wolves.png",
+      "link": "./teams/liverpool.html"
+    },
+    {
+      "name": "Crystal Palace FC",
+      "nickname": "Crystal Palace",
+      "logo": "../../../assets/premier-league-teams/crystal-palace.png",
+      "link": "./teams/liverpool.html"
+    },
+    {
+      "name": "Aston Villa FC",
+      "nickname": "Aston Villa",
+      "logo": "../../../assets/premier-league-teams/aston-villa.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "AFC Bournemouth",
+      "nickname": "Bournemouth",
+      "logo": "../../../assets/premier-league-teams/bournemouth.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Brentford FC",
+      "nickname": "Brentford",
+      "logo": "../../../assets/premier-league-teams/brentford.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Brighton and Hove Albion FC",
+      "nickname": "Brighton",
+      "logo": "../../../assets/premier-league-teams/brighton.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Burnley FC",
+      "nickname": "Burnley",
+      "logo": "../../../assets/premier-league-teams/burnley.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Chelsea FC",
+      "nickname": "Chelsea",
+      "logo": "../../../assets/premier-league-teams/chelsea.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Everton FC",
+      "nickname": "Everton",
+      "logo": "../../../assets/premier-league-teams/everton.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Fulham FC",
+      "nickname": "Fulham",
+      "logo": "../../../assets/premier-league-teams/fulham.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Leeds United FC",
+      "nickname": "Leeds",
+      "logo": "../../../assets/premier-league-teams/leeds.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Newcastle United FC",
+      "nickname": "Newcastle",
+      "logo": "../../../assets/premier-league-teams/newcastle.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Nottingham Forest FC",
+      "nickname": "Nottingham Forest",
+      "logo": "../../../assets/premier-league-teams/nottingham-forest.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Sunderland AFC",
+      "nickname": "Sunderland",
+      "logo": "../../../assets/premier-league-teams/sunderland.png",
+      "link": "./teams/aston-villa.html"
+    },
+    {
+      "name": "Tottenham Hotspur FC",
+      "nickname": "Tottenham",
+      "logo": "../../../assets/premier-league-teams/tottenham.png",
+      "link": "./teams/aston-villa.html"
+    }
+  ]
+}

@@ -1,0 +1,644 @@
+/* ===========================================
+   The Football Tribune — Team Page
+   Arsenal / Team Template
+=========================================== */
+
+/* Base + Background */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 18px;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Press Start 2P", monospace;
+  background-color: #0d1c2a;
+  color: #e6c48a;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px
+  );
+  background-size: 40px 40px;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+li,
+th,
+td,
+a,
+span,
+button,
+label,
+select {
+  font-family: "Press Start 2P", monospace;
+}
+
+p,
+li,
+td,
+th,
+a,
+span {
+  letter-spacing: 0.03em;
+}
+
+img {
+  background-color: #e6c48a; /* beige for example */
+}
+
+/* ==============================
+   Header / Navigation
+============================== */
+header {
+  flex-shrink: 0;
+  background: #a3472b;
+  color: #e6c48a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8em 1.5em;
+  border-bottom: 3px solid #c69c6d;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e6c48a;
+  margin: 0;
+  padding: 0;
+}
+
+.logo-img {
+  width: 50px;
+  height: auto;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2em;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #e6c48a;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #c69c6d;
+  border-bottom: 2px solid #c69c6d;
+}
+
+/* ==============================
+   Main Layout
+============================== */
+.team-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr) 320px;
+  gap: 1.25rem;
+  align-items: start;
+  width: 100%;
+  max-width: 1800px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.fixtures-column,
+.team-main,
+.team-side {
+  min-width: 0;
+}
+
+/* ==============================
+   Shared Panel Look
+============================== */
+.team-panel,
+.fixtures-section {
+  background: rgba(19, 39, 58, 0.88);
+  border: 2px solid #c69c6d;
+  padding: 1rem;
+  box-shadow: 0 0 0 2px rgba(198, 156, 109, 0.08) inset;
+  margin-bottom: 1rem;
+}
+
+.team-panel h2,
+.fixtures-section h2 {
+  margin: 0 0 1rem 0;
+  font-size: 1rem;
+  color: #f1d49d;
+}
+
+.team-panel h3,
+.fixtures-section h3,
+.staff-category h3,
+.transfers-section h3 {
+  margin: 0 0 0.8rem 0;
+  font-size: 0.78rem;
+  color: #dfbf86;
+}
+
+/* ==============================
+   Team Header
+============================== */
+.team-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  text-align: center;
+  background: #e6c48a;
+  border: 2px solid #c69c6d;
+  padding: 1.5rem;
+  box-shadow: 0 0 0 2px rgba(163, 71, 43, 0.06) inset;
+  margin-bottom: 1rem;
+}
+
+.team-crest {
+  width: 120px;
+  height: auto;
+  object-fit: contain;
+  background: transparent;
+  border: none;
+  padding: 0;
+}
+
+.team-description {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  align-items: center;
+}
+
+.team-description h1 {
+  color: #142b43;
+  margin: 0;
+  font-size: 1.6rem;
+}
+
+.team-description p {
+  color: #142b43;
+  margin: 0;
+  max-width: 900px;
+  font-size: 0.78rem;
+  line-height: 1.9;
+}
+
+.team-season-line {
+  margin-top: 0.1rem;
+}
+
+.team-season-label {
+  font-weight: bold;
+}
+
+/* ==============================
+   Season Dropdown
+============================== */
+.season-control {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  align-items: center;
+  margin-top: 0.4rem;
+}
+
+.season-control label {
+  font-size: 0.78rem;
+  color: #142b43;
+}
+
+.season-select {
+  background: #f4dfb5;
+  color: #142b43;
+  border: 2px solid #a3472b;
+  padding: 0.9rem 1rem;
+  font-size: 0.8rem;
+  outline: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+  min-width: 220px;
+  text-align: center;
+}
+
+.season-select:hover {
+  background: #f0d39e;
+  border-color: #c69c6d;
+}
+
+.season-select:focus {
+  border-color: #c69c6d;
+  box-shadow: 0 0 0 2px rgba(163, 71, 43, 0.15);
+}
+
+.season-select option {
+  background: #f4dfb5;
+  color: #142b43;
+}
+
+/* ==============================
+   Fixtures Column
+============================== */
+.fixture-category {
+  margin-bottom: 1rem;
+}
+
+.fixture-category:last-child {
+  margin-bottom: 0;
+}
+
+.fixtures-section ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.fixtures-section li {
+  background: #102233;
+  border: 1px solid rgba(198, 156, 109, 0.35);
+  padding: 0.8rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.66rem;
+  line-height: 1.8;
+  transition: 0.2s ease;
+}
+
+.fixtures-section li:last-child {
+  margin-bottom: 0;
+}
+
+.fixtures-section li:hover {
+  background: #173149;
+  border-color: #e6c48a;
+}
+
+.view-all-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #0d1c2a;
+  background: #e6c48a;
+  border: 2px solid #f1d49d;
+  padding: 0.9rem 1rem;
+  font-size: 0.7rem;
+  transition: 0.2s ease;
+  margin-top: 0.2rem;
+}
+
+.view-all-link:hover {
+  background: #f1d49d;
+  transform: translateY(-1px);
+}
+
+/* ==============================
+   Squad
+============================== */
+.squad-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.squad-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: #102233;
+  border: 2px solid #9d7753;
+  padding: 1rem;
+  transition: 0.2s ease;
+}
+
+.squad-card:hover {
+  border-color: #e6c48a;
+  transform: translateY(-1px);
+}
+
+/* ==============================
+   Transfers
+============================== */
+.transfers-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.transfers-section:first-of-type {
+  margin-top: 0;
+}
+
+.transfers-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: #102233;
+  border: 2px solid #9d7753;
+  padding: 1rem;
+  transition: 0.2s ease;
+}
+
+.transfers-card:hover {
+  border-color: #e6c48a;
+  transform: translateY(-1px);
+}
+
+/* ==============================
+   Player Card Shared
+============================== */
+.player-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  width: 100%;
+  min-width: 0;
+}
+
+.player-name {
+  margin: 0;
+  color: #fff0cf;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.player-pos,
+.player-number {
+  margin: 0;
+  color: #dfbf86;
+  font-size: 0.68rem;
+  line-height: 1.7;
+}
+
+.player-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border: 2px solid #a3472b;
+  background: #0d1c2a;
+  flex-shrink: 0;
+}
+
+/* ==============================
+   Staff
+============================== */
+.staff-category {
+  margin-bottom: 1rem;
+}
+
+.staff-category:last-child {
+  margin-bottom: 0;
+}
+
+.staff ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.staff li {
+  background: #102233;
+  border: 1px solid rgba(198, 156, 109, 0.35);
+  padding: 0.8rem;
+  margin-bottom: 0.7rem;
+  font-size: 0.66rem;
+  line-height: 1.8;
+}
+
+.staff li:last-child {
+  margin-bottom: 0;
+}
+
+/* ==============================
+   More Info / Stadium / Honours
+============================== */
+.more-info p,
+.stadium p {
+  margin: 0 0 0.8rem 0;
+  font-size: 0.68rem;
+  line-height: 1.8;
+  color: #dfbf86;
+}
+
+.more-info p:last-child,
+.stadium p:last-child {
+  margin-bottom: 0;
+}
+
+.more-info a {
+  color: #e6c48a;
+  text-decoration: none;
+}
+
+.more-info a:hover {
+  color: #c69c6d;
+  text-decoration: underline;
+}
+
+.stadium-img {
+  width: 100%;
+  height: auto;
+  border: 2px solid #a3472b;
+  background: #0d1c2a;
+  margin-bottom: 0.9rem;
+  object-fit: cover;
+}
+
+/* ==============================
+   Honours
+============================== */
+.honours-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  max-height: 340px;
+  overflow-y: auto;
+  padding-right: 0.3rem;
+  scrollbar-width: thin;
+  scrollbar-color: #a3472b #13273a;
+}
+
+.honours-list::-webkit-scrollbar {
+  width: 10px;
+}
+
+.honours-list::-webkit-scrollbar-track {
+  background: #13273a;
+  border-radius: 10px;
+}
+
+.honours-list::-webkit-scrollbar-thumb {
+  background: #a3472b;
+  border: 2px solid #13273a;
+  border-radius: 10px;
+}
+
+.honours-list::-webkit-scrollbar-thumb:hover {
+  background: #c06945;
+}
+
+.honours-list li {
+  background: #102233;
+  border: 1px solid rgba(198, 156, 109, 0.35);
+  padding: 0.8rem;
+  font-size: 0.66rem;
+  line-height: 1.8;
+}
+
+/* ==============================
+   Kits
+============================== */
+.team-panel.kits h2 {
+  text-align: center;
+}
+
+.kit-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  width: 100%;
+}
+
+.kit-card {
+  text-align: center;
+  background: #102233;
+  border: 2px solid #9d7753;
+  padding: 0.8rem;
+}
+
+.kit-card h4 {
+  margin: 0 0 0.7rem 0;
+  font-size: 0.7rem;
+  color: #f1d49d;
+}
+
+.kit-card img {
+  width: 110px;
+  height: 110px;
+  background: #e6c48a;
+  margin: 0.25rem;
+  object-fit: contain;
+}
+
+/* ==============================
+   Empty States
+============================== */
+.empty-state {
+  font-size: 0.68rem;
+  color: #dfbf86;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* ==============================
+   Footer
+============================== */
+footer {
+  flex-shrink: 0;
+  background: #a3472b;
+  color: #e6c48a;
+  text-align: center;
+  padding: 2em 0;
+  margin-top: auto;
+  border-top: 3px solid #c69c6d;
+}
+
+footer p {
+  color: #e6c48a;
+  margin: 0;
+}
+
+/* ==============================
+   Responsive
+============================== */
+@media (max-width: 1300px) {
+  .team-layout {
+    grid-template-columns: 280px minmax(0, 1fr);
+  }
+
+  .team-side {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 1000px) {
+  .team-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .squad-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  html {
+    font-size: 16px;
+  }
+
+  .team-layout {
+    padding: 1rem;
+  }
+
+  .player-img {
+    width: 74px;
+    height: 74px;
+  }
+
+  .transfers-card,
+  .squad-card {
+    padding: 0.85rem;
+  }
+}
+
+@media (max-width: 560px) {
+  .transfers-card,
+  .squad-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .player-img {
+    align-self: center;
+  }
+
+  .season-select {
+    min-width: 180px;
+  }
+
+  .kit-card img {
+    width: 90px;
+    height: 90px;
+  }
+}

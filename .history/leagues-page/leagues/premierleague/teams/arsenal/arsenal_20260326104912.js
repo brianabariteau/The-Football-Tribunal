@@ -1,0 +1,687 @@
+"use strict";
+
+/* ================================================
+   HEADER
+================================================ */
+const logo = $("<h1>").addClass("logo");
+const logoLink = $("<a>")
+  .attr("href", "../../../../../main-page/index.html")
+  .append(
+    $("<img>")
+      .attr("src", "../../../../../assets/Vintage Soccer Tribune Emblem.png")
+      .attr("alt", "The Football Tribunal")
+      .addClass("logo-img"),
+  );
+
+const logoText = $("<span>").text("The Football Tribunal");
+$(logo).append(logoLink, logoText);
+
+const navHeader = $("<nav>");
+const navList = $("<ul>").addClass("nav-links");
+
+const navItems = [
+  { text: "Home", href: "../../../../../main-page/index.html" },
+  { text: "Leagues", href: "../../../../leagues.html", active: true },
+  { text: "News", href: "../../../../../news-page/news.html" },
+  { text: "Info", href: "../../../../../info-page/info.html" },
+  { text: "Shop", href: "../../../../../shop-page/shop.html" },
+];
+
+navItems.forEach((item) => {
+  const list = $("<li>");
+  const link = $("<a>").attr("href", item.href).text(item.text);
+
+  if (item.active) {
+    link.addClass("active");
+  }
+
+  $(list).append(link);
+  $(navList).append(list);
+});
+
+$(navHeader).append(navList);
+$("header").append(logo, navHeader);
+
+/* ================================================
+   SEASON STATE
+================================================ */
+function getSeasonFromQuery() {
+  const params = new URLSearchParams(window.location.search);
+  const season = params.get("season");
+
+  if (season && AVAILABLE_SEASONS[season]) {
+    return season;
+  }
+
+  return "2025/26";
+}
+
+const AVAILABLE_SEASONS = {
+  "2025/26": "./arsenal.json",
+  "2024/25": "./arsenal-2024-25.json",
+  "2023/24": "./arsenal-2023-24.json",
+};
+
+const teamPageState = {
+  selectedSeason: getSeasonFromQuery(),
+  selectedContent: "squad",
+};
+
+/* ================================================
+   MAIN LAYOUT GRID
+================================================ */
+const middle = $("<main>").addClass("team-layout");
+
+/* ================================================
+   LEFT COLUMN — FIXTURES
+================================================ */
+const leftColumn = $("<aside>").addClass("fixtures-column");
+
+const fixtures = $("<section>")
+  .addClass("fixtures-section")
+  .append($("<h2>").text("Fixtures"));
+
+function createFixtureBlock(title, className) {
+  return $("<div>")
+    .addClass("fixture-category")
+    .append($("<h3>").text(title))
+    .append($("<ul>").addClass(className));
+}
+
+fixtures.append(
+  createFixtureBlock("Matchdays", "fixture-md"),
+  createFixtureBlock("Cups", "fixture-cups"),
+  createFixtureBlock("Continental", "fixture-continental"),
+  createFixtureBlock("International", "fixture-international"),
+);
+
+const viewAllFixturesLink = $("<a>")
+  .attr("id", "view-all-fixtures-link")
+  .addClass("view-all-link")
+  .text("View All Fixtures →");
+
+leftColumn.append(fixtures, viewAllFixturesLink);
+
+/* ================================================
+   MIDDLE COLUMN
+================================================ */
+const middleColumn = $("<section>").addClass("team-main");
+
+/* --- Team Header --- */
+const teamHeader = $("<div>").addClass("team-header");
+
+const crest = $("<img>").addClass("team-crest").attr("src", "").attr("alt", "");
+
+const description = $("<div>")
+  .addClass("team-description")
+  .append($("<h1>").text("Team Name"))
+  .append(
+    $("<p>")
+      .addClass("team-season-line")
+      .html(
+        `Season: <span class="team-season-label">${teamPageState.selectedSeason}</span>`,
+      ),
+  )
+  .append($("<p>").addClass("team-overview").text("Team overview."));
+
+const seasonControl = $("<div>").addClass("season-control");
+const seasonLabel = $("<label>").attr("for", "season-select").text("Season");
+const seasonSelect = $("<select>")
+  .attr("id", "season-select")
+  .addClass("season-select");
+
+Object.keys(AVAILABLE_SEASONS).forEach((season) => {
+  const option = $("<option>").attr("value", season).text(season);
+
+  if (season === teamPageState.selectedSeason) {
+    option.prop("selected", true);
+  }
+
+  seasonSelect.append(option);
+});
+
+seasonControl.append(seasonLabel, seasonSelect);
+
+$(teamHeader).append(crest, description, seasonControl);
+
+/* --- Squad Panel --- */
+const squad = $("<section>")
+  .addClass("team-panel squad")
+  .append($("<h2>").text("Squad"));
+
+const squadList = $("<div>").addClass("squad-list");
+$(squad).append(squadList);
+
+/* --- Transfers Panel --- */
+const transfers = $("<section>")
+  .addClass("team-panel transfers")
+  .append($("<h2>").text("Transfers"));
+
+const arrivalsContainer = $("<div>")
+  .addClass("transfers-section")
+  .append($("<h3>").text("Arrivals"))
+  .append($("<div>").addClass("transfers-arrivals"));
+
+const departuresContainer = $("<div>")
+  .addClass("transfers-section")
+  .append($("<h3>").text("Departures"))
+  .append($("<div>").addClass("transfers-departures"));
+
+const loanOut = $("<div>")
+  .addClass("transfers-section")
+  .append($("<h3>").text("Players on loan to a club"))
+  .append($("<div>").addClass("transfers-loan-out"));
+
+const loanIn = $("<div>")
+  .addClass("transfers-section")
+  .append($("<h3>").text("Players on loan from a club"))
+  .append($("<div>").addClass("transfers-loan-in"));
+
+$(transfers).append(arrivalsContainer, departuresContainer, loanOut, loanIn);
+
+/* --- Staff Panel --- */
+const staff = $("<section>")
+  .addClass("team-panel staff")
+  .append($("<h2>").text("Staff"));
+
+function createStaffBlock(title, className) {
+  return $("<div>")
+    .addClass("staff-category")
+    .append($("<h3>").text(title))
+    .append($("<ul>").addClass(className));
+}
+
+staff.append(
+  createStaffBlock("Coaching Staff", "staff-coaching"),
+  createStaffBlock("Technical Staff", "staff-technical"),
+  createStaffBlock("Board", "staff-board"),
+);
+
+$(middleColumn).append(teamHeader, squad, transfers, staff);
+
+/* ================================================
+   RIGHT COLUMN
+================================================ */
+const rightColumn = $("<aside>").addClass("team-side");
+
+/* --- More Info --- */
+const moreInfo = $("<section>")
+  .addClass("team-panel more-info")
+  .append($("<h2>").text("More Info"))
+  .append($("<p>").addClass("info-address"))
+  .append($("<p>").addClass("info-telephone"))
+  .append($("<p>").addClass("info-founded"))
+  .append($("<p>").addClass("info-website"));
+
+/* --- Stadium --- */
+const stadium = $("<section>")
+  .addClass("team-panel stadium")
+  .append($("<h2>").text("Stadium"))
+  .append($("<img>").addClass("stadium-img"))
+  .append($("<p>").addClass("stadium-name"))
+  .append($("<p>").addClass("stadium-capacity"))
+  .append($("<p>").addClass("stadium-opened"));
+
+/* --- Honours --- */
+const honours = $("<section>")
+  .addClass("team-panel honours")
+  .append($("<h2>").text("Honours"))
+  .append($("<ul>").addClass("honours-list"));
+
+/* --- Kits --- */
+const kits = $("<section>")
+  .addClass("team-panel kits")
+  .append($("<h2>").text("Kits"));
+
+const kitGallery = $("<div>").addClass("kit-gallery");
+
+function createKitCard(title, frontClass, backClass) {
+  return $("<div>")
+    .addClass("kit-card")
+    .append($("<h4>").text(title))
+    .append($("<img>").addClass(frontClass))
+    .append($("<img>").addClass(backClass));
+}
+
+kitGallery.append(
+  createKitCard("Home Kit", "kit-home-front", "kit-home-behind"),
+  createKitCard("Away Kit", "kit-away-front", "kit-away-behind"),
+  createKitCard("Third Kit", "kit-third-front", "kit-third-behind"),
+);
+
+$(kits).append(kitGallery);
+
+$(rightColumn).append(moreInfo, stadium, honours, kits);
+
+/* ================================================
+   APPEND ALL COLUMNS TO MAIN
+================================================ */
+$(middle).append(leftColumn, middleColumn, rightColumn);
+$("footer").before(middle);
+
+/* ================================================
+   FOOTER
+================================================ */
+$("footer").append(
+  $("<p>").text("© 2025 Football Tribune. All rights reserved."),
+);
+
+/* ================================================
+   HELPERS
+================================================ */
+function updateViewAllFixturesLink() {
+  $("#view-all-fixtures-link").attr(
+    "href",
+    `../view-all-fixtures.html?season=${encodeURIComponent(teamPageState.selectedSeason)}`,
+  );
+}
+
+function renderTextList(
+  selector,
+  items,
+  formatter,
+  emptyText = "No data available.",
+) {
+  const container = $(selector).empty();
+
+  if (!items || !items.length) {
+    container.append($("<li>").text(emptyText));
+    return;
+  }
+
+  items.forEach((item) => {
+    container.append(formatter(item));
+  });
+}
+
+function createPlayerCard(player, extraLabel, extraValue) {
+  const card = $("<div>").addClass("transfers-card");
+
+  const info = $("<div>")
+    .addClass("player-info")
+    .append(
+      $("<h4>")
+        .addClass("player-name")
+        .text(player.name || "Unknown"),
+    )
+    .append(
+      $("<p>")
+        .addClass("player-pos")
+        .html(`<strong>Pos:</strong> ${player.position || "—"}`),
+    );
+
+  if (extraLabel && extraValue) {
+    info.append(
+      $("<p>")
+        .addClass("player-number")
+        .html(`<strong>${extraLabel}:</strong> ${extraValue}`),
+    );
+  }
+
+  card.append(info);
+
+  card.append(
+    $("<img>")
+      .addClass("player-img")
+      .attr("src", player.img || "")
+      .attr("alt", player.name || "Player image"),
+  );
+
+  return card;
+}
+
+function renderFixtureLists(team) {
+  const teamFixtures = team.fixtures || {};
+
+  renderTextList(
+    ".fixture-md",
+    teamFixtures.matchdays || [],
+    (m) =>
+      $("<li>").html(
+        `<strong>${m.opponent || "Unknown"}</strong> — ${m.date || "—"} (${m.venue || "—"})`,
+      ),
+    "No fixtures available.",
+  );
+
+  renderTextList(
+    ".fixture-cups",
+    teamFixtures.cups || [],
+    (m) =>
+      $("<li>").html(
+        `${m.competition || "Cup"}: <strong>${m.opponent || "Unknown"}</strong> — ${m.date || "—"}`,
+      ),
+    "No cup fixtures available.",
+  );
+
+  renderTextList(
+    ".fixture-continental",
+    teamFixtures.continental || [],
+    (m) =>
+      $("<li>").html(
+        `${m.competition || "Continental"}: <strong>${m.opponent || "Unknown"}</strong> — ${m.date || "—"}`,
+      ),
+    "No continental fixtures available.",
+  );
+
+  renderTextList(
+    ".fixture-international",
+    teamFixtures.international || [],
+    (m) =>
+      $("<li>").html(
+        `${m.competition || "International"}: <strong>${m.opponent || "Unknown"}</strong> — ${m.date || "—"}`,
+      ),
+    "No international fixtures available.",
+  );
+}
+
+function renderSquad(players) {
+  const container = $(".squad-list").empty();
+
+  if (!players || !players.length) {
+    container.append(
+      $("<p>").addClass("empty-state").text("No squad available."),
+    );
+    return;
+  }
+
+  const squadGrid = $("<div>").addClass("squad-grid");
+
+  players.forEach((player) => {
+    const card = $("<div>").addClass("squad-card");
+
+    card.append(
+      $("<div>")
+        .addClass("player-info")
+        .append(
+          $("<h4>")
+            .addClass("player-name")
+            .text(player.name || "Unknown"),
+        )
+        .append(
+          $("<p>")
+            .addClass("player-pos")
+            .html(`<strong>Pos:</strong> ${player.position || "—"}`),
+        )
+        .append(
+          $("<p>")
+            .addClass("player-number")
+            .html(`<strong>#</strong> ${player.number ?? "—"}`),
+        ),
+    );
+
+    card.append(
+      $("<img>")
+        .addClass("player-img")
+        .attr("src", player.img || "")
+        .attr("alt", player.name || "Player image"),
+    );
+
+    squadGrid.append(card);
+  });
+
+  container.append(squadGrid);
+}
+
+function renderTransfers(team) {
+  const arrivals = $(".transfers-arrivals").empty();
+  const departures = $(".transfers-departures").empty();
+  const loanOutContainer = $(".transfers-loan-out").empty();
+  const loanInContainer = $(".transfers-loan-in").empty();
+
+  const arrivalList = team.arrivals || [];
+  const departureList = team.departures || [];
+  const loanOutList = team["on loan to"] || [];
+  const loanInList = team["loaned from"] || [];
+
+  if (!arrivalList.length) {
+    arrivals.append(
+      $("<p>").addClass("empty-state").text("No arrivals listed."),
+    );
+  } else {
+    arrivalList.forEach((player) => {
+      arrivals.append(
+        createPlayerCard(player, "Joined from", player["joined from"] || "—"),
+      );
+    });
+  }
+
+  if (!departureList.length) {
+    departures.append(
+      $("<p>").addClass("empty-state").text("No departures listed."),
+    );
+  } else {
+    departureList.forEach((player) => {
+      departures.append(
+        createPlayerCard(player, "Left to", player["joined to"] || "—"),
+      );
+    });
+  }
+
+  if (!loanOutList.length) {
+    loanOutContainer.append(
+      $("<p>").addClass("empty-state").text("No outgoing loans listed."),
+    );
+  } else {
+    loanOutList.forEach((player) => {
+      loanOutContainer.append(
+        createPlayerCard(player, "Loaned to", player["loaned to"] || "—"),
+      );
+    });
+  }
+
+  if (!loanInList.length) {
+    loanInContainer.append(
+      $("<p>").addClass("empty-state").text("No incoming loans listed."),
+    );
+  } else {
+    loanInList.forEach((player) => {
+      loanInContainer.append(
+        createPlayerCard(player, "Loaned from", player["loaned from"] || "—"),
+      );
+    });
+  }
+}
+
+function normalizeStaffList(list) {
+  if (!list || !list.length) {
+    return [];
+  }
+
+  return list.map((item) => {
+    if (typeof item === "string") {
+      return { name: item, role: "" };
+    }
+
+    return {
+      name: item.name || "Unknown",
+      role: item.role || "",
+    };
+  });
+}
+
+function renderStaff(team) {
+  const staffData = team.staff || {};
+
+  renderTextList(
+    ".staff-coaching",
+    normalizeStaffList(staffData.coaching),
+    (member) =>
+      $("<li>").text(
+        member.role ? `${member.name} — ${member.role}` : member.name,
+      ),
+    "No coaching staff listed.",
+  );
+
+  renderTextList(
+    ".staff-technical",
+    normalizeStaffList(staffData.technical),
+    (member) =>
+      $("<li>").text(
+        member.role ? `${member.name} — ${member.role}` : member.name,
+      ),
+    "No technical staff listed.",
+  );
+
+  renderTextList(
+    ".staff-board",
+    normalizeStaffList(staffData.board),
+    (member) =>
+      $("<li>").text(
+        member.role ? `${member.name} — ${member.role}` : member.name,
+      ),
+    "No board members listed.",
+  );
+}
+
+function renderMoreInfo(team) {
+  $(".team-crest")
+    .attr("src", team.crest || "")
+    .attr("alt", `${team.name || "Team"} crest`);
+
+  $(".team-description h1").text(team.name || "Team");
+  $(".team-overview").text(team.overview || "");
+  $(".team-season-label").text(teamPageState.selectedSeason);
+
+  $(".info-address").html(`<strong>Address:</strong> ${team.address || "—"}`);
+  $(".info-telephone").html(
+    `<strong>Telephone:</strong> ${team.telephone || "—"}`,
+  );
+  $(".info-founded").html(`<strong>Founded:</strong> ${team.founded || "—"}`);
+
+  if (team.website) {
+    $(".info-website").html(
+      `<a href="${team.website}" target="_blank" rel="noopener noreferrer">Official Website</a>`,
+    );
+  } else {
+    $(".info-website").empty();
+  }
+
+  const stadiumData = team.stadium || {};
+
+  $(".stadium-img")
+    .attr("src", stadiumData.stadiumImage || "")
+    .attr("alt", `${team.name || "Team"} stadium`);
+
+  $(".stadium-name").html(`<strong>Name:</strong> ${stadiumData.name || "—"}`);
+  $(".stadium-capacity").html(
+    `<strong>Capacity:</strong> ${stadiumData.capacity || "—"}`,
+  );
+  $(".stadium-opened").html(
+    `<strong>Opened:</strong> ${stadiumData.yearBuilt || "—"}`,
+  );
+}
+
+function renderHonours(team) {
+  const honoursList = $(".honours-list").empty();
+  const honoursData = team.honours || [];
+
+  if (!honoursData.length) {
+    honoursList.append($("<li>").text("No honours available."));
+    return;
+  }
+
+  honoursData.forEach((honour) => {
+    honoursList.append(
+      $("<li>").html(
+        `<strong>${honour.name || "Honour"}</strong> — ${honour.amount ?? "—"} (${honour.years || "—"})`,
+      ),
+    );
+  });
+}
+
+function renderKits(team) {
+  const kitsData = team.kits || [];
+
+  const homeKit = kitsData[0] || {};
+  const awayKit = kitsData[1] || {};
+  const thirdKit = kitsData[2] || {};
+
+  $(".kit-home-front")
+    .attr("src", homeKit["home front"] || "")
+    .attr("alt", `${team.name || "Team"} home kit front`);
+  $(".kit-home-behind")
+    .attr("src", homeKit["home behind"] || "")
+    .attr("alt", `${team.name || "Team"} home kit back`);
+
+  $(".kit-away-front")
+    .attr("src", awayKit["away front"] || "")
+    .attr("alt", `${team.name || "Team"} away kit front`);
+  $(".kit-away-behind")
+    .attr("src", awayKit["away behind"] || "")
+    .attr("alt", `${team.name || "Team"} away kit back`);
+
+  $(".kit-third-front")
+    .attr("src", thirdKit["third front"] || "")
+    .attr("alt", `${team.name || "Team"} third kit front`);
+  $(".kit-third-behind")
+    .attr("src", thirdKit["third behind"] || "")
+    .attr("alt", `${team.name || "Team"} third kit back`);
+}
+
+function renderErrorState(message) {
+  $(
+    ".fixture-md, .fixture-cups, .fixture-continental, .fixture-international",
+  ).empty();
+  $(".squad-list")
+    .empty()
+    .append($("<p>").addClass("empty-state").text(message));
+  $(
+    ".transfers-arrivals, .transfers-departures, .transfers-loan-out, .transfers-loan-in",
+  )
+    .empty()
+    .append($("<p>").addClass("empty-state").text(message));
+  $(".staff-coaching, .staff-technical, .staff-board")
+    .empty()
+    .append($("<li>").text(message));
+  $(".honours-list").empty().append($("<li>").text(message));
+}
+
+/* ================================================
+   DATA LOADING
+================================================ */
+function loadTeamData() {
+  const dataFile = AVAILABLE_SEASONS[teamPageState.selectedSeason];
+
+  if (!dataFile) {
+    console.error(
+      "No data file found for season:",
+      teamPageState.selectedSeason,
+    );
+    renderErrorState("Season data not found.");
+    return;
+  }
+
+  $.getJSON(dataFile)
+    .done(function (data) {
+      const team = data?.team?.[0];
+
+      if (!team) {
+        console.error("No team data found in file:", dataFile);
+        renderErrorState("No team data found.");
+        return;
+      }
+
+      renderMoreInfo(team);
+      renderFixtureLists(team);
+      renderSquad(team.squad || []);
+      renderTransfers(team);
+      renderStaff(team);
+      renderHonours(team);
+      renderKits(team);
+      updateViewAllFixturesLink();
+    })
+    .fail(function (status, err) {
+      console.error("Failed to load team JSON:", status, err);
+      renderErrorState("Error loading team data. Please try again later.");
+    });
+}
+
+/* ================================================
+   EVENTS + INIT
+================================================ */
+$("#season-select").on("change", function () {
+  teamPageState.selectedSeason = $(this).val();
+  loadTeamData();
+});
+
+loadTeamData();

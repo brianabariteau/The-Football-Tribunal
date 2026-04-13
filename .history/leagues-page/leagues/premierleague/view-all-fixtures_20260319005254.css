@@ -1,0 +1,533 @@
+/* ===========================================
+   The Football Tribune — View All Fixtures
+=========================================== */
+
+/* Base + Background */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poppins", "Arial", sans-serif;
+  background-color: #0d1c2a;
+  color: #e6c48a;
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.02) 1px,
+    transparent 1px
+  );
+  background-size: 40px 40px;
+}
+
+p,
+h1,
+h2,
+h3,
+li,
+th,
+td,
+button,
+label,
+select,
+a,
+span {
+  font-family: "Press Start 2P", monospace;
+}
+
+/* ==============================
+   Header / Navigation
+============================== */
+header {
+  flex-shrink: 0;
+  background: #a3472b;
+  color: #e6c48a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.8em 1.5em;
+  border-bottom: 3px solid #c69c6d;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #e6c48a;
+  margin: 0;
+  padding: 0;
+}
+
+.logo-img {
+  width: 50px;
+  height: auto;
+  vertical-align: middle;
+  object-fit: contain;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2em;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #e6c48a;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #c69c6d;
+  border-bottom: 2px solid #c69c6d;
+}
+
+/* ==============================
+   Main Page
+============================== */
+.fixtures-main {
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.fixtures-page {
+  padding: 1.5rem;
+  max-width: 1800px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.fixtures-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+  padding: 1.25rem;
+  border: 2px solid #c69c6d;
+  background: rgba(163, 71, 43, 0.18);
+  box-shadow: 0 0 0 2px rgba(198, 156, 109, 0.08) inset;
+}
+
+.fixtures-title-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.fixtures-page-title {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #f1d49d;
+}
+
+.fixtures-page-subtitle {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.8;
+  color: #dfbf86;
+  max-width: 760px;
+}
+
+.season-control {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  min-width: 220px;
+}
+
+.season-control label {
+  font-size: 0.75rem;
+  color: #f1d49d;
+}
+
+.season-select {
+  background: #13273a;
+  color: #f1d49d;
+  border: 2px solid #c69c6d;
+  padding: 0.9rem 1rem;
+  font-size: 0.75rem;
+  outline: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.season-select:hover {
+  border-color: #f1d49d;
+  background: #173149;
+}
+
+.season-select:focus {
+  border-color: #f1d49d;
+  box-shadow: 0 0 0 2px rgba(241, 212, 157, 0.15);
+}
+
+.season-control label {
+  color: #f1d49d;
+}
+
+.fixtures-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr) 300px;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.fixtures-sidebar,
+.fixtures-right,
+.fixtures-center {
+  min-width: 0;
+}
+
+.sidebar-panel {
+  background: rgba(19, 39, 58, 0.88);
+  border: 2px solid #c69c6d;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.sidebar-panel h3 {
+  margin: 0 0 1rem 0;
+  font-size: 0.95rem;
+  color: #f1d49d;
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.sidebar-button {
+  width: 100%;
+  text-align: left;
+  border: 2px solid #9d7753;
+  background: #102233;
+  color: #e6c48a;
+  padding: 1rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+  font-size: 0.72rem;
+  line-height: 1.7;
+}
+
+.sidebar-button:hover {
+  border-color: #e6c48a;
+  transform: translateY(-1px);
+}
+
+.sidebar-button.active {
+  background: #a3472b;
+  border-color: #f1d49d;
+  color: #fff0cf;
+  box-shadow: 0 0 0 2px rgba(241, 212, 157, 0.18) inset;
+}
+
+.round-button.active {
+  background: #a3472b;
+  color: #fff0cf;
+  border-color: #f1d49d;
+}
+
+.tournament-button {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.button-main {
+  font-size: 0.72rem;
+  line-height: 1.7;
+}
+
+.button-meta {
+  font-size: 0.62rem;
+  opacity: 0.85;
+}
+
+.empty-nav-state,
+.empty-fixtures {
+  border: 2px dashed #9d7753;
+  background: rgba(16, 34, 51, 0.85);
+  color: #dfbf86;
+  padding: 1rem;
+  font-size: 0.58rem;
+  line-height: 1.7;
+}
+
+.fixtures-content-header {
+  background: rgba(19, 39, 58, 0.88);
+  border: 2px solid #c69c6d;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.fixtures-title-block h3 {
+  margin: 0 0 0.75rem 0;
+  font-size: 1.2rem;
+  color: #f1d49d;
+}
+
+.fixtures-title-block p {
+  margin: 0;
+  font-size: 0.72rem;
+  line-height: 1.7;
+  color: #dfbf86;
+}
+
+.fixtures-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.fixture-card {
+  background: rgba(19, 39, 58, 0.9);
+  border: 2px solid #c69c6d;
+  padding: 1rem;
+}
+
+.fixture-top,
+.fixture-middle,
+.fixture-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.fixture-top {
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.fixture-badge {
+  background: #a3472b;
+  color: #fff0cf;
+  border: 1px solid #f1d49d;
+  padding: 0.45rem 0.65rem;
+  font-size: 0.62rem;
+  line-height: 1.5;
+}
+
+.fixture-datetime {
+  font-size: 0.65rem;
+  line-height: 1.6;
+  color: #dfbf86;
+  text-align: right;
+}
+
+.fixture-middle {
+  padding: 0.6rem 0;
+  border-top: 1px solid rgba(198, 156, 109, 0.3);
+  border-bottom: 1px solid rgba(198, 156, 109, 0.3);
+}
+
+.team {
+  flex: 1;
+  font-size: 0.8rem;
+  line-height: 1.8;
+  color: #f1d49d;
+}
+
+.team-home {
+  text-align: left;
+}
+
+.team-away {
+  text-align: right;
+}
+
+.fixture-score {
+  min-width: 100px;
+  text-align: center;
+  font-size: 1.1rem;
+  color: #fff0cf;
+}
+
+.fixture-bottom {
+  margin-top: 1rem;
+  justify-content: flex-end;
+}
+
+.fixture-link {
+  display: inline-block;
+  text-decoration: none;
+  color: #0d1c2a;
+  background: #e6c48a;
+  border: 2px solid #f1d49d;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.62rem;
+  transition: 0.2s ease;
+}
+
+.fixture-link:hover {
+  background: #f1d49d;
+  transform: translateY(-1px);
+}
+
+.honours-panel {
+  position: sticky;
+  top: 1rem;
+}
+
+.honours-stats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.honours-stat-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid rgba(198, 156, 109, 0.2);
+}
+
+.stat-label {
+  font-size: 0.62rem;
+  color: #cfae74;
+}
+
+.stat-value {
+  font-size: 0.72rem;
+  line-height: 1.7;
+  color: #fff0cf;
+}
+
+.honours-note {
+  margin-top: 1rem;
+  font-size: 0.62rem;
+  line-height: 1.8;
+  color: #d7b87f;
+}
+
+.sidebar-button,
+.fixture-card,
+.fixtures-content-header,
+.sidebar-panel,
+.season-select,
+.fixture-link {
+  letter-spacing: 0.03em;
+}
+
+/* ==============================
+   Round nav scrollbar
+============================== */
+#round-nav {
+  max-height: 520px;
+  overflow-y: auto;
+  padding-right: 0.3rem;
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #a3472b #13273a; /* thumb track */
+}
+
+/* Chrome / Edge / Safari */
+#round-nav::-webkit-scrollbar {
+  width: 10px;
+}
+
+#round-nav::-webkit-scrollbar-track {
+  background: #13273a;
+  border-radius: 10px;
+}
+
+#round-nav::-webkit-scrollbar-thumb {
+  background: #a3472b;
+  border: 2px solid #13273a;
+  border-radius: 10px;
+}
+
+#round-nav::-webkit-scrollbar-thumb:hover {
+  background: #c06945;
+}
+
+/* ==============================
+   Footer
+============================== */
+footer {
+  flex-shrink: 0;
+  background: #a3472b;
+  color: #e6c48a;
+  text-align: center;
+  padding: 2em 0;
+  margin-top: auto;
+  border-top: 3px solid #c69c6d;
+}
+
+footer p {
+  color: #e6c48a;
+}
+
+/* ==============================
+   Responsive
+============================== */
+@media (max-width: 1250px) {
+  .fixtures-layout {
+    grid-template-columns: 260px minmax(0, 1fr);
+  }
+
+  .fixtures-right {
+    grid-column: 1 / -1;
+  }
+
+  .honours-panel {
+    position: static;
+  }
+}
+
+@media (max-width: 900px) {
+  .fixtures-topbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .fixtures-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .fixture-middle {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .team-home,
+  .team-away,
+  .fixture-datetime {
+    text-align: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .fixtures-page {
+    padding: 1rem;
+  }
+
+  .fixtures-page-title {
+    font-size: 1rem;
+  }
+
+  .sidebar-panel,
+  .fixtures-content-header,
+  .fixture-card,
+  .fixtures-topbar {
+    padding: 0.8rem;
+  }
+
+  .fixture-score {
+    min-width: auto;
+  }
+}

@@ -17,7 +17,7 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
-  font-family: "Poppins", "Arial", sans-serif;
+  font-family: "Press Start 2P", monospace;
   background-color: #0d1c2a;
   color: #e6c48a;
   background-image: radial-gradient(

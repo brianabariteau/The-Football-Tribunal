@@ -8,7 +8,7 @@ const logoLink = $("<a>")
     $("<img>")
       .attr("src", "../assets/Vintage Soccer Tribune Emblem.png")
       .attr("alt", "The Football Tribunal")
-      .addClass("logo-img")
+      .addClass("logo-img"),
   );
 
 const logoText = $("<span>").text("The Football Tribunal");
@@ -20,10 +20,10 @@ const navList = $("<ul>").addClass("nav-links");
 
 const navItems = [
   { text: "Home", href: "./index.html", active: true },
-  { text: "Leagues", href: "../leagues-page/leagues.html" },
-  { text: "News", href: "../news-page/news.html" },
-  { text: "Info", href: "../info-page/info.html" },
-  { text: "Shop", href: "../shop-page/shop.html" },
+  { text: "Leagues", href: "../leaguespage/leaguespage.html" },
+  { text: "News", href: "../news/news.html" },
+  { text: "Info", href: "../info/info.html" },
+  { text: "Shop", href: "../shop/shop.html" },
 ];
 
 navItems.forEach((item) => {
@@ -78,8 +78,8 @@ const news = $("<div>")
   .addClass("news-feed")
   .append(
     $("<p>").text(
-      "⚽ Welcome to Football Tribune! Stay tuned for the latest football stories and match updates."
-    )
+      "⚽ Welcome to Football Tribune! Stay tuned for the latest football stories and match updates.",
+    ),
   );
 
 $(middle).append(news);
